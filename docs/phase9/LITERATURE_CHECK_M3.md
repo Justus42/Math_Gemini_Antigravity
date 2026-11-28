@@ -1,7 +1,7 @@
 # Literaturprüfung (Regel 2c) — Phase 9 `M_3(R_3)` (`k = q + 3`, `3 <= t <= q`)
 
-- **Stand:** 2026-11-28 UTC (Branch `exp/phase9-biaffine-3d`, PR `#54`, synchronisiert mit `origin/main @ 9558681`).
-- **Gegenstand:** 3D-biaffines Nebenklassen-Modell `M_3(R_3)` (`k = q + 3`, `3 <= t <= q`, `|K_t^(3)| = q^(t-3)`), die deterministische `k`-Block-Familie (`scripts/phase9_m3_cyclic_opt.py`, `15/8 q^3`) sowie die **13 konkreten `<= 50 MiB`-PAWS-Zellen** (`q in {7, 8, 9, 11, 13}`, `t in {4, 5, 6}`, Seeds in `data/phase9_m3/R3_q*_fullbg3_opt_paws_m*.txt`).
+- **Stand:** 2026-11-28 UTC (Branch `exp/phase9-biaffine-3d`, PR `#54`, synchronisiert mit `origin/main @ 35d2739`, Korrekturstand K12 nach Regel-2d-Gutachten GPT 6.2 Sol [PR `#62`]).
+- **Gegenstand:** 3D-biaffines Nebenklassen-Modell `M_3(R_3)` (`k = q + 3`, `3 <= t <= q`, `|K_t^(3)| = q^(t-3)`), die deterministische `k`-Block-Familie (`scripts/phase9_m3_cyclic_opt.py`, **Rohformel** `15/8 q^3 - 3/4 q^2` für `4 | q`) sowie die **13 konkreten `<= 50 MiB`-PAWS-Zellen** (`q in {7, 8, 9, 11, 13}`, `t in {4, 5, 6}`, Seeds in `data/phase9_m3/R3_q*_fullbg3_opt_paws_m*.txt`).
 - **Status & Rolle:** Kompakter Prüfvermerk nach [`RULES.md`](../../RULES.md) Regel 2c, aufbereitet für die unabhängige Prüfung durch Claude. **Kein Neuheitsanspruch, keine Außenwirkung, keine Ablage in `results/`.**
 - **Belegdisziplin:** Jede Quelle ist ausdrücklich gekennzeichnet als `gelesene Primärquelle`, `Sekundärangabe (Bericht / Tabellenstand)` oder `ungeprüft / offen`; jede Zelle als `Dual-Verify PASS (in /tmp)` (`10` Zellen) oder `check_m3=0, CI ausstehend` (`3` Zellen).
 
@@ -21,18 +21,18 @@
 | **Sitjar (2026, v1.4)** | Vereinigung von Nebenklassen eines linearen Codes (Lemma 1) | Allgemeiner Rahmen für die PAWS-Löserlisten; keine 3D-Light+Heavy-Bauart für `k = q + 3`. | `gelesene Primärquelle` (vgl. [`LITERATURE_CHECK_PHASE8.md`](../LITERATURE_CHECK_PHASE8.md) §1, §2.3) |
 
 ### Verbindliche Wortwahl-Grenze
-- **Keine pauschale Asymptotik-Behauptung** über `CAN(t, q + 3, q) < 2q^t - q^(t-1)` für allgemeines `q`, solange die offenen Punkte `P1`–`P4` aus [`M3_REGEL2D_BRIEF.md`](M3_REGEL2D_BRIEF.md) (insbesondere `exh(q) = o(q^3)` für alle `q >= 7`) nicht analytisch bewiesen und nach Regel 2d geprüft sind.
+- **Keine pauschale Asymptotik-Behauptung** über `CAN(t, q + 3, q) < 2q^t - q^(t-1)` oder eine tatsächliche Führungskonstante `<= 15/8` für allgemeines `q`, solange die offenen Punkte `P1`–`P11` aus [`M3_REGEL2D_BRIEF.md`](M3_REGEL2D_BRIEF.md) nicht geschlossen sind: Insbesondere folgt aus `exh + pad_light = o(q^3)` (`P1`) für die Bandfamilie höchstens ein **eventueller** Gewinn gegenüber `2q^3 - q^2` (nichts gegenüber `15/8 q^3`, da deren Rohkonstante `19/10 > 15/8` ist, z. B. `q = 19: 12928 > 12860,625`); für die `k`-Block-Familie ist eine eigene Nettofehlerrechnung sowie der Fall `k ∤ q` (`P3`) offen.
 - **Strenge Trennung:**
-  1. **Deterministische `k`-Block-Familie** (`scripts/phase9_m3_cyclic_opt.py`): Rohformel `m_raw(q, 4) = (15/8) q^3 - (3/4) q^2`; numerisch `suff = 0` bis `q = 25` und `check_m3 = 0` bis `q = 17` (`Regel-2d offen`).
+  1. **Deterministische `k`-Block-Familie** (`scripts/phase9_m3_cyclic_opt.py`): **Rohformel** `m_raw(q, 4) = (15/8) q^3 - (3/4) q^2` für `4 | q` (Zweierpotenzen; keine bewiesene tatsächliche Führungskonstante, `k ∤ q` offen in `P3`); numerisch `suff = 0` bis `q = 25` und `check_m3 = 0` bis `q = 17` (`Regel-2d-Erstprüfung mit Beanstandungen, K1–K12 eingearbeitet`).
   2. **13 konkrete `<= 50 MiB`-PAWS-Zellen** (`q = 7..13`, `t = 4, 5, 6`): reine endliche Konstruktionsbelege (`kleiner als ca-tools @ b689967`), kein pauschaler Neuheits- oder Rekordanspruch.
 
 ---
 
 ## 2. Vollständiger Tabellenabgleich aller 13 `<= 50 MiB`-Zellen (`ca-tools @ b689967`)
 
-Lokaler read-only Abgleich gegen **`chrispbsmolen/ca-tools @ b68996787557cb79153f2d0ca9640aa821c57e52`** (`2026-11-28T02:10:53Z`; `table/ca_frame.csv`, `table/ca_table.csv.gz`, `table/derived.csv`; kleinstes `N` über alle `k' >= k = q + 3`):
+Lokaler read-only Abgleich gegen **`chrispbsmolen/ca-tools @ b68996787557cb79153f2d0ca9640aa821c57e52`** (`2026-11-28T02:10:53Z`; `table/ca_frame.csv`, `table/ca_table.csv.gz`, `table/derived.csv`; kleinstes `N` über alle `k' >= k = q + 3`, `v' >= v`). **Konvention für `k_table` (K9.1 / K12.3):** Die Spalte `k_table` nennt (wie [`M3_REGEL2D_BRIEF.md`](M3_REGEL2D_BRIEF.md) §3) das **größte** `k' >= k`, an dem das Tabellenminimum `N_table` auftritt (während [`M3_46_27_IMPROVEMENT_REPORT.md`](M3_46_27_IMPROVEMENT_REPORT.md) §3.2 das kleinste solche `k'` nennt; alle `13` `N_table`-Werte stimmen überein):
 
-| `#` | Zelle `(t, k, v)` | Seed (`m`) | **`N_wir`** | `N_table` | `k_table` | **`Delta`** | Bauart in `ca-tools @ b689967` | Größe (MiB, `<= 50`) | Belegstatus |
+| `#` | Zelle `(t, k, v)` | Seed (`m`) | **`N_wir`** | `N_table` | `k_table` (größtes) | **`Delta`** | Bauart in `ca-tools @ b689967` | Größe (MiB, `<= 50`) | Belegstatus |
 |---:|---|---|---:|---:|---:|---:|---|---:|---|
 | 1 | `(4, 10, 7)` | `m607` | **`4.249`** | `4.459` | `15` | **`-210`** | `CPHF(2; 15, 7, 4)` (Torres-Jimenez & Izquierdo-Marquez 2024) | `0,0810` | **`Dual-Verify PASS (in /tmp)`** |
 | 2 | `(5, 10, 7)` | `m607` | **`29.743`** | `31.213` | `13` | **`-1.470`** | `elliptic two-block array` (Bai 2026, `zenodo.23787055`) | `0,5673` | **`Dual-Verify PASS (in /tmp)`** |
@@ -58,4 +58,4 @@ Lokaler read-only Abgleich gegen **`chrispbsmolen/ca-tools @ b68996787557cb79153
 1. **`Bai (2026d)` Voll-PDF (`doi:10.5281/zenodo.23787055`):** Bisher nur über Tabellenmetadaten in `ca-tools @ b689967` und Sekundärangaben geprüft; Volltextprüfung steht aus (insbesondere mögliche Zusatzbemerkungen zu `k = q + 3` oder Genus-2-Varianten).
 2. **`aadwyer/CA_Database` & Colbourn-/NIST-Vollabgleich:** Vollständiger Abgleich außerhalb von `ca-tools @ b689967` noch nicht durchgeführt.
 3. **Erneuter Live-Regel-2a/2b-Abgleich vor jeder späteren Einreichung:** Vor Freigabe eines Einreichungspakets müssen `ca-tools` `main`, offene PRs und Issues tagesaktuell neu geprüft werden (`b689967` ist Stand `2026-11-28T02:10:53Z`).
-4. **Regel-2d-Drittprüfung & CI-Lauf:** Unabhängige Prüfung von [`M3_REGEL2D_BRIEF.md`](M3_REGEL2D_BRIEF.md) (Satz 1–4, `k`-Block `15/8`, `H_2P`-Obstruktionen, `P1`–`P4`) sowie Ausführung von [`.github/workflows/verify-phase9-m3.yml`](../../.github/workflows/verify-phase9-m3.yml) für die `3` offenen `<= 50 MiB`-Zellen (`#6, #9, #13`) stehen aus.
+4. **Regel-2d-Drittprüfung & CI-Lauf:** Regel-2d-Prüfung von [`M3_REGEL2D_BRIEF.md`](M3_REGEL2D_BRIEF.md) durchgeführt (GPT 6.2 Sol, 28.11.2026, mit Beanstandungen; Korrekturen K1–K11 in A, B, C, BRIEF und K12 hier eingearbeitet; Abnahme durch Prüferchat ausstehend); Ausführung von [`.github/workflows/verify-phase9-m3.yml`](../../.github/workflows/verify-phase9-m3.yml) für die `3` offenen `<= 50 MiB`-Zellen (`#6, #9, #13`) steht aus.
