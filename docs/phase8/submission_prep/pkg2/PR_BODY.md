@@ -5,9 +5,9 @@ ORCID:
 
 ### Summary (Package 2 of 3)
 
-This pull request submits 5 deterministic covering arrays for `q = 25, t = 4, k = 27, v in {21..25}` (`149.69 MiB` total, each file `<= 50 MiB`), all strictly smaller than `chrispbsmolen/ca-tools` at commit `2be5ad698b2d84eed71d9bd1839c5d32d7153664` (`2026-11-29T05:56:48Z`):
+This pull request submits 5 deterministic covering arrays for `q = 25, t = 4, k = 27, v in {21..25}` (`149.69 MiB` total, each file `<= 50 MiB`), all smaller than the table at commit `f5af2d98cc3305c56a100a8aa3c006a5ad91bf27` (`2026-11-29T17:32:38Z`):
 
-| Cell `(t, k, v)` | Submitted `N` | Table `N` (`2be5ad6`) | Table tier | Delta | Construction |
+| Cell `(t, k, v)` | Submitted `N` | Table `N` (`f5af2d9`) | Table tier | Delta | Construction |
 | --- | ---: | ---: | --- | ---: | --- |
 | `(4, 27, 21)` | `431250` | `523044` | `VERIFIED` | `-91794` | Baer-subplane grid v3 (`GF(25)`, `m = 690`, deterministic) |
 | `(4, 27, 22)` | `442500` | `531431` | `CITED` / `VERIFIED` | `-88931` | Baer-subplane grid v3 (`GF(25)`, `m = 708`, deterministic) |
