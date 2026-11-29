@@ -51,6 +51,7 @@
 - `PR_BODY.md`: Tabellenstand `f5af2d9`; Werte und Differenzen unverändert.
 - `claims.csv` unverändert (`builds_on` wie bei Paket 1; `notes` nennen weiter `2be5ad6`).
 - Hinweis: Die DOI `10.5281/zenodo.24653969` steht bei `ca-tools` nur im Ordner `ozbudak-potapov-2026-11-external`, nicht in `ozbudak-potapov-2026-11`.
+- **Lesung Fable (29.11.2026, 19:20 MEZ):** Textdiff `cdd9101` gelesen, Sitjar-Zeile und Tabellenstand ohne Befund. Der Satz „Related work“ nennt jetzt beide Ordner und führt die DOI als „supplementary record“. `claims.csv` (Spalte `notes`) nennt weiter `2be5ad6`; beim Bau des Fork-Branchs auf den Commit des Tages setzen. Nach dieser Änderung ist `check_submission` auf dem Ordner zu wiederholen.
 
 ## Gilt nur am Tag
 

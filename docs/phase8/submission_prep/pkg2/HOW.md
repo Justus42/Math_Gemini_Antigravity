@@ -16,7 +16,7 @@ Built from: nothing as starting arrays or ingredients (all 5 arrays are built fr
 - Bai (2026c, `polychrome-bai2026`, `doi:10.5281/zenodo.23787051`, full text checked externally, PDF not stored in our repository): Theorem 5.1, Proposition 5.4, and Corollary 5.3 on covering `AG(2, q)` by blocking sets with auxiliary rows.
 - Bruen (1970) on Baer subplanes as minimal blocking sets; Bruck (1960) on partitions of `PG(2, q)` into Baer subplanes.
 
-Related work: F. Ozbudak and V. N. Potapov (submission ozbudak-potapov-2026-11, doi:10.5281/zenodo.24653969) also build covering arrays as unions of cosets of a subgroup, the kernel of a parity-check matrix. Their arrays were not used here; their manuscript was not available to us.
+Related work: F. Ozbudak and V. N. Potapov (submissions `ozbudak-potapov-2026-11` and `ozbudak-potapov-2026-11-external`; supplementary record `doi:10.5281/zenodo.24653969`) also build covering arrays as unions of cosets of a subgroup, the kernel of a parity-check matrix. Their arrays were not used here; their manuscript was not available to us.
 
 Program: Repository https://github.com/Justus42/covering-arrays-theory pinned at commit `4e11c365fc1175bac1eb59bedbcb6dd953d4640b` (Python 3 standard library only, no external packages, no search, deterministic). No code files are included in this submission folder. All scripts and fixed representative lists at the pinned commit:
 - Finite field implementation (`gen_general_tqv.py`): https://github.com/Justus42/covering-arrays-theory/blob/4e11c365fc1175bac1eb59bedbcb6dd953d4640b/scripts/gen_general_tqv.py
