@@ -2,7 +2,7 @@
 
 - Stand: 2026-11-26, 20:42 MEZ (Zeit der Datei; im Chat stand „ca. 21:00“). Autor: Claude (eigener Chat, damals nur Lesezugriff auf das Repo).
 - Im Repo abgelegt am 27.11.2026, sonst unverändert. Einstieg und Berichtigungen: [`docs/PHASE8_UEBERSICHT.md`](../PHASE8_UEBERSICHT.md). Die Liste `R_q19_m517.txt` ist durch `R_q19_m513.txt` ersetzt und nicht abgelegt; „Paket“ meint die Dateien in `data/phase8/` und `scripts/phase8/`.
-- Vergleichsstand: `Math_Gemini_Antigravity @ e3100f6` (`main`), `chrispbsmolen/ca-tools @ e673ab4` (unverändert).
+- Vergleichsstand: `covering-arrays-theory @ e3100f6` (`main`), `chrispbsmolen/ca-tools @ e673ab4` (unverändert).
 - **Rollenhinweis:** Alles hier ist Rechnung eines Prüfers und damit nicht fremdgeprüft. Nichts liegt im Repo.
   Kein Neuheitsanspruch; eine Literaturprüfung nach `RULES.md` 2c zu Abschnitt 3 fehlt.
 - Schreibweise wie in `docs/PHASE7_T2_REDUCTION.md` §2: Vertreter `(c, d, a, b)`, Tabelle `M(R)`.

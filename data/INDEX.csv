@@ -1,0 +1,133 @@
+q,v,Bauart,m,Datei,sha256,bester_Stand
+4,2,M(R) Baer-Gitter v1,18,data/phase8_baer/R_q4_v2_baer_m18.txt,92b8cc50135319cb36ab149e5ce5546c566bc4bdb3b97d4a90f10249796f5865,ja
+4,2,"M(R) Baer-Gitter v1, Nachbau",18,data/phase8_baer_repro/R_q4_v2.txt,92b8cc50135319cb36ab149e5ce5546c566bc4bdb3b97d4a90f10249796f5865,ja
+4,2,M(R) Baer-Gitter v2,18,data/phase8_baer_v2/R_q4_v2_r0_m18.txt,98d5e1940d4fd7b9d89279dbc7f6f3caece1d42e148ca06b6541f21513c5903e,ja
+4,3,M(R) Baer-Gitter v2,18,data/phase8_baer_v2/R_q4_v3_r1_m18.txt,ab86273667ca99086e8b0f7955f22c5b24d4bbddeaa1663bd65cc2b3498bee2d,ja
+4,3,M(R) Baer-Gitter v1,20,data/phase8_baer/R_q4_v3_baer_m20.txt,3de2951fe999db7624e9aa282c2c557aae54c380fd4f4527c1d2bcdaecfd8367,nein
+4,3,"M(R) Baer-Gitter v1, Nachbau",20,data/phase8_baer_repro/R_q4_v3.txt,3de2951fe999db7624e9aa282c2c557aae54c380fd4f4527c1d2bcdaecfd8367,nein
+4,4,M(R) Baer-Gitter v2,22,data/phase8_baer_v2/R_q4_v4_r1_m22.txt,7bbac4efb09bb62d57c9eea3fe6fcdc8562582b3ed6121ec4c842614e776d7b5,ja
+4,4,M(R) Baer-Gitter v1,24,data/phase8_baer/R_q4_v4_baer_m24.txt,8f54b30079759d910019711b16e2f126a1984912afcc918dac8784b6246429f1,nein
+4,4,"M(R) Baer-Gitter v1, Nachbau",24,data/phase8_baer_repro/R_q4_v4.txt,8f54b30079759d910019711b16e2f126a1984912afcc918dac8784b6246429f1,nein
+5,3,"M(R) Phase 7, CP-SAT",25,data/phase7/R_q5_v3_m25.txt,8c69a1f067917de8935be211183b612105b7f59dc3795c14d330f83ca9008c31,ja
+5,4,"M(R) Phase 7, CP-SAT",27,data/phase7/R_q5_v4_m27.txt,e39310293ce7b9b73bd130090fee794bddd159a6f1e1d0fb6e87e06cd29c8a4f,ja
+5,5,M(R) Phase 7,34,data/phase7/R_q5_m34.txt,9b7f8468e5afe1de60c2e0bbf5242721137f531853fd3cd9071f591afb9512cb,ja
+7,6,"M(R) Phase 7, CP-SAT",58,data/phase7/R_q7_v6_m58.txt,c84f6feebc845531817c002c5b702e482d27672ecec7076251210bc5781d30a4,ja
+7,7,M(R) Phase 7,68,data/phase7/R_q7_m68.txt,e8ab3e8299cc722ce055de72ad4134c0cc01a077bc34a81ac06edffd31004b94,ja
+8,7,"M(R) Phase 7, CP-SAT",79,data/phase7/R_q8_v7_m79.txt,bba38b7571a5a135320fc10f8eb53d944afc7555ac6f2de81ec71e56d727f046,ja
+8,8,M(R) Phase 7,91,data/phase7/R_q8_m91.txt,8ac4734c5ca842375717e31570b961dc3a905b5b4ba533b7e5583a048785bfe6,ja
+9,6,M(R) Baer-Gitter v3,87,data/phase8_baer_v3/R_q9_v6_baer3_m87.txt,e5b18f9edf4fb58198dbd16084ac5e3d4820acd7bca66b55ae0de8281d844364,ja
+9,6,M(R) Baer-Gitter v1,93,data/phase8_baer/R_q9_v6_baer_m93.txt,34dd5767d8d1ab1b274d8b35716965bc46c611b11df067a3050460b7f2c13e04,nein
+9,6,"M(R) Baer-Gitter v1, Nachbau",93,data/phase8_baer_repro/R_q9_v6.txt,34dd5767d8d1ab1b274d8b35716965bc46c611b11df067a3050460b7f2c13e04,nein
+9,6,M(R) Baer-Gitter v2,93,data/phase8_baer_v2/R_q9_v6_r0_m93.txt,05fb9d1f283d9e044d11ecddccb5d738d6c0a6e520600d1dee55a3404fa4da32,nein
+9,7,M(R) Baer-Gitter v2,93,data/phase8_baer_v2/R_q9_v7_r1_m93.txt,6329241fbd7c8258070211365ea7bc649be65687da088f95523cc637c30d3609,ja
+9,7,M(R) Baer-Gitter v1,99,data/phase8_baer/R_q9_v7_baer_m99.txt,8a9b96fead6b8eb3063a6b180490c2468c19af850b4cf20fe6342fc393d69d4e,nein
+9,7,"M(R) Baer-Gitter v1, Nachbau",99,data/phase8_baer_repro/R_q9_v7.txt,8a9b96fead6b8eb3063a6b180490c2468c19af850b4cf20fe6342fc393d69d4e,nein
+9,8,M(R) Baer-Gitter v2,100,data/phase8_baer_v2/R_q9_v8_r2_m100.txt,56c52389a9bc52beef367cd37bfabcd818ffaa9ac70519cff0730a18c6f4ec4c,ja
+9,8,"M(R) Phase 7, CP-SAT",104,data/phase7/R_q9_v8_m104.txt,a4cbc9214aa410ea8999d769f86d1ab4b84616877e1a8bb5f29af88917ab373f,nein
+9,8,M(R) Baer-Gitter v1,108,data/phase8_baer/R_q9_v8_baer_m108.txt,9fee35f68e70cb5d52b9a87f842c9a20e2687a49f8cc7d10e4a782a3d6a4658c,nein
+9,8,"M(R) Baer-Gitter v1, Nachbau",108,data/phase8_baer_repro/R_q9_v8.txt,9fee35f68e70cb5d52b9a87f842c9a20e2687a49f8cc7d10e4a782a3d6a4658c,nein
+9,9,M(R) Baer-Gitter v3,108,data/phase8_baer_v3/R_q9_v9_baer3_m108.txt,3e0a03ac8a97554ea647a04b2b461437cb3dcb2068c884c31fcc7530f724d5f0,ja
+9,9,M(R) Baer-Gitter v2,111,data/phase8_baer_v2/R_q9_v9_r1_m111.txt,f26c5dd1aee6e2cb2eeecdb1b9fa4f01f449c3ca3a678b524ce0f2893e291c08,nein
+9,9,"M(R) Klassen ohne volle Gerade, Loeserliste",113,data/phase8/R_q9_m113.txt,dc679d6bcbb726c43440efef87a272fbe6476edbd545798cadf90481a98beeb2,nein
+9,9,M(R) Phase 7,116,data/phase7/R_q9_m116.txt,26b025cf34fe61c949c68269bb09609e43291e5222fc4c8f5c260edd92b9771f,nein
+9,9,"M(R) Regel-Liste, Nachbau aus Beschreibung",116,data/phase8_repro/R_q9_v9_j0_n3_m116.txt,0a2b6580f2f279f641e893fa698df8e420fafbbbdf81709b5ff65503e20da5fb,nein
+9,9,M(R) Baer-Gitter v1,117,data/phase8_baer/R_q9_v9_baer_m117.txt,1853ea2f8770313e0268a6f52208249d6b3137658338860c9555fa34a47a4f73,nein
+9,9,"M(R) Baer-Gitter v1, Nachbau",117,data/phase8_baer_repro/R_q9_v9.txt,1853ea2f8770313e0268a6f52208249d6b3137658338860c9555fa34a47a4f73,nein
+11,10,"M(R) Phase 7, CP-SAT",157,data/phase7/R_q11_v10_m157.txt,dda734f5a5b9ede52d022b170cecdfec408fac587ae63ecea858dacaa777684e,ja
+11,10,"M(R) Phase 7, CP-SAT",158,data/phase7/R_q11_v10_m158.txt,ac73888636b0ebe0522e536b32bb3ccb15dd07c311b60bae6f9edaf62bf686a5,nein
+11,11,"M(R) Klassen ohne volle Gerade, Loeserliste",170,data/phase8/R_q11_m170.txt,ee57c9fa0a21ec75ffa37b8cf771b5e2fa2ecb32c0cedff2a361a28ad4fe4c41,ja
+11,11,"M(R) Regel-Liste, Nachbau aus Beschreibung",172,data/phase8_repro/R_q11_v11_j0_n4_m172.txt,8b5ca3fe9e88c6c98287115ea1127a072beaf8a3ab7ff59ab3e3199022a70786,nein
+11,11,"M(R) Phase 7, CP-SAT",175,data/phase7/R_q11_m175.txt,054c79ca486576dec644b36ce3003f399cfd9705ff7a0a190b2837ea08406477,nein
+13,13,"M(R) Klassen ohne volle Gerade, Loeserliste",238,data/phase8/R_q13_m238.txt,8008fff10b2e39bc51eadc8a5bcbfb00e956aa319aaca896e86c39136b73210b,ja
+16,12,M(R) Baer-Gitter v3,280,data/phase8_baer_v3/R_q16_v12_baer3_m280.txt,c36537abe94578eb12e6346e62f7e234b393cd0e2b80523676982019a5739294,ja
+16,12,M(R) Baer-Gitter v1,292,data/phase8_baer/R_q16_v12_baer_m292.txt,3181e26eae34a91d4ddc305a827c923fc4f11a0861fdbfe81939b90280c9a3cb,nein
+16,12,"M(R) Baer-Gitter v1, Nachbau",292,data/phase8_baer_repro/R_q16_v12.txt,3181e26eae34a91d4ddc305a827c923fc4f11a0861fdbfe81939b90280c9a3cb,nein
+16,12,M(R) Baer-Gitter v2,292,data/phase8_baer_v2/R_q16_v12_r0_m292.txt,9af41b22bf7981fa8998a0b8bd9a810fea236185aaa35739d836832f8fb70259,nein
+16,13,M(R) Baer-Gitter v3,284,data/phase8_baer_v3/R_q16_v13_baer3_m284.txt,68770b9f638d21a39bf2cc2809fd8cbecd28cd50459f49afa72baeee08246cbd,ja
+16,13,M(R) Baer-Gitter v2,292,data/phase8_baer_v2/R_q16_v13_r1_m292.txt,50d40def8eeb829225074ffe323847273714687728e984c803dda88f2a980c57,nein
+16,13,M(R) Baer-Gitter v1,304,data/phase8_baer/R_q16_v13_baer_m304.txt,6f1b6aa5444ddbd9efb43f897a43e47b81d299ca4ce7c204d7f8dd6d3ce3996b,nein
+16,13,"M(R) Baer-Gitter v1, Nachbau",304,data/phase8_baer_repro/R_q16_v13.txt,6f1b6aa5444ddbd9efb43f897a43e47b81d299ca4ce7c204d7f8dd6d3ce3996b,nein
+16,14,M(R) Baer-Gitter v3,298,data/phase8_baer_v3/R_q16_v14_baer3_m298.txt,ea49fc7b204ceac615e2ef9608df8a4da82336578cec58219c9b5c6df1167d74,ja
+16,14,M(R) Baer-Gitter v2,300,data/phase8_baer_v2/R_q16_v14_r2_m300.txt,13ba3a8355348a871038d5b0e6df54b7b0e26fff32171ef02a1b30979d3bcd9e,nein
+16,14,M(R) Baer-Gitter v1,320,data/phase8_baer/R_q16_v14_baer_m320.txt,e7f60c85b9a6da8a570251fcb731268d807fae12d2afa39723c866bb9e15b9f8,nein
+16,14,"M(R) Baer-Gitter v1, Nachbau",320,data/phase8_baer_repro/R_q16_v14.txt,e7f60c85b9a6da8a570251fcb731268d807fae12d2afa39723c866bb9e15b9f8,nein
+16,15,M(R) Spur-Baer-Hybrid,315,data/phase8_q16_hybrid/R_q16_v15_trace_m315.txt,d41a746e0d09816f7cd73f0c721a25412b444633e2df3d3e581f7587309ce226,ja
+16,15,M(R) Baer-Gitter v3,316,data/phase8_baer_v3/R_q16_v15_baer3_m316.txt,b5e410d2c0fbdd2bd9981d1eb851978b1a48bf36ccef58cfa46ecccef2d54127,nein
+16,15,M(R) Baer-Gitter v2,318,data/phase8_baer_v2/R_q16_v15_r2_m318.txt,b2b2e9d62d89bd5bd485c4db5678e1b38d5137d3552741edcf9f75ec78aad3a3,nein
+16,15,M(R) Baer-Gitter v1,336,data/phase8_baer/R_q16_v15_baer_m336.txt,c49cfca582f10aa0701252a3e532667e148082b7d401b359c46270d98ac4782b,nein
+16,15,"M(R) Baer-Gitter v1, Nachbau",336,data/phase8_baer_repro/R_q16_v15.txt,c49cfca582f10aa0701252a3e532667e148082b7d401b359c46270d98ac4782b,nein
+16,16,M(R) Spur-Baer-Hybrid,332,data/phase8_q16_hybrid/R_q16_v16_trace_m332.txt,65317ce58a5b7354bd186915d494b13c5fb7cd4fea4bd42d4fb4cfd47ae74e28,ja
+16,16,M(R) Baer-Gitter v3,334,data/phase8_baer_v3/R_q16_v16_baer3_m334.txt,d1a5a78b48825e470bfcdfd627f13ee0876dbf2d6ddf166a9fd8f6005d728367,nein
+16,16,M(R) Baer-Gitter v2,336,data/phase8_baer_v2/R_q16_v16_r2_m336.txt,9fdcbf4b395ec899f186adcf2f2a8814984baf08f9aff262799a913ffb60289d,nein
+16,16,M(R) Baer-Gitter v1,352,data/phase8_baer/R_q16_v16_baer_m352.txt,243450beb23113f597edc4e4999aa28ab0d875c6586260e8853998e375e5b5c7,nein
+16,16,"M(R) Baer-Gitter v1, Nachbau",352,data/phase8_baer_repro/R_q16_v16.txt,243450beb23113f597edc4e4999aa28ab0d875c6586260e8853998e375e5b5c7,nein
+17,17,"M(R) Klassen ohne volle Gerade, Loeserliste",412,data/phase8/R_q17_m412.txt,d9bfdfba4bdf8d43a8bb1a42d083e3208603e2e813962ee1911b065b6a9c3cf1,ja
+19,19,"M(R) Klassen ohne volle Gerade, Loeserliste",513,data/phase8/R_q19_m513.txt,f6484a3de78124162740306e0787aa1169b792ef00c22ed5332c9dbb88d75cf1,ja
+19,19,"M(R) Regel-Liste, Nachbau aus Beschreibung",516,data/phase8_repro/R_q19_v19_j1_n7_m516.txt,c20dddf4aeefbcb90ff7c75e062ad79487ea42ab4315164c3adad579011372e5,nein
+19,19,"M(R) Regel-Liste, Nachbau aus Beschreibung",520,data/phase8_repro/R_q19_v19_j0_n8_m520.txt,f68ccd94d7d62b21bc5b59df7109ebbdd739d277532e0e0d54f49385b733800a,nein
+23,22,"M(R) Klassen ohne volle Gerade, Loeserliste",722,data/phase8/R_q23_v22_m722.txt,cdf4c4f4cd3191160fcc7b024afc21a4f3b67cd5e5eff8bbe0016a6df6d4804d,ja
+23,23,"M(R) Klassen ohne volle Gerade, Loeserliste",746,data/phase8/R_q23_m746.txt,4e3762005a31ab7de76ed73cc2592ed7db9d7683e040281ef4d4456bed9abfa1,ja
+23,23,"M(R) Regel-Liste, Nachbau aus Beschreibung",746,data/phase8_repro/R_q23_v23_j1_n9_m746.txt,7ed7e236f9d9351782876e3603cf97ed7cd74636a981698ad080f80ba3c65b32,ja
+23,23,"M(R) Regel-Liste, Nachbau aus Beschreibung",768,data/phase8_repro/R_q23_v23_j0_n10_m768.txt,b195f2cd9ad0c0c5ffa7485847675f105845199187e57095c7d6cbb62c0e30f9,nein
+25,20,M(R) Baer-Gitter v3,685,data/phase8_baer_v3/R_q25_v20_baer3_m685.txt,6975f2809747e9b08f7fcbcfdbce2492ee61e31608fbc07242b6ae27c1ab9a3d,ja
+25,20,M(R) Baer-Gitter v1,705,data/phase8_baer/R_q25_v20_baer_m705.txt,ce2d264c896a89d1d255ff700cc507914195095cade07adda17f7275c6e2514f,nein
+25,20,"M(R) Baer-Gitter v1, Nachbau",705,data/phase8_baer_repro/R_q25_v20.txt,ce2d264c896a89d1d255ff700cc507914195095cade07adda17f7275c6e2514f,nein
+25,20,M(R) Baer-Gitter v2,705,data/phase8_baer_v2/R_q25_v20_r0_m705.txt,6b30e1e7056b93a1fe44563c145373e821221cfd9a74a7b93acd4432f6123231,nein
+25,21,M(R) Baer-Gitter v3,690,data/phase8_baer_v3/R_q25_v21_baer3_m690.txt,96af41b04cb5372a19f8d8d24b576c8aa19dee14dd3ae506158dd79415b24075,ja
+25,21,M(R) Baer-Gitter v2,705,data/phase8_baer_v2/R_q25_v21_r1_m705.txt,4eeba14d1654291fa9789050b55840e53d3a33bade78c400443341980f24f0c8,nein
+25,21,M(R) Baer-Gitter v1,725,data/phase8_baer/R_q25_v21_baer_m725.txt,a535d40417e047d71db7c34b17f19608747dcd78025884182b7fccacca48f836,nein
+25,21,"M(R) Baer-Gitter v1, Nachbau",725,data/phase8_baer_repro/R_q25_v21.txt,a535d40417e047d71db7c34b17f19608747dcd78025884182b7fccacca48f836,nein
+25,22,M(R) Baer-Gitter v3,708,data/phase8_baer_v3/R_q25_v22_baer3_m708.txt,57d0a27b83f88a64482d8f610d502a7a93c24f445ca17023255b3de0f661fad1,ja
+25,22,M(R) Baer-Gitter v2,715,data/phase8_baer_v2/R_q25_v22_r2_m715.txt,7c82fc895d3062df07f211862723941c033d6887bec21701f3344975f2fbda0a,nein
+25,22,M(R) Baer-Gitter v1,750,data/phase8_baer/R_q25_v22_baer_m750.txt,681c5978f70ac153bf9de1aa25da434d333d40ddd170b512e67c7b051cae03b6,nein
+25,22,"M(R) Baer-Gitter v1, Nachbau",750,data/phase8_baer_repro/R_q25_v22.txt,681c5978f70ac153bf9de1aa25da434d333d40ddd170b512e67c7b051cae03b6,nein
+25,22,"M(R) Regel-Liste, Nachbau aus Beschreibung",792,data/phase8_repro/R_q25_v22_j2_n12_m792.txt,3901369ffaee1e9f608db57be65bae88846dc31923c4bfe434e44b280475e4c4,nein
+25,23,M(R) Baer-Gitter v3,733,data/phase8_baer_v3/R_q25_v23_baer3_m733.txt,f23f6f828b5c435aaf1fd197275cfb196fc8c6719055ed26e2e4da035c60d584,ja
+25,23,M(R) Baer-Gitter v2,739,data/phase8_baer_v2/R_q25_v23_r3_m739.txt,a6793275702ff586ba01da94bed137cf86e8f5b48a6bdb0d3774aa0f4005158d,nein
+25,23,M(R) Baer-Gitter v1,775,data/phase8_baer/R_q25_v23_baer_m775.txt,b98f63eeaccb86f844f2be2c9a8f5c4e4965861defde37704dc1acdb6c08f506,nein
+25,23,"M(R) Baer-Gitter v1, Nachbau",775,data/phase8_baer_repro/R_q25_v23.txt,b98f63eeaccb86f844f2be2c9a8f5c4e4965861defde37704dc1acdb6c08f506,nein
+25,23,"M(R) Regel-Liste, Nachbau aus Beschreibung",828,data/phase8_repro/R_q25_v23_j2_n11_m828.txt,48b2760553e249e4e9516b0b91adbfafecb67663184f456f6099d6df1daac945,nein
+25,24,M(R) Baer-Gitter v3,762,data/phase8_baer_v3/R_q25_v24_baer3_m762.txt,8d9607ec0929fd7242501b45c7331d74c812c50a59e85d742ee7397b688c316a,ja
+25,24,M(R) Baer-Gitter v2,767,data/phase8_baer_v2/R_q25_v24_r3_m767.txt,026dc4d342c39c14ffb18a2f7f38af94eca9d396266cbed2eb33f6981ec03eb1,nein
+25,24,M(R) Baer-Gitter v1,800,data/phase8_baer/R_q25_v24_baer_m800.txt,4a080948059837be4e66fa4f001b8ff9edb4a712cfb9d3a1fd97fc3c312842d1,nein
+25,24,"M(R) Baer-Gitter v1, Nachbau",800,data/phase8_baer_repro/R_q25_v24.txt,4a080948059837be4e66fa4f001b8ff9edb4a712cfb9d3a1fd97fc3c312842d1,nein
+25,24,"M(R) Regel-Liste, Nachbau aus Beschreibung",863,data/phase8_repro/R_q25_v24_j1_n10_m863.txt,2003eb4344b62b6ef841f607e1343b3478ce6082ec0f4ec325c11e74b0243374,nein
+25,25,M(R) Baer-Gitter v3,791,data/phase8_baer_v3/R_q25_v25_baer3_m791.txt,0ea8edaad1af335725b885c69f013a7a57a562413abfe2102a7f2bd45e2449eb,ja
+25,25,M(R) Baer-Gitter v2,795,data/phase8_baer_v2/R_q25_v25_r2_m795.txt,b20ac7f8d6b2572fba000846bcc495128d886631ab50544e9c350c3a2ee1ff18,nein
+25,25,M(R) Baer-Gitter v1,825,data/phase8_baer/R_q25_v25_baer_m825.txt,e2481696f27601479e1cf23e7fb5dd63728a61a9cb0a437571b372e60b56855e,nein
+25,25,"M(R) Baer-Gitter v1, Nachbau",825,data/phase8_baer_repro/R_q25_v25.txt,e2481696f27601479e1cf23e7fb5dd63728a61a9cb0a437571b372e60b56855e,nein
+25,25,"M(R) Regel-Liste, Nachbau aus Beschreibung",888,data/phase8_repro/R_q25_v25_j1_n10_m888.txt,8d1195a267c03334b9f4b9067ff73c1e7ee3663019463b02f0e6b889a318500e,nein
+27,24,M(R) Spur-Gitter,923,data/phase9_explore/R_q27_v24_m923.txt,29d6f580f376e756dbfcd15c5d546bcbfee3a3362dd3a982418ca417b5413657,ja
+27,24,"M(R) Regel-Liste, Nachbau aus Beschreibung",930,data/phase8_repro/R_q27_v24_j2_n13_m930.txt,e8ef10cefd07577287e3c6226f2bc9142656eba50f1e953d0cc41ae278fdeb11,nein
+27,25,M(R) Spur-Gitter,948,data/phase9_explore/R_q27_v25_m948.txt,3c34b7e0a1154f74189837d4946377fad9a0b29b3287302793d7c4a94b2698e6,ja
+27,25,"M(R) Regel-Liste, Nachbau aus Beschreibung",968,data/phase8_repro/R_q27_v25_j2_n12_m968.txt,ef7fbcc8161cc541438d3a905a2fff424d17ca5c4faf8b803d2bd9eba1578e2b,nein
+29,29,"M(R) Klassen ohne volle Gerade, Loeserliste",1190,data/phase8/R_q29_m1190.txt,0b80d88cbbc1f51fd6de8cac4327bcdf06c426f7c1370e55681beda25472c43b,ja
+31,31,"M(R) Klassen ohne volle Gerade, Loeserliste",1356,data/phase8/R_q31_m1356.txt,75938b614ed62b4d2bfbd4f943a7af7abe4852a0ee85a05aceb1c7eb78e14bf1,ja
+37,37,"M(R) Klassen ohne volle Gerade, Loeserliste",1942,data/phase8/R_q37_m1942.txt,6551934e671809eaccbc830eda691128d8864e445b0fe3fb59d1a0cf2eeff6ea,ja
+49,42,"M(R) Baer-Gitter v1, Nachbau",2653,data/phase8_baer_repro/R_q49_v42.txt,e9252a05ad7a5a9e9d2e75678b2c7ff87203891b503945bd158ce43cddf42eab,ja
+49,42,M(R) Baer-Gitter v2,2653,data/phase8_baer_v2/R_q49_v42_r0_m2653.txt,2e912f20516ced51f60164fbf3fd1c90bae0524b4374896f7aa5e2d50c272b4f,ja
+49,45,M(R) Baer-Gitter v2,2697,data/phase8_baer_v2/R_q49_v45_r3_m2697.txt,94411b7a7cd8918a1302c21cb1c9a290aa7b01371b4d5d3ea35a219e8bf9509d,ja
+49,49,M(R) Baer-Gitter v2,2905,data/phase8_baer_v2/R_q49_v49_r3_m2905.txt,450af2472fae08763d920037ee25ad790aad0136e9ac4e89d4109d34520aec44,ja
+49,49,"M(R) Baer-Gitter v1, Nachbau",2989,data/phase8_baer_repro/R_q49_v49.txt,c3ada9187290ec58683408b8444f224e929bdff353399d602ca3657865753b56,nein
+3,3,"M3 full-bg3, Loeserliste",43,data/phase9_m3/R3_q3_fullbg3_m43.txt,453457d0e3df5080d8e2ae9a798581e227715224215881fcb6cb411218bd67ab,ja
+3,3,"M3 full-bg3, Loeserliste",44,data/phase9_m3/R3_q3_fullbg3_m44.txt,81182c3bc68618e7dccab961674ca722efa2909bfd2b88252323d73da89e125c,nein
+3,3,"M3 full-bg3, Loeserliste",45,data/phase9_m3/R3_q3_fullbg3_m45.txt,de48caba668bda270a5a2d65bd6bc24ef4b3297600279323c241373436803ef4,nein
+4,4,M3 tspec t=4,105,data/phase9_m3/R3_q4_t4_tspec_m105.txt,bbdfba28faa1a2b6adeb9d17308d6a941d7c030e27da379ccb0df136c0546fbd,ja
+4,4,M3 tspec t=4,106,data/phase9_m3/R3_q4_t4_tspec_m106.txt,01101152e2c6744b984275f3ff6000ff783346bcb409b86cbc0fa3d96b6e8c8a,nein
+5,5,"M3 full-bg3, Loeserliste",214,data/phase9_m3/R3_q5_fullbg3_m214.txt,0c46844dea463dce02471f70d1b347243523b9f907967137eb2305fd24858571,ja
+5,5,"M3 full-bg3, Loeserliste",215,data/phase9_m3/R3_q5_fullbg3_m215.txt,b3d1f8771fbe2b2241bcba2be4b185f09a6fb0e7d7be6ba7dc48dcc73f8ebeaa,nein
+7,7,"M3 full-bg3, k-Block + PAWS",607,data/phase9_m3/R3_q7_fullbg3_opt_paws_m607.txt,662191d6347614de4ee3ac02cc2b3cf024f997f08a3f750864943ae802b1f80b,ja
+7,7,"M3 full-bg3, Loeserliste",620,data/phase9_m3/R3_q7_fullbg3_m620.txt,afc517b7e110128d5f280f5a5d64af45d5ebf664d32f9d12a5574732cd760f26,nein
+7,7,"M3 full-bg3, Loeserliste",630,data/phase9_m3/R3_q7_fullbg3_m630.txt,44162cf0a3aaa1db37d962d2e97478f44242c169f9961f1fa78b6962dc4f678a,nein
+7,7,"M3 full-bg3, deterministisch",631,data/phase9_m3/R3_q7_fullbg3_det_m631.txt,e1e29c3dddb9af1e8569138c15385adb92d566c3ac6a45604d4b5b8e2c8a040d,nein
+7,7,"M3 full-bg3, Loeserliste",636,data/phase9_m3/R3_q7_fullbg3_m636.txt,6c49796426b1df2e659ec2a32fc929cd3942ad66e5c75982b46bde59d2dfb214,nein
+8,8,"M3 full-bg3, k-Block + PAWS",914,data/phase9_m3/R3_q8_fullbg3_opt_paws_m914.txt,7b777bb8998834f58cbf02ae10f2fd8d83e2ede99afead92a9f43473fd8a458a,ja
+8,8,"M3 full-bg3, Loeserliste",930,data/phase9_m3/R3_q8_fullbg3_m930.txt,43c785853e32d07629450275fd1d94565807ef8c5c710d2f97fc9e7d3cd7b2df,nein
+8,8,"M3 full-bg3, deterministisch",945,data/phase9_m3/R3_q8_fullbg3_det_m945.txt,26b0406b8764c005c058a3dcd287e9c750113d503af724f881de34035519638b,nein
+9,9,"M3 full-bg3, k-Block + PAWS",1319,data/phase9_m3/R3_q9_fullbg3_opt_paws_m1319.txt,19ab9ff1b20eec11f3e00239a4f3c3723f826a28ed1f3fa3f543cd8772cdfecc,ja
+9,9,"M3 full-bg3, Loeserliste",1324,data/phase9_m3/R3_q9_fullbg3_m1324.txt,51a0a4104c39457e9aecb3825ed0428e9b6c38c1c8a54fa0a865aa6f511b63f0,nein
+9,9,"M3 full-bg3, deterministisch",1332,data/phase9_m3/R3_q9_fullbg3_det_m1332.txt,21d593a16e6bba22677093ff7dc614d95330b3bc971fa3807bcfc54499cd17b5,nein
+11,11,"M3 full-bg3, k-Block + PAWS",2417,data/phase9_m3/R3_q11_fullbg3_opt_paws_m2417.txt,cb3ceece0b67e84ec8ddbe34c512e6ad5802198ecdc94ef257e789b3e1e9d71c,ja
+11,11,"M3 full-bg3, deterministisch",2454,data/phase9_m3/R3_q11_fullbg3_det_m2454.txt,f95ed1c305f6cb399f7697c2adedb7e6a2a864e9e7022ef3630240606f956ab5,nein
+13,13,"M3 full-bg3, k-Block + PAWS",4026,data/phase9_m3/R3_q13_fullbg3_opt_paws_m4026.txt,26f2d265008b19b21a45a255612b6af36023822b260305cbc6debd31f41f947a,ja
+13,13,"M3 full-bg3, deterministisch",4088,data/phase9_m3/R3_q13_fullbg3_det_m4088.txt,fc2ecb6cbab5699670212d37c0ef968c75697dbf4a558f6c31d8867c091b113b,nein
