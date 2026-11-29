@@ -36,10 +36,16 @@ Unsere Form: `L_t(R) = ⋃_{(c,d,a,b) ∈ R} [ (ev(c x^(t-2) + d x^(t-1)), a, b)
 `C = {(ev f, 0, 0) : deg f ≤ t-3} ⊂ GF(q)^(q+2)`, `GF(q)`-linear, Rang `t - 2`, `N = |R| · q^(t-2)`, `k = q + 2`.
 
 Vergleich mit (a), `ker H` vom Rang `t - 1`, `N = m · v^(t-1)`, `k = t - 1 + s`:
-1. **Kein Sonderfall von (a)** (Argument). Wäre `L_t(R)` Vereinigung von Nebenklassen eines Rang-`(t-1)`-Kerns `K ⊃ C`,
-   dann wäre `R` (als Teilmenge von `GF(q)^(q+2)/C`) Vereinigung von Nebenklassen von `K/C` (Ordnung `q`), also
-   `q | |R|`. Gegenbeispiele: `|R| = 34` bei `q = 5` (§1), `m = 690, 708, 733, 762, 791` bei `q = 25` (Paket 2).
-   Außerdem verlangt (a) ganzzahliges `B`; für `q = p^e`, `e > 1`, ist `GF(q)`-Multiplikation kein ganzzahliger Skalar.
+1. **Kein Sonderfall von (a) in der Form `t = r + 1`** (Zählargument; Fassung nach Gegenlesen durch Claude Fable,
+   29.11.2026). Ein Array der Form (a) mit `|G| = q` und Stärke `t` hat `m · q^(t-1)` verschiedene Zeilen (verschiedene
+   Syndrome geben verschiedene Nebenklassen), `L_t(R)` hat `|R| · q^(t-2)`. Gleichheit verlangt `q | |R|`.
+   Gegenbeispiele: `|R| = 34` bei `q = 5` (§1), `m = 690, 708, 733, 762, 791` bei `q = 25` (Paket 2). Die erste Fassung
+   setzte einen Kern `K ⊃ C` voraus; das war unbegründet und ist gestrichen.
+   **Gleiche Gestalt mit `r = t - 2`, wenn `q` prim ist** (Argument Fable, von keinem Dritten gelesen): `C` ist ein
+   MDS-Code, also systematisch in den ersten `t - 2` Spalten, `C = {(y, B^T y)}` mit `B` über `F_p`, also ganzzahlig.
+   Dann ist `L_t(R) = A(H, X)` in der Schreibweise von OP mit `r = t - 2`, `s = q + 4 - t`, `m = |R|`. HOW102 nennt für
+   (a) nur Stärke `r + 1`; unsere Arrays haben Stärke `r + 2`. Für `q = p^e`, `e > 1`, ist `B` nicht ganzzahlig
+   (`GF(q)`-Multiplikation ist kein ganzzahliger Skalar), dort passt die Schreibweise von (a) nicht.
 2. **(a) ist kein Sonderfall von uns**: (a) läuft über beliebige abelsche `G` (`v = 12, 14, 15, 20, 21, 22, 24`, keine
    Primzahlpotenzen), beliebiges `k = r + s` ohne Polynomstruktur; wir brauchen `GF(q)`, `k = q + 2`.
 3. **Gemeinsam**: beide sind Vereinigungen von Nebenklassen einer Untergruppe von `G^k` („syndrome construction“).
@@ -49,7 +55,8 @@ Vergleich mit (a), `ker H` vom Rang `t - 1`, `N = m · v^(t-1)`, `k = t - 1 + s`
    freien Etiketten je Nebenklasse. Bei uns: Rang `t - 2`, zwei freie Etikettenspalten `a, b`. Verschieden bleiben
    Alphabet (`F_3 × {0,1}` gegen `GF(q)`), Lage der Etiketten (alle Spalten gegen zwei Zusatzspalten) und `k`.
 
-Urteil F2: **verwandt**, weder Sonderfall noch Verallgemeinerung, soweit HOW und SUPP reichen. Der Hinweis des
+Urteil F2: **verwandt**, weder Sonderfall noch Verallgemeinerung von (a) mit `t = r + 1`, soweit HOW und SUPP reichen; für
+primes `q` dieselbe Schreibweise `A(H, X)`, aber mit `r = t - 2` (Nr. 1). Der Hinweis des
 Auftraggebers stimmt für (a) (`m · v^(t-1)`, z. B. `N = 15·14^3`, `t = 4`), **nicht für (b)** (`N = m · 3^r`, `r` frei).
 
 ## F3 Zellenvergleich (einzige Rechnung)
