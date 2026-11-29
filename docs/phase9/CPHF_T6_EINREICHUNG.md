@@ -63,8 +63,9 @@ Gelesen: Bai, paper B, `v2` (alphaXiv-Index), S. 1–3, 11–12, 17–20. Eintra
 ## 5. Offen vor einer Einreichung
 
 1. Freigabe durch Justus (Regel 1).
-2. **Abweichung von `RULES.md` §3 (Dual-Verifikation am Array):** Für die beiden Kandidaten liefen weder `ca_verify` noch `verify_independent.py` auf dem ausgerollten Array. Belegt sind die Familie (drei Programme über alle 6-Mengen) und die Kette Familie → affine Form → Array an zwei kleinen Fällen (§8). Bis Justus über den Regelzusatz §7 entscheidet, bleibt dieser Punkt **offen**.
+2. ~~Abweichung von `RULES.md` §3~~ **erledigt:** Justus hat den Regelzusatz „CPHF-Zertifikate“ am 29.11.2026 angenommen, mit zwei Schärfungen (Aussage zu `ca_verify` je Einreichung; Brücke nur für denselben Konverter-Commit und dieselbe Ausrollart, Programme mit Commit). Er steht jetzt in `RULES.md` §3. Erfüllung für dieses Paket: §9.
 3. Regel 2a/2b am Einreichungstag wiederholen.
+4. Eingereicht wird erst nach der ersten Reaktion des Maintainers auf PR `#101` (Phase 8, Paket 1); Entscheidung Justus, 29.11.2026.
 
 ## 6. Vorschläge für den Einreichungs-Chat (nicht eingetragen)
 
@@ -76,7 +77,7 @@ Gelesen: Bai, paper B, `v2` (alphaXiv-Index), S. 1–3, 11–12, 17–20. Eintra
 
 `- **Phase 9B CPHF t = 6, Einreichungsvorbereitung (29.11.2026, Branch phase9b/cphf-t6-einreichung):** zwei Familien CPHF(2; 20, 11, 6) und CPHF(2; 27, 17, 6), Bauart nach dem Muster von Bai (paper B, Thm. 3.2) auf t = 6 übertragen, Parameter durch Suche; je eine Spalte mehr als Bais anders gebaute t = 6-Familien bei gleichem N (3543111 bzw. 48275121), kleiner als ca-tools @ 2be5ad6 bei dieser Spaltenzahl (5300031 bzw. 72412673). Drei Prüfprogramme (eigen C, eigen Python, ca-tools cphfcheck.c) unc = 0; check_certificates.py PASS; Brückentest q = 5, 7 mit beiden Verifiern bestanden; Abweichung von RULES.md §3 (keine Dual-Verifikation am Array für q = 11, 17) offen bis zur Entscheidung über den Regelvorschlag. Paket in docs/phase9/submission_prep_cphf_t6/, Vermerk docs/phase9/CPHF_T6_EINREICHUNG.md. Einreichung gesperrt bis Freigabe durch Justus. PR #55 geschlossen (Inhalte übernommen).`
 
-## 7. Vorschlag für `RULES.md` (nicht eingetragen; Justus entscheidet)
+## 7. Vorschlag für `RULES.md` (Fassung vor der Entscheidung; angenommen mit Schärfungen, siehe `RULES.md` §3)
 
 Neuer Absatz unter §3 „Dual-Verification & Dokumentationspflicht“:
 
@@ -99,3 +100,13 @@ Ausgangsdateien `data/phase9_cphf_t6/cphf_q5_k12_stage1.json` und `cphf_q7_k16_s
 | `CA(235291; 6, 16, 7)` | `CPHF_2_16_7_6.txt` (`6b973ef5a5014c5a7f5505851617e20a8b29b789abe88f6cb6d7651069c4577c`) | `25ed82d23d8ad73255f24295677d3942252678f111af7555a59304f3a236120d`; NEG (`N = 235290`) `38b263b18ee964839c61846d7283ac2bed7fdd125908d481f0cceef0e267c4a7` | rc `0` (`28,7 s`) / rc `1` (`28,2 s`) | rc `0` (`593,7 s`, alle `8008` Mengen, `942.133.192` Interaktionen) / rc `1` (`561,6 s`) |
 
 Hardware: 2 vCPU, `ca_verify` mit 2 Threads. **Ergebnis:** Die Kette Familie → affine Form (`scripts/phase9_cphf_t6_to_catools.py`) → Array (`cphfcheck expand … affine`) ist an diesen zwei Fällen mit beiden eingefrorenen Verifiern positiv und negativ belegt. Belegart: gerechnet am 29.11.2026. Für `q = 11, 17` gilt dieselbe Kette mit denselben Programmen; die Arrays selbst sind dort nicht mit den Verifiern geprüft (§5 Punkt 2).
+
+## 9. Erfüllung von `RULES.md` §3 „CPHF-Zertifikate“ für dieses Paket
+
+| Punkt | Erfüllung |
+| --- | --- |
+| 1. Drei Programme mit Commit und SHA-256 | (a) `scripts/phase9_cphf_t6_verify.c`, Commit `b6b94b5` (unverändert bis `d8020da`), SHA-256 `8ce713041a90e543…`; (b) `scripts/phase9_cphf_t6_check.py`, Commit `b6b94b5`, `c74b2ddf70a5154d…`; (c) fremd: `chrispbsmolen/ca-tools` `tools/cphf/cphfcheck.c` am Commit `2be5ad6`, `25349e3acdf31e7b…`. Alle drei `0` ungedeckt über alle 6-Mengen, Negativkontrollen schlagen an (§2). |
+| 2. `ca_verify` auf dem Array | **nicht gelaufen**: `CA(3543111; 6, 20, 11)` wurde beim Einlesen wegen der Speichergrenze der Sitzung beendet, `CA(48275121; 6, 27, 17)` nicht versucht. |
+| 3. `verify_independent.py` | entfällt. |
+| 4. Brücke, gleicher Konverter-Commit und gleiche Ausrollart | Brückentest §8 und beide Kandidaten mit demselben Konverter `scripts/phase9_cphf_t6_to_catools.py` (Commit `b6b94b5`, SHA-256 `6a10f52ff5a10576…`) und derselben Ausrollart `cphfcheck … expand … affine` (ca-tools `2be5ad6`). |
+| 5. Ablage | Familien und SHA-256 im Paketordner `submission_prep_cphf_t6/`, Array-SHA-256 und Logs hier (§2, §8); keine Arrays unter `results/`. |
