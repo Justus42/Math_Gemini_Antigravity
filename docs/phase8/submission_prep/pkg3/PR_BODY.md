@@ -5,14 +5,15 @@ ORCID:
 
 ### Summary (Package 3 of 3)
 
-This pull request submits 22 covering arrays (`117.40 MiB` total, each file `<= 50 MiB`), all strictly smaller than `chrispbsmolen/ca-tools` at commit `2be5ad698b2d84eed71d9bd1839c5d32d7153664` (`2026-11-29T05:56:48Z`):
+This pull request submits 22 covering arrays (`117.40 MiB` total, each file `<= 50 MiB`), all smaller than the table at commit `f5af2d98cc3305c56a100a8aa3c006a5ad91bf27` (`2026-11-29T17:32:38Z`):
 - 11 deterministic Baer-v3 arrays (`q in {9, 16, 25}`)
 - 1 deterministic trace-Baer hybrid array (`q = 16, v = 15, t = 4`)
 - 10 deterministic lifts from 5 fixed Redei-type blocking-set / CP-SAT representative lists (`q in {11, 13, 17, 19, 23}`)
 
-### Notes on submission scope, Issue #86, own superseded rows (Rule 3), and staged submission (Rule 7)
+### Notes on submission scope, Issue #86, and own superseded rows
 
-- **Staged submission:** This is Package 3 of 3 from our Phase 8 coset-lift / blocking-set grid series, intended to be submitted after Packages 1 (pilot) and 2 have completed their automated checks and review.
+- **Earlier packages:** This is Package 3 of 3 from our Phase 8 coset-lift / blocking-set grid series. Package 1 was merged as #101; Package 2 was submitted as #111.
+- **Sitjar line:** `HOW.md` and `builds_on` name Sitjar (`pgl-s2026`, coset-union framework of Lemma 1) for all 22 arrays. In the merged Package 1 (#101) this reference is missing; Package 2 (#111) names it in `HOW.md`.
 - **Issue #86 (`CITED` rows):** 5 cells in this package currently have `CITED` entries at the minimum in `ca_frame.csv`: `(3, 27, 22)` (`17700 < 19327`), `(3, 27, 23)` (`18325 < 19524`), `(3, 27, 24)` (`19050 < 19631`), `(4, 18, 15)` (`80640 < 83514`), and `(4, 25, 22)` (`381938 < 390619`).
 - **Own previous rows superseded (17 of 22 cells: 16 from PR #91 + 1 from PR #88):** 8 of the 17 replacing arrays come from the Baer-subplane grid (version v3, no search); 9 come from CP-SAT representative lists computed in Phase 8 in a different class than the PR `#91` lists (blocking-set classes without a full horizontal line: Redei-class packing for `q = 11, 13, 17`, line pairs through a common point for `q = 19`). The PR `#91` lists were CP-SAT strength-2 lists without this class restriction (for example `m = 175` against `m = 170` at `q = 11`). The trace-Baer hybrid replaces none of our own rows.
 
