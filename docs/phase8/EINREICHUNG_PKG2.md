@@ -1,6 +1,6 @@
 # Einreichung Paket 2 bei `ca-tools` (Lauf `P8-PREP-PKG2`)
 
-- **Stand:** 2026-11-29, Prüferchat; **nicht eingereicht**. Freigabe durch Justus steht aus, vorher liest Fable den Text-Diff (Branch `claude/phase8-pkg2-text`).
+- **Stand:** 2026-11-29, Prüferchat. **Eingereicht** als [`chrispbsmolen/ca-tools#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) von Justus (ca. 19:40 MEZ), Kopf `Justus42/ca-tools:jeserigk-phase8-pkg2-2026-11 @ 3d6e3dad914141e23bb54148429c81e928151423` (`refs/pull/111/head` gleich, per `git ls-remote` geprüft), Basis `f5af2d9`; ein Commit, sieben neue Dateien. Text von Fable gelesen (PR #79, gemergt).
 - **Inhalt:** `CA(431250; 4, 27, 21)`, `CA(442500; 4, 27, 22)`, `CA(458125; 4, 27, 23)`, `CA(476250; 4, 27, 24)`, `CA(494375; 4, 27, 25)`; Baer-Gitter v3 über `GF(25)`, `N = m · 25^2` mit `m = 690, 708, 733, 762, 791`. Ordner `submissions/jeserigk-phase8-pkg2-2026-11/` aus `docs/phase8/submission_prep/pkg2/` (`claims.csv`, `HOW.md`, fünf Arrays).
 - **Ziel:** `chrispbsmolen/ca-tools @ f5af2d98cc3305c56a100a8aa3c006a5ad91bf27` (`2026-11-29T17:32:38Z`, Merge #105).
 
