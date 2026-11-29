@@ -94,3 +94,19 @@ W=$(mktemp -d) && python3 cases.py $W
 ls $W/*.cnf | xargs -n1 basename | sed 's/.cnf//' | xargs -P 2 -I{} ./run_case.sh $W {}
 sort $W/RESULTS.txt | awk '{print $1, $2, $6}'     # 32 Zeilen mit cadical_rc=20 und drattrim_verified=1
 ```
+
+## 9. Gegenprobe durch den Prüfer (Lauf `P8-Q4-GEGENPROBE`)
+
+Nachtrag vom 29.11.2026, Claude (Fable 5.2) im CA-Chat, zweite Instanz desselben Modells wie der Erzeuger, also kein unbeteiligtes Modell im Sinne von Regel 2d.
+
+- **Abschnitt 4 gelesen:** trägt. Geprüft sind die Zählung (`4 + 6 + 6 + 6 = 22 > 21`) und die Normierung (die Abbildungen `d -> kappa*d + rho` bringen jedes Paar verschiedener Waagerechter auf `(0, 1)`; danach bleibt für die b-Seite keine Freiheit, also 16 Kombinationen). Belegart: gelesenes Argument, nicht formal.
+- **Abschnitt 3 wiederholt:** `lemma_block.py` und `lemma_block2.py` geben hier dieselben Zahlen (4, 48, keine ohne volle Waagerechte). Der zweite Teil folgt auch aus der Bruen-Schranke `q + sqrt(q) = 6` in Notiz 4 §1.
+- **Eigene Rechnung:** `scripts/pruefer/q4_indep.py`, ohne Code aus `src/`. Zielfrage `|R| <= 21` für `CA(.; 2, 6, 4)` im Modell. Modus: SAT, Definition aus `scripts/phase7_lift.py`, Zähler als Totalizer (python-sat 1.9.dev25), 32 Fälle wie in Abschnitt 4. Kein Seed. Hardware: 2 Kerne, Linux x86-64. Kein Zeitlimit gesetzt; Durchsatz entfällt.
+
+| Lauf | Ergebnis | Laufzeit |
+|---|---|---|
+| Schranke 21, CaDiCaL 1.9.5 | 32/32 `UNSAT` | `50 s` |
+| Schranke 21, Glucose 4 | 32/32 `UNSAT` | `140 s` |
+| Schranke 22, CaDiCaL 1.9.5 | 29 `SAT`, 3 `UNSAT` (`a0_b11`, `a0_b22`, `a0_b33`); alle 29 Listen `0` Lücken nach `uncovered_pairs` | `3 s` |
+
+- **Belegart:** Löseraussage ohne Zertifikat. Die DRAT-Dateien aus Abschnitt 5 hat der Prüfer nicht gesehen und `drat-trim` nicht laufen lassen. Die Eichung `q = 3` hat er nicht wiederholt.
