@@ -2,7 +2,7 @@
 
 Stand: **2026-11-25** | Branch: `exp/phase5-recon` | Datenbasis: `chrispbsmolen/ca-tools` @ Commit `083a0933e3561625b2aad9bd19035ad76d783f03` (`2026-11-25T13:32:06Z`), rein lesend per `gh api` abgerufen (kein Schreibzugriff auf Fremd-Repos; `PR #88` unverändert).
 Hardware-Bezug: Intel Xeon @ 2.30 GHz, **2 vCPUs**, **7,8 GiB RAM** (`7,3 GiB` verfügbar).
-Verifier-Kalibrierung (aus realen Dual-Verifikationen in [`STATUS.md`](../STATUS.md)):
+Verifier-Kalibrierung (aus realen Dual-Verifikationen in [`STATUS.md`, Archiv bis 29.11.2026](history/STATUS_bis_2026-11-29.md)):
 - `verifiers/ca_verify` (C, AVX2, 2 Threads): ca. `5,0e8` Plane-Row-Operationen/s (`0,451 s` auf `CA(18240; 3, 38, 20)`).
 - `verifiers/verify_independent.py` (Python, 1 Thread, Flaschenhals unter `RULES.md`-Dual-Verifikation): ca. `4,5e6` Row-Tupel/s bei `t=3` (`33,373 s` auf `153,9M` Row-Tupeln), konservativ `3,5e6` bei `t=4` und `2,8e6` bei `t=5`.
 

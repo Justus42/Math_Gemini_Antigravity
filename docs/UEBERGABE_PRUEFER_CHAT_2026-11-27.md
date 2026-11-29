@@ -34,7 +34,7 @@ Deine neuen Listen widersprechen also keiner Aussage der Einreichung. Sie zeigen
 
 ## 3. Repo: wo was liegt
 
-- **Regeln:** [`RULES.md`](../RULES.md) (Wortwahl nach außen, Regel 3 dominierte Dateien, Regel 7, Dual-Verifikation, `HANDOVER`-Format §5), [`AGENTS.md`](../AGENTS.md), [`STATUS.md`](../STATUS.md) (Abschnitt „Meldung nach außen“ ist der amtliche Stand zu PR `#88` und `#91`).
+- **Regeln:** [`RULES.md`](../RULES.md) (Wortwahl nach außen, Regel 3 dominierte Dateien, Regel 7, Dual-Verifikation, `HANDOVER`-Format §5), [`AGENTS.md`](../AGENTS.md), [`STATUS.md`, Archiv bis 29.11.2026](history/STATUS_bis_2026-11-29.md) (Abschnitt „Meldung nach außen“ ist der amtliche Stand zu PR `#88` und `#91`).
 - **Phase 7 (Argument):** [`docs/PHASE7_T2_REDUCTION.md`](PHASE7_T2_REDUCTION.md). §2 Konventionen, §3 Aussage A, §11 Modell `v < q` (Aussage A'), §14 geschlossene Bauart, §10 und §13 Löserläufe und Abbruchregel.
 - **Literatur:** [`docs/LITERATURE_CHECK_PHASE7_VQ.md`](LITERATURE_CHECK_PHASE7_VQ.md) (§2.6 CKRS, §2.7 Zenodo-Stände, §4 Herkunftsreihenfolge, §5 Restliste).
 - **Prüfvermerke:** [`docs/THIRD_PARTY_VERIFICATION_PHASE7.md`](THIRD_PARTY_VERIFICATION_PHASE7.md), [`docs/STAGING_REVIEW_PR34.md`](STAGING_REVIEW_PR34.md), [`docs/THIRD_MODEL_REVIEW_PHASE7.md`](THIRD_MODEL_REVIEW_PHASE7.md) mit Wortlaut in `docs/openrouter/`.
@@ -136,4 +136,4 @@ Der Grenzwert `17/12` passt zur Formel. Aber bei jedem `q` bis 37 liegt die Form
 
 ## 8. Arbeitsstände meines Chats, die nicht im Repo liegen
 
-Nichts, was gebraucht wird. Alle Prüfergebnisse stehen in `docs/RUN_LOG.md` (Einträge `P7-PRUEFUNG-PR34`, `P7-STAGE-37-KORR`, `P7-STAGE-37-GEMINI`, `P7-EINREICHUNG-PUSH`, `P7-EINREICHUNG-PR91`, `P7-EINREICHUNG-PR91-BERICHT`, `P7-EINREICHUNG-PR91-MERGE`) und in den Prüfvermerken. Meine Arbeitsverzeichnisse verfallen mit der Sitzung.
+Nichts, was gebraucht wird. Alle Prüfergebnisse stehen in [`docs/RUN_LOG.md`, Archiv bis 29.11.2026](history/RUN_LOG_bis_2026-11-29.md) (Einträge `P7-PRUEFUNG-PR34`, `P7-STAGE-37-KORR`, `P7-STAGE-37-GEMINI`, `P7-EINREICHUNG-PUSH`, `P7-EINREICHUNG-PR91`, `P7-EINREICHUNG-PR91-BERICHT`, `P7-EINREICHUNG-PR91-MERGE`) und in den Prüfvermerken. Meine Arbeitsverzeichnisse verfallen mit der Sitzung.

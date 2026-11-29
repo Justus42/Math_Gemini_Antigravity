@@ -156,7 +156,7 @@ Nicht kleiner als die Tabelle: alle Zellen zu `q = 4` und `q = 9`; `(3, 18, 12..
 
 ## 6. Läufe (Vorab-Festlegung vom 27.11., 06:37 MEZ: Positivkontrolle, Abbruch, Zeitgrenze)
 
-Siehe `docs/RUN_LOG.md`, Läufe `P8-BAER-GITTER`, `P8-BAER-ARRAYS`, `P8-U-LISTEN`, `P8-U-EXAKT`, `P8-GEMINI-BAER`.
+Siehe [`docs/RUN_LOG.md`, Archiv bis 29.11.2026](../history/RUN_LOG_bis_2026-11-29.md), Läufe `P8-BAER-GITTER`, `P8-BAER-ARRAYS`, `P8-U-LISTEN`, `P8-U-EXAKT`, `P8-GEMINI-BAER`.
 
 Zeit: festgelegt waren `45 min` insgesamt; gebraucht `53 min` (06:38–07:31 MEZ). Die Überschreitung kommt aus dem einen Lauf von `verify_independent.py` für `CA(515625; 4, 27, 25)`, den ich auf `17 min` geschätzt hatte und nach `48 min` abgebrochen habe. Kein Suchlauf wurde verlängert oder wiederholt.
 

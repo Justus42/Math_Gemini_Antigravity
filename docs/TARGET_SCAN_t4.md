@@ -12,7 +12,7 @@ Regel-7-Konformität: Dieser Scan dient ausschließlich unabhängigen Tracks abs
   $$N_{\text{eff}}(t, k, v) = \min_{k' \ge k}\; \min\big(N_{\text{ca\_table}}(k'),\; N_{\text{ca\_frame}}(k'),\; N_{\text{derived}}(k')\big)$$
   Ungültige Tiers (`DISPUTED`, `FAILED_PENDING_RECHECK`) werden ausgeschlossen; bei Gleichstand wird `VERIFIED` vor `CITED` und der kleinste Zeuge `k' >= k` gewählt.
   - **Abgleich `derived.csv` für `t = 4, v = 3..14, k <= 40`:** Nur eine einzige Zelle wird durch `derived.csv` strikt verbessert: **`(4, 25, 14)`** (`126.929` via `fuse` aus `CAN(4,25,15)=126.931` statt `126.935`).
-- **2-vCPU-Verifikationsmodell** (Intel Xeon @ 2.30 GHz, 2 vCPUs, 7,8 GiB RAM, kalibriert aus [`STATUS.md`](../STATUS.md)):
+- **2-vCPU-Verifikationsmodell** (Intel Xeon @ 2.30 GHz, 2 vCPUs, 7,8 GiB RAM, kalibriert aus [`STATUS.md`, Archiv bis 29.11.2026](history/STATUS_bis_2026-11-29.md)):
   - `verifiers/ca_verify` (C, AVX2, 2 Threads): `~5,0e8` Plane-Row-Ops/s (`C(k, t-1) · N_eff · v · ceil(k/64)`).
   - `verifiers/verify_independent.py` (Python, 1 Thread — maßgeblicher Flaschenhals unter `RULES.md`-Dual-Verifikation): konservativ `3,5e6` Row-Tupel/s (`C(k,4)·N_eff`) bei `t = 4`, `4,5e6` bei `t = 3`, `2,8e6` bei `t = 5`.
   - **Filterkriterium `dual_60s`:** `est_ca_s + est_py_s <= 60,0 s` (entspricht bei `t = 4` grob `C(k,4)·N_eff <= 2,0e8` bzw. `C(k,4)·v^4 <= 7e7..1e8`). Von `288` gescannten `(4, k, v)`-Zellen (`v = 3..14`, `k = 5..max(28, 2v+2)`) erfüllen **`222`** das `<= 60 s`-Dual-Verifikationskriterium.

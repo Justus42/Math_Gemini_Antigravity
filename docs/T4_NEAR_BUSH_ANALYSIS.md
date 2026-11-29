@@ -137,4 +137,4 @@ Kombiniert man zwei `AG(2, 8)`-Pencil-Cover-Spalten `col 9 = pencil8(c, d)` und 
    - Positivkontrolle in derselben Struktur: Sitjars `k = 9`-Zelle (`M = 508..511` Cosets, `N = 3556..3577`).
    - Höheres Risiko als 5B-2A, da bei `k = 10` (`C(10, 4) = 210` 4-Mengen, `210 · 343 = 72.030` Coset-Tupel) erst durch ein hartes Gate-0-Experiment geprüft werden muss, ob ein Zero-Dep-Solver auf 2 vCPUs überhaupt `M = 511` auf `k = 9` in `<= 30 s` reproduziert.
 
-Der verbindliche Bau- und Gate-Vertrag für Phase 5B-2 ist in [`STATUS.md`](../STATUS.md) hinterlegt.
+Der verbindliche Bau- und Gate-Vertrag für Phase 5B-2 ist in [`STATUS.md`, Archiv bis 29.11.2026](history/STATUS_bis_2026-11-29.md) hinterlegt.
