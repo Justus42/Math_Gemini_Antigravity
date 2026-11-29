@@ -1,20 +1,19 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-11-29, `main @ 5ea6a20`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
+Stand 2026-11-29, `main @ 6a17720`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
 
 ## Offene PRs
 
-- **Außen:** [`ca-tools#101`](https://github.com/chrispbsmolen/ca-tools/pull/101), Paket 1 (3 Arrays), eingereicht 29.11., Kopf `e35c35a`, Basis `2be5ad6`; Prüfung beim Ziel `3/3 PASS`, Maintainer ohne Reaktion (15:20 MEZ; [Detail](docs/phase8/EINREICHUNG_PKG1.md)).
+- **Außen:** [`ca-tools#101`](https://github.com/chrispbsmolen/ca-tools/pull/101), Paket 1 (3 Arrays), eingereicht 29.11., Kopf `e35c35a`, Basis `2be5ad6`; Prüfung beim Ziel `3/3 PASS`, Maintainer ohne Reaktion (17:20 MEZ; [Detail](docs/phase8/EINREICHUNG_PKG1.md)). Neu beim Ziel: #102–#104 (Özbudak, Potapov; 19 Zellen): keine gleiche Zelle und keine Dominanz gegenüber den 30 Paket-Zellen und Phase 9B.
 - **Innen:** keiner.
-- **Innen, ohne PR:** Branch `exp/baer-window-1-74` (Fenster `[1, 7/4]`, sauberer Stopp).
 
 ## Ziele
 
 1. Paket 1 bis zum Merge bei ca-tools begleiten; Pakete 2 (5 Zellen) und 3 (22 Zellen) in `docs/phase8/submission_prep/` gesperrt.
 2. Phase 9B, CPHF `t = 6` (`q = 11, k = 20`; `q = 17, k = 27`): auf `main` (PR #69 gemergt). Einreichung erst nach der ersten Reaktion des Maintainers auf #101 und mit Freigabe ([§5](docs/phase9/CPHF_T6_EINREICHUNG.md)).
 3. `M_3(R_3)`, `k = q + 3`: 13 Zellen `<= 50 MiB` dual-verifiziert, nicht eingereicht; offene Lemmata `P1`–`P11`.
-4. Theorie `M(R)`: Satz B2 (obere Schranke, Baer-v2) auf `main`; Fenster `[1, 7/4]`: sauberer Stopp, kein Satz.
-5. `q = 4` exakt in `M(R)`: keine Liste mit `|R| <= 21`, Modell-Minimum `22` (**behauptet**; 32 Fälle, je DRAT von `drat-trim` bestätigt, Fallunterscheidung als Argument, nur vom Erzeuger gelesen; PR offen, Branch `claude/phase8-q4-minimum`, [Notiz](docs/phase8/q4_min22/NOTIZ.md)). `CA(336; 4, 6, 4)` aus dem Modell entfällt. Offen: Gegenlesen von Abschnitt 4 der Notiz durch einen unbeteiligten Chat.
+4. Theorie `M(R)`: Satz B2 (obere Schranke, Baer-v2) auf `main`; Fenster `[1, 7/4]`: sauberer Stopp, kein Satz ([Bericht](docs/phase8/BAER_WINDOW_ANALYSE.md), PR #72).
+5. `q = 4`, `v = 4` in `M(R)`: `min |R| = 22`, keine Liste mit `<= 21`. Nur Modell, nicht `CAN(4, 6, 4)` (Lift `352`, Tabelle `340`). Beleg: 32 Fälle (laut Erzeuger DRAT-bestätigt; vom Prüfer ohne Zertifikat nachgerechnet); Fallunterscheidung: Argument, von zweiter Fable-Instanz gelesen ([Notiz](docs/phase8/q4_min22/NOTIZ.md), [Register](docs/THEOREMS.md)).
 
 ## Gates
 
@@ -33,7 +32,7 @@ Stand 2026-11-29, `main @ 5ea6a20`. Höchstens 4.000 Zeichen: wer etwas einträg
 ## Offene Entscheidungen für Justus
 
 - Pakete 2 und 3: wann einreichen (Empfehlung: nach Reaktion des Maintainers auf #101)?
-- `exp/baer-window-1-74` als PR öffnen? Vorher die Änderungen an `STATUS.md` und `docs/RUN_LOG.md` verwerfen, die Kurzzeile steht schon im Laufprotokoll.
+- Manuskript Özbudak–Potapov (Vereinigungen von Nebenklassen, ca-tools #102–#104) vor der nächsten Meldung in die Literaturprüfung nehmen (Regel 2c).
 - Issue `ca-tools#86` vor der nächsten Meldung lesen (am 29.11. nicht abrufbar).
 
 ## Verweise
