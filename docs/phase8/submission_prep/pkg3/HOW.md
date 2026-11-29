@@ -2,7 +2,7 @@ Construction: Refinement of a construction of Colbourn, Keri, Rivas Soriano, and
 
 Because both extra columns `a` and `b` are labelled freely over `AG(2, q)`, each symbol class of `a` or `b` only needs to block the `q` non-horizontal directions of `AG(2, q)` rather than all `q + 1` affine directions. Consequently, projective blocking-set sizes (Baer subplanes, trace blocking sets, and Redei-type blocking sets) apply instead of affine blocking-set sizes. Unlike projective double blocking sets formed from two disjoint Baer subplanes (Ball and Blokhuis 1996), each symbol class in `M(R)` is an individual blocking set of the `q` non-horizontal directions, and the representative list `R` is a distinct combinatorial object in the coset-lift table `M(R)`.
 
-This submission (Package 3 of 3) consists of 22 arrays (total size 117.3971 MiB, every file at most 50 MiB), all strictly smaller than `chrispbsmolen/ca-tools` at commit `2be5ad698b2d84eed71d9bd1839c5d32d7153664` (`2026-11-29T05:56:48Z`, checked against `ca_table.csv.gz`, `ca_frame.csv`, `derived.csv`, open PRs `#98`, `#99`, `#100`, and Issues `#85`, `#86`). Seventeen of the 22 cells supersede our own recent entries from PR `#88` (1 cell: `(3, 27, 20)`) and PR `#91` (16 cells); these improvements come from separate Phase-8 constructions (Baer-subplane packings, the `F_2`-trace-Baer hybrid in `BG(2, q)`, and Redei-type blocking-set classes without full horizontal lines) rather than incremental re-tuning of the earlier CP-SAT lists. No claim of priority, originality, or improved asymptotics for `CAN(t, q + 2, q)` is made (for fixed `t`, `CAN(t, q + 2, q) <= (1 + o(1)) q^t` already follows from Bush orthogonal arrays over the next prime power with symbol fusion); all statements apply strictly to these 22 concrete cells. The 22 arrays fall into three classes:
+This submission (Package 3 of 3) consists of 22 arrays (total size 117.3971 MiB, every file at most 50 MiB), all strictly smaller than `chrispbsmolen/ca-tools` at commit `2be5ad698b2d84eed71d9bd1839c5d32d7153664` (`2026-11-29T05:56:48Z`, checked against `ca_table.csv.gz`, `ca_frame.csv`, `derived.csv`, open PRs `#98`, `#99`, `#100`, and Issues `#85`, `#86`). Seventeen of the 22 cells supersede our own recent entries in the table: 16 from PR `#91` and 1 from PR `#88` (the PGL(2,19)-orbit array with `k = 29`, which also gave the value at `k = 27`). 8 of the 17 replacing arrays come from the Baer-subplane grid (version v3, no search); 9 come from CP-SAT representative lists computed in Phase 8 in a different class than the PR `#91` lists (blocking-set classes without a full horizontal line: Redei-class packing for `q = 11, 13, 17`, line pairs through a common point for `q = 19`). The PR `#91` lists were CP-SAT strength-2 lists without this class restriction (for example `m = 175` against `m = 170` at `q = 11`). The trace-Baer hybrid replaces none of our own rows. No claim of priority, originality, or improved asymptotics for `CAN(t, q + 2, q)` is made (for fixed `t`, `CAN(t, q + 2, q) <= (1 + o(1)) q^t` already follows from Bush orthogonal arrays over the next prime power with symbol fusion); all statements apply strictly to these 22 concrete cells. The 22 arrays fall into three classes:
 1. Baer-subplane grid, version v3 (11 arrays, deterministic, no search):
    Cross-group `K`-promotion and redundant-slot recycling on a Baer-subplane grid over `GF(q)` for square prime powers `q in {9, 16, 25}`:
    - `q = 9, v = 9`: `m = 108` -> `t in {3, 4, 5, 6}` (4 arrays)
@@ -11,13 +11,35 @@ This submission (Package 3 of 3) consists of 22 arrays (total size 117.3971 MiB,
    - `q = 25, v in {21, 22, 23, 24}`: `m in {690, 708, 733, 762}` -> `t = 3` (4 arrays)
 2. Trace-Baer hybrid over `GF(16)` (1 array, deterministic, no search):
    Combines `GF(16)` trace blocking sets with Baer-grid structure for `v = 15` (`m = 315`), lifted to `CA(80640; 4, 18, 15)`.
-3. Redei-type blocking-set classes with CP-SAT heavy-line packing (10 arrays from 5 fixed representative lists, deterministic lift):
-   Using Redei-type blocking-set classes and Google OR-Tools CP-SAT `9.15` to pack the heavy line (time-limited runs; optimality of `m` is open; the fixed archived lists are lifted deterministically and byte-identically):
+3. Blocking-set classes without a full horizontal line, chosen with CP-SAT (10 arrays from 5 fixed representative lists, deterministic lift):
+   Using such classes (Redei-class packing for `q = 11, 13, 17`; line pairs through a common point for `q = 19`) and Google OR-Tools CP-SAT `9.15` to pack the heavy line (time-limited runs; optimality of `m` is open; the fixed archived lists are lifted deterministically and byte-identically):
    - `q = 11, v = 11`: `m = 170` -> `t in {3, 4, 5}` (3 arrays)
    - `q = 13, v = 13`: `m = 238` -> `t in {3, 4, 5}` (3 arrays)
    - `q = 17, v = 17`: `m = 412` -> `t = 4` (1 array)
    - `q = 19, v = 19`: `m = 513` -> `t in {3, 4}` (2 arrays)
    - `q = 23, v = 22`: `m = 722` -> `t = 4` (1 array)
+
+Own rows superseded (table values at `chrispbsmolen/ca-tools` commit `2be5ad6`):
+
+| `t` | `k` | `v` | old `N` | old row from | Phase-8 `N` | Delta | Phase-8 construction |
+|---:|---:|---:|---:|---|---:|---:|---|
+| 3 | 11 | 9 | 1044 | PR `#91` | 972 | -72 | Baer-v3 grid, `q = 9` |
+| 3 | 13 | 11 | 1925 | PR `#91` | 1870 | -55 | CP-SAT list, Redei-class packing, `q = 11` |
+| 3 | 15 | 13 | 3211 | PR `#91` | 3094 | -117 | CP-SAT list, Redei-class packing, `q = 13` |
+| 3 | 21 | 19 | 10108 | PR `#91` | 9747 | -361 | CP-SAT list, line pairs through a common point, `q = 19` |
+| 3 | 27 | 20 | 17670 | PR `#88` (`k = 29`) | 17125 | -545 | Baer-v3 grid, `q = 25` |
+| 3 | 27 | 21 | 19025 | PR `#91` | 17250 | -1775 | Baer-v3 grid, `q = 25` |
+| 4 | 11 | 9 | 9396 | PR `#91` | 8748 | -648 | Baer-v3 grid, `q = 9` |
+| 4 | 13 | 11 | 21175 | PR `#91` | 20570 | -605 | CP-SAT list, Redei-class packing, `q = 11` |
+| 4 | 15 | 13 | 41743 | PR `#91` | 40222 | -1521 | CP-SAT list, Redei-class packing, `q = 13` |
+| 4 | 18 | 14 | 82432 | PR `#91` | 76288 | -6144 | Baer-v3 grid, `q = 16` |
+| 4 | 19 | 17 | 122825 | PR `#91` | 119068 | -3757 | CP-SAT list, Redei-class packing, `q = 17` |
+| 4 | 21 | 19 | 192052 | PR `#91` | 185193 | -6859 | CP-SAT list, line pairs through a common point, `q = 19` |
+| 4 | 27 | 20 | 456250 | PR `#91` | 428125 | -28125 | Baer-v3 grid, `q = 25` |
+| 5 | 11 | 9 | 84564 | PR `#91` | 78732 | -5832 | Baer-v3 grid, `q = 9` |
+| 5 | 13 | 11 | 232925 | PR `#91` | 226270 | -6655 | CP-SAT list, Redei-class packing, `q = 11` |
+| 5 | 15 | 13 | 542659 | PR `#91` | 522886 | -19773 | CP-SAT list, Redei-class packing, `q = 13` |
+| 6 | 11 | 9 | 761076 | PR `#91` | 708588 | -52488 | Baer-v3 grid, `q = 9` |
 
 Built from: nothing as starting arrays or ingredients (all 22 arrays are built from scratch over `GF(q)`; no existing table arrays and no Torres-Jimenez arrays were used as starts or ingredients). Conceptual and published foundations:
 - Bush (1952, `oa-bush1952`): orthogonal arrays `OA(q^t; t, q + 1, q)` via polynomial evaluation over `GF(q)`.
@@ -59,7 +81,7 @@ Documentation and logs at the pinned commit:
 AI tools used: yes
 Extent of AI use: The mathematical analysis, the Python scripts, the CP-SAT runs, the verification runs, and the text of this submission were produced by AI systems (Gemini, Claude, and Antigravity). The submitter has no formal training in combinatorics. He directed the project, approved each step, and takes responsibility for the submission.
 
-Verification: Each of the 22 arrays was regenerated byte-identically (SHA-256) from the pinned commit and verified exhaustively with `ca_verify` (https://github.com/Justus42/covering-arrays-theory/blob/4e11c365fc1175bac1eb59bedbcb6dd953d4640b/verifiers/ca_verify.c), with the standalone Python verifier `verify_independent.py` (https://github.com/Justus42/covering-arrays-theory/blob/4e11c365fc1175bac1eb59bedbcb6dd953d4640b/verifiers/verify_independent.py), and with a third independent C counter `zaehler.c` (https://github.com/Justus42/covering-arrays-theory/blob/4e11c365fc1175bac1eb59bedbcb6dd953d4640b/scripts/pruefer/zaehler.c; five of the 22 arrays were also checked independently with `np_count.py`). Negative controls (one row deleted) fail on all three verifiers.
+Verification: Each of the 22 arrays was regenerated byte-identically (SHA-256) from the pinned commit and verified exhaustively with `ca_verify` (https://github.com/Justus42/covering-arrays-theory/blob/4e11c365fc1175bac1eb59bedbcb6dd953d4640b/verifiers/ca_verify.c), with the standalone Python verifier `verify_independent.py` (https://github.com/Justus42/covering-arrays-theory/blob/4e11c365fc1175bac1eb59bedbcb6dd953d4640b/verifiers/verify_independent.py), and with a third, separately written C counter `zaehler.c` (https://github.com/Justus42/covering-arrays-theory/blob/4e11c365fc1175bac1eb59bedbcb6dd953d4640b/scripts/pruefer/zaehler.c; 21 arrays locally on 2026-11-29, `CA(428125; 4, 27, 20)` in GitHub Actions run `46252032700`, https://github.com/Justus42/covering-arrays-theory/actions/runs/46252032700). Five of the 22 arrays were also counted with `np_count.py`, an unpublished ad-hoc script of the reviewing session (not in the repository). Negative controls (last row deleted) fail on all three programs.
 
 Open items:
 - The literature check is not exhaustive. In particular, Bruen, Mazzocca, and Polverino (2010, "Blocking sets, linear groups and transversal designs", Quaderni di Matematica, `doi:10.4399/97888548357195`) could only be checked bibliographically (abstract and full text inaccessible), and a prior connection to embedded transversal designs / covering arrays is not excluded.

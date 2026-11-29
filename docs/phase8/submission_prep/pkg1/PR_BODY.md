@@ -1,5 +1,5 @@
 Name: Justus Jeserigk
-Email: <durch Justus vor Einreichung bestaetigen — gleicher oeffentlicher Dev-Alias wie PR #88>
+Email: j.jeserigk.dev@outlook.de
 Affiliation: Independent researcher
 ORCID: 
 
