@@ -80,4 +80,5 @@ Abkürzungen der Leser: **PC** = Claude im Prüferchat, **AG** = Antigravity, **
 
 - **Datenquellen:** `chrispbsmolen/ca-tools` (Tabellenstände je Commit), `aadwyer/CA_Database` (nicht durchgesehen), NIST- und Colbourn-Tabellen (nicht abgeglichen); siehe L8 §6 und L9 §3.
 - **Weitere Vermerke:** [`LITERATURE_CHECK_PGL_CCL.md`](LITERATURE_CHECK_PGL_CCL.md) (PR `#88`) und [`LITERATURE_CHECK_T4_NEARBUSH.md`](LITERATURE_CHECK_T4_NEARBUSH.md) gehörten nicht zum Auftrag und sind hier noch nicht eingetragen.
+- [`LITERATURE_CHECK_CAN_QPLUS2.md`](LITERATURE_CHECK_CAN_QPLUS2.md) (29.11.2026): Literaturkarte `CAN(t, q+2, q)`, `t >= 4`; Quellen dort, nicht im Register.
 - **Standardsätze ohne Literaturangabe im Repo**, z. B. der Heiratssatz von Hall (M3 Satz 3) oder Ruzsa–Szemerédi (Dok. A §4.2).
