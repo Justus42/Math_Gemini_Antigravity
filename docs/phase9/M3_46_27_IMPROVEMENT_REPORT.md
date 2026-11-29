@@ -4,7 +4,7 @@
 - **Branch:** `exp/phase9-biaffine-3d` (Erstfassung Basis `00c3653`; Regel-2d-Prüfstand `a5fff87`; Korrekturstand K4–K9 nach Gutachten GPT 6.2 Sol [PR `#62`], Stand `2026-11-28`)
 - **Zielmodell:** 3D-biaffines Modell `M_3(R_3)` im Modus `full-bg3` (`k = q + 3`, `3 <= t <= q`, `|D_1| = |N_2| = q^2`)
 - **Governance:** `verifiers/`, `submission/`, `staging/`, `results/phase7*`, `data/phase8_baer/`, `results/phase8_baer/` strikt unverändert; alle ausgerollten CAs ausschließlich unter `/tmp/phase9_m3/`; `ca-tools@b689967` strikt read-only.
-- **Belegstatus:** Streng getrennt nach `LP-Vorhersage` (asymptotisch) / `Argument mit offenen Lemmata` / `suff=0` / `check_m3=0` / `Dual-Verify PASS (in /tmp)` / `Regel-2d-Erstprüfung mit Beanstandungen (K4–K9 eingearbeitet, Abnahme offen)`.
+- **Belegstatus:** Streng getrennt nach `LP-Vorhersage` (asymptotisch) / `Argument mit offenen Lemmata` / `suff=0` / `check_m3=0` / `Dual-Verify PASS (in /tmp)` / `Regel-2d-Erstprüfung mit Beanstandungen (K4–K9 eingearbeitet, vom Prüferchat auf `9d8e992` abgenommen)`.
 
 ---
 
@@ -153,15 +153,15 @@ Verglichen gegen das kleinste `N` mit `k' >= k = q + 3` aus `ca_table.csv.gz` / 
 | `7` | `10` | `6` | **`208201`** | `212660` | `-4459` | `218491` (`k'=11`) | **`-10290`** | **Dual-Verify PASS** (`/tmp`, `P9-M3-T5T6-DUAL` @ `01ba201`) |
 | `8` | `11` | `4` | **`7312`**\* | `7440` | `-128` | `7680` (`k'=15`) | **`-368`**\* | **Dual-Verify PASS** (`/tmp`, `P9-M3-OPT-DUAL`)\* |
 | `8` | `11` | `5` | **`58496`** | `59520` | `-1024` | `61440` (`k'=13`) | **`-2944`** | **Dual-Verify PASS** (`/tmp`, `P9-M3-T5T6-DUAL` @ `01ba201`) |
-| `8` | `11` | `6` | `467968` | `476160` | `-8192` | `491520` (`k'=12`) | `-23552` | `check_m3=0` (CI ausstehend, `verify-phase9-m3.yml`) |
+| `8` | `11` | `6` | `467968` | `476160` | `-8192` | `491520` (`k'=12`) | `-23552` | **Dual-Verify PASS** (Actions `46191417356`, `main @ 5e6cb51`) |
 | `9` | `12` | `4` | **`11871`** | `11916` | `-45` | `12393` (`k'=17`) | **`-522`** | **Dual-Verify PASS** (`/tmp`, `P9-M3-OPT-DUAL`) |
 | `9` | `12` | `5` | **`106839`** | `107244` | `-405` | `111537` (`k'=14`) | **`-4698`** | **Dual-Verify PASS** (`/tmp`, `P9-M3-T5T6-DUAL` @ `01ba201`) |
-| `9` | `12` | `6` | `961551` | `965196` | `-3645` | `1003833` (`k'=12`) | `-42282` | `check_m3=0` (CI ausstehend, `verify-phase9-m3.yml`) |
+| `9` | `12` | `6` | `961551` | `965196` | `-3645` | `1003833` (`k'=12`) | `-42282` | **Dual-Verify PASS** (Actions `46191417356`, `main @ 5e6cb51`) |
 | `11` | `14` | `4` | **`26587`** | `26994` | `-407` | `27544` (`k'=14`) | **`-957`** | **Dual-Verify PASS** (`/tmp`, `P9-M3-OPT-DUAL`) |
 | `11` | `14` | `5` | **`292457`** | `296934` | `-4477` | `307461` (`k'=15`) | **`-15004`** | **Dual-Verify PASS** (`/tmp`, `P9-M3-T5T6-DUAL` @ `01ba201`) |
 | `11` | `14` | `6` | `3217027` | `3266274` | `-49247` | `3528481` (`k'=15`) | `-311454` | `check_m3=0` (`> 50 MiB`, nicht ausgerollt) |
 | `13` | `16` | `4` | **`52338`** | `53144` | `-806` | `54925` (`k'=21`) | **`-2587`** | **Dual-Verify PASS** (`/tmp`, `P9-M3-OPT-DUAL`) |
-| `13` | `16` | `5` | `680394` | `690872` | `-10478` | `714025` (`k'=16`) | `-33631` | `check_m3=0` (CI ausstehend, `verify-phase9-m3.yml`) |
+| `13` | `16` | `5` | `680394` | `690872` | `-10478` | `714025` (`k'=16`) | `-33631` | **Dual-Verify PASS** (Actions `46191417356`, `main @ 5e6cb51`) |
 | `13` | `16` | `6` | `8845122` | `8981336` | `-136214` | `9651421` (`k'=16`) | `-806299` | `check_m3=0` (`> 50 MiB`, nicht ausgerollt) |
 
 ---
