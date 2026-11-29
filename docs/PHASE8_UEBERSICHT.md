@@ -1,5 +1,7 @@
 # Phase 8: Klassen ohne volle Gerade (`k = q + 2`, `v = q`) — Übersicht
 
+> **Überholt (29.11.2026).** Die Tabellen unten sind der Stand vom 27.11.2026, 01:39 MEZ. Aktueller Stand: [`THEOREMS.md`](THEOREMS.md) §0 und §1; die Argumente stehen ausgeschrieben in [`PHASE8_ARGUMENTE.md`](PHASE8_ARGUMENTE.md).
+
 - Stand: 2026-11-27, 01:39 MEZ. Autor: Claude (Phase-8-Chat). Branch `claude/phase8-klassen-ohne-gerade`.
 - Vergleichsstand: dieses Repo `main @ d04a97b`; `chrispbsmolen/ca-tools @ f682ba3` (27.11., 01:38 MEZ per `git fetch`; die `37` Zeilen aus PR `#91` stehen dort noch nicht in `table/ca_frame.csv`).
 - **Rolle:** Der Phase-8-Chat hat die Bauart entwickelt **und** gerechnet. Er ist damit nicht ihr Prüfer. Nichts hier ist von einem unbeteiligten Modell oder Menschen gelesen. Kein Neuheitsanspruch.
