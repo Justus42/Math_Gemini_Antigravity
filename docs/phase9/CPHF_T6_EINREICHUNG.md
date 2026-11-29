@@ -1,0 +1,112 @@
+# Phase 9B: Einreichungsvorbereitung `CPHF(2; k, q, 6)` (`docs/phase9/CPHF_T6_EINREICHUNG.md`)
+
+- **Stand:** 29.11.2026, Claude (Phase-9B-Chat, Auftrag von Fable über Justus). Branch `phase9b/cphf-t6-einreichung` ab `main @ 69a83c1`.
+- **Übernahme aus PR `#55`** (`exp/phase9-cphf-t6-pencil @ 26434fa`): `data/phase9_cphf_t6/` (`SHA256SUMS` 8/8 OK), `docs/phase9/CPHF_T6_*.md` (4 Dateien), `scripts/phase9_ap1_analyze.py`, `scripts/phase9_cphf_t6_check.py`, `scripts/phase9_cphf_t6_pencil.c`, `scripts/phase9_cphf_t6_verify.c`, `scripts/phase9_t6_pencil_scan.c`. **Nicht übernommen:** `STATUS.md` und `docs/RUN_LOG.md` (Vorschläge in §6).
+- **Paket:** [`submission_prep_cphf_t6/`](submission_prep_cphf_t6/) mit `certificates.csv`, `CPHF_2_20_11_6.txt`, `CPHF_2_27_17_6.txt`, `HOW.md`, `PR_BODY.md`, `SHA256SUMS`. Slug-Vorschlag: `jeserigk-phase9b-cphf-t6-2026-11`.
+- **Keine Außenwirkung.** Nichts eingereicht; Freigabe durch Justus.
+
+## 1. Kandidaten
+
+| Familie | Array | Datei (Repo) | Spalten gestrichen | Tabelle `ca-tools @ 2be5ad6` (bei `k' >= k`) | gleiches `N` bei |
+| --- | --- | --- | --- | --- | --- |
+| `CPHF(2; 20, 11, 6)` | `CA(3543111; 6, 20, 11)` | `data/phase9_cphf_t6/cphf_q11_k20_punc.json` | `0, 2, 17, 19` | `5300031` (`k' = 21`, CITED, „4-Restricted SCPHF RE (CL)“) | `(6, 19, 11) = 3543111`, Bai paper B (VERIFIED) |
+| `CPHF(2; 27, 17, 6)` | `CA(48275121; 6, 27, 17)` | `data/phase9_cphf_t6/cphf_q17_k27_punc.json` | `0, 2, …, 16` (9 Spalten) | `72412673` (`k' = 27`, CITED, „SCPHF Random Extension (CLS)“) | `(6, 26, 17) = 48275121`, Bai paper B (VERIFIED) |
+
+`N = 2q^6 - q` (affine Ausrollung nach Sherwood, Martirosyan und Colbourn). **Wortwahl:** jeweils „eine Spalte mehr als `CPHF(2; 19, 11, 6)` bzw. `CPHF(2; 26, 17, 6)` von Bai (paper B) bei gleichem `N`“; gegenüber der Tabelle „kleiner als die Tabelle am Commit `2be5ad6` bei dieser Spaltenzahl“. Kein „neu“, kein „Rekord“.
+
+`CPHF(2; 21, 13, 6)` (`cphf_q13_k21_punc.json`) ist kein Kandidat: Bai hat `k = 22` bei `q = 13`.
+
+## 2. Prüfungen (je Kandidat)
+
+| Prüfung | `q = 11, k = 20` | `q = 17, k = 27` | Belegart |
+| --- | --- | --- | --- |
+| eigener C-Prüfer `scripts/phase9_cphf_t6_verify.c` (alle 6-Mengen) | `unc = 0` von `38760`; Neg. doppelte Spalte `3060`, Nullspalte `11628` | `unc = 0` von `296010`; Neg. `12650`, `65780` | gerechnet, 29.11. |
+| eigener Python-Prüfer `scripts/phase9_cphf_t6_check.py --verify-json` | `unc = 0`; Neg. `3060` | `unc = 0`; Neg. `12650` | gerechnet, 29.11. |
+| Neuaufbau aus den Parametern (`--rebuild-check`) | gleich | gleich | gerechnet (Regel 2e) |
+| Umwandlung in die affine Form, eigene Rangprüfung (`--selfcheck`) | `unc = 0` | nicht gelaufen | gerechnet |
+| `ca-tools` `tools/cphf/cphfcheck.c` (SHA-256 `25349e3a…`), Modi `full` und `auto` | `uncovered 0`; Neg. Zeile 2 = Zeile 1: `2820`, ein Eintrag ersetzt: `291` | `uncovered 0`; Neg. `14787`, `759` | drittes Programm (Regel 2d), gerechnet |
+| `ca-tools` `tools/check_certificates.py --light` und exakt (lokale Kopie, Ordner unter `submissions/`) | PASS, `exceeds_table`, VERIFIED-Plan | PASS, `exceeds_table`, VERIFIED-Plan | gerechnet |
+| Ausrollung `cphfcheck expand … affine`, SHA-256 des Arrays | `2db2ad30a967bb9ce52b2e8be1885cc2b54a47da94c41d8009dc0889d567da99` | `858683b2d49bd8472fe7bcc6ba5746e9bd66d14fe2659a1b1f13361794f92cf2` (als Datenstrom) | gerechnet; gleich dem Wert von `check_certificates.py` |
+| `verifiers/ca_verify` auf dem ausgerollten Array | **nicht gelaufen** (Prozess beim Einlesen von 3,5 Mio. Zeilen beendet, Speichergrenze der Sitzung) | nicht versucht | offen; ersetzt durch den Brückentest §8 und den Regelvorschlag §7 |
+| `verifiers/verify_independent.py` auf dem ausgerollten Array | nicht gelaufen | nicht gelaufen | **Abweichung von `RULES.md` §3, offen bis zur Entscheidung über §7** |
+| `pr_contact.py` auf `PR_BODY.md` | PASS | | gerechnet |
+
+## 3. Regel 2a/2b (live, 29.11.2026)
+
+- **2a:** `chrispbsmolen/ca-tools` HEAD `2be5ad698b2d84eed71d9bd1839c5d32d7153664` (`2026-11-29T05:56:48Z`, per `git ls-remote` bestätigt); Abgleich mit `scripts/pruefer/tabelle.py` gegen `ca_frame.csv`, `ca_table.csv.gz`, `derived.csv`: beide Zellen kleiner (Tabelle §1).
+- **2b:** Offene Pull Requests nach `refs/pull/*/merge`: `#98`, `#99`, `#100`, `#101` (eigener, Phase 8 Paket 1). Keiner hat eine Zeile mit `t = 6` und `v = 11` oder `17` (alle hinzugefügten `submissions/*.csv` gelesen). Offene Issues (Seitenabruf): `#85`, `#86`. `#86` sucht Arrays für Größen, die die Tabelle nur zitiert; beide Vergleichswerte sind CITED. Die GitHub-API von `ca-tools` war in dieser Sitzung gesperrt; ein Seitenabruf der PR-Liste lieferte einen veralteten Stand (31.10.) und wurde nicht verwendet.
+
+## 4. Regel 2c (Herkunft) und Vergleich mit Bais Familien
+
+Gelesen: Bai, paper B, `v2` (alphaXiv-Index), S. 1–3, 11–12, 17–20. Eintrag in [`../LITERATURE.md`](../LITERATURE.md) (Bai2026-Singer, SMC2006).
+
+- **Muster:** Theorem 3.2 (Stärke 4): Zeile 1 zwei Bahnen der symmetrischen Potenz eines Singer-Zyklus von `PG(1, q)`, Zeile 2 zwei Bahnen einer zyklischen Gruppe der Ordnung `q + 1` auf Kegelschnitten eines Büschels. Unsere Familien übertragen dieses Muster auf `t = 6`: Zeile 1 `Sym^5`-Bahnen, Zeile 2 zwei Bahnen in den beiden Hyperebenen eines Büschels. Die Parameter wurden durch Suche gefunden.
+- **Bais `t = 6`-Familien** (`ca-tools` `submissions/bai-xundi-2026-11-cphf/CPHF_2_19_11_6.txt`, SHA-256 `cd0ed1ae…`, und `CPHF_2_26_17_6.txt`, `95b0450b…`, am Commit `2be5ad6`) sind dort als „t = 6 analogue of the two-orbit Singer family T(rho, tau)“ beschrieben, also nach dem Muster von Theorem 6.2 mit Singer-Bahnen in beiden Zeilen. Paper B §6 nennt sie Computerergebnisse ([4, §7.2] = Fassung 1).
+- **Vergleich** mit [`scripts/pruefer/cphf_hyperebenen_invariante.py`](../../scripts/pruefer/cphf_hyperebenen_invariante.py) (`28 s`). Die Invariante je Zeile ist die größte Zahl von Punkten in einer Hyperebene von `PG(5, q)`, die Zahl solcher Hyperebenen und die Zahl der abhängigen 6-Mengen:
+
+| Familie | Zeile 1 | Zeile 2 |
+| --- | --- | --- |
+| Bai `CPHF(2; 19, 11, 6)` | `8` (9 Hyperebenen), `1949` abhängig | `8` (9), `1949` |
+| unsere `CPHF(2; 20, 11, 6)` | `8` (8), `2820` | `10` (2), `2912` |
+| Bai `CPHF(2; 26, 17, 6)` | `9` (8), `11090` | `9` (8), `11090` |
+| unsere `CPHF(2; 27, 17, 6)` | `8` (45), `14787` | `18` (1), `29781` |
+
+- **Ergebnis zu Frage 1 (Darstellbarkeit, Teilfamilie):**
+  - In jedem Mitglied unserer Parametrisierung (`scripts/phase9_cphf_t6_check.py`, `build_parametric_rows`) liegt Bahn A von Zeile 2 in `x_6 = 0` und Bahn B in `x_5 = 0`, je mit `q + 1` Punkten. Jede Auswahl von 19 der 24 Spalten (`q = 11`) lässt in Zeile 2 mindestens 10 Punkte in einer Hyperebene, jede Auswahl von 26 der 36 Spalten (`q = 17`) mindestens 13.
+  - Bais Familien haben in **keiner** Zeile mehr als 8 bzw. 9 Punkte in einer Hyperebene. Die Zahl ändert sich nicht unter Basiswechsel je Zeile, Skalierung einzelner Vektoren, Spaltenpermutation oder Vertauschen der Zeilen, und Streichen von Spalten kann sie nur senken.
+  - **Bais Familien sind also weder in unserer Parametrisierung darstellbar noch eine Teilfamilie eines Mitglieds.** Es sind andere Familien einer anderen Bauart: Zeile 2 ist verschieden, Zeile 1 hat dieselbe Form (`Sym^5`-Singer-Bahnen). Belegart: gerechnet, mit einem Argument über die Invariante.
+- **Wortwahl danach:**
+  - „Bauart nach dem Muster von Bai (paper B, Thm. 3.2), auf `t = 6` übertragen, Parameter durch Suche gefunden; Bais `t = 6`-Familien bei gleichem `N` sind anders gebaut (Muster Thm. 6.2).“
+  - „Hyperebenen-Büschel“ wird **nicht** als eigene Bauart geführt. Das Büschel in Zeile 2 ist Bais Muster aus Thm. 3.2; eigen ist nur die Übertragung auf `t = 6` mit gesuchten Parametern, ohne Neuheitsaussage.
+- **Belegart der Herkunft:** Lektüre von paper B in Teilen. Ob Bai die Übertragung von Thm. 3.2 auf `t = 6` irgendwo untersucht hat, ist in den gelesenen Seiten nicht zu sehen. Paper B §6 sagt nur, dass die zweite Zeile von Thm. 3.2 für `t = 5` kein Analogon hat.
+
+## 5. Offen vor einer Einreichung
+
+1. Freigabe durch Justus (Regel 1).
+2. ~~Abweichung von `RULES.md` §3~~ **erledigt:** Justus hat den Regelzusatz „CPHF-Zertifikate“ am 29.11.2026 angenommen, mit zwei Schärfungen (Aussage zu `ca_verify` je Einreichung; Brücke nur für denselben Konverter-Commit und dieselbe Ausrollart, Programme mit Commit). Er steht jetzt in `RULES.md` §3. Erfüllung für dieses Paket: §9.
+3. Regel 2a/2b am Einreichungstag wiederholen.
+4. Eingereicht wird erst nach der ersten Reaktion des Maintainers auf PR `#101` (Phase 8, Paket 1); Entscheidung Justus, 29.11.2026.
+
+## 6. Vorschläge für den Einreichungs-Chat (nicht eingetragen)
+
+**`docs/RUN_LOG.md`, neue Zeile:**
+
+`| P9B-CPHF-PREP | 2026-11-29 / Phase 9B Einreichungsvorbereitung (Claude, Branch phase9b/cphf-t6-einreichung ab main @ 69a83c1) | CPHF(2; 20, 11, 6) → CA(3543111; 6, 20, 11); CPHF(2; 27, 17, 6) → CA(48275121; 6, 27, 17) | Übernahme aus PR #55 (data/scripts/docs), Umwandlung in affine Form (scripts/phase9_cphf_t6_to_catools.py --rebuild-check), eigene Prüfer C + Python, ca-tools cphfcheck.c (full/auto) und check_certificates.py (light + exakt), Regel 2a/2b gegen ca-tools @ 2be5ad6 | deterministisch, keine Suche | < 30 s je Schritt | n/a | beide unc = 0 in drei Programmen; Neg.-Kontrollen FAIL; exceeds_table 5300031 / 72412673; Array-SHA 2db2ad30… / 858683b2…; Bais t=6-Familien per Hyperebenen-Invariante nicht in unserer Parametrisierung; Brückentest q = 5, 7 mit ca_verify und verify_independent.py POS/NEG bestanden | Paket docs/phase9/submission_prep_cphf_t6/ vorbereitet; Dual-Verifikation am Array für q = 11, 17 nicht gelaufen (Regelvorschlag §7 offen); keine Außenwirkung |`
+
+**`STATUS.md`, neuer Abschnitt oder Punkt unter Phase 9:**
+
+`- **Phase 9B CPHF t = 6, Einreichungsvorbereitung (29.11.2026, Branch phase9b/cphf-t6-einreichung):** zwei Familien CPHF(2; 20, 11, 6) und CPHF(2; 27, 17, 6), Bauart nach dem Muster von Bai (paper B, Thm. 3.2) auf t = 6 übertragen, Parameter durch Suche; je eine Spalte mehr als Bais anders gebaute t = 6-Familien bei gleichem N (3543111 bzw. 48275121), kleiner als ca-tools @ 2be5ad6 bei dieser Spaltenzahl (5300031 bzw. 72412673). Drei Prüfprogramme (eigen C, eigen Python, ca-tools cphfcheck.c) unc = 0; check_certificates.py PASS; Brückentest q = 5, 7 mit beiden Verifiern bestanden; Abweichung von RULES.md §3 (keine Dual-Verifikation am Array für q = 11, 17) offen bis zur Entscheidung über den Regelvorschlag. Paket in docs/phase9/submission_prep_cphf_t6/, Vermerk docs/phase9/CPHF_T6_EINREICHUNG.md. Einreichung gesperrt bis Freigabe durch Justus. PR #55 geschlossen (Inhalte übernommen).`
+
+## 7. Vorschlag für `RULES.md` (Fassung vor der Entscheidung; angenommen mit Schärfungen, siehe `RULES.md` §3)
+
+Neuer Absatz unter §3 „Dual-Verification & Dokumentationspflicht“:
+
+> **CPHF-Zertifikate.** Wird ein Covering Array als covering perfect hash family (CPHF) eingereicht, ist das Prüfobjekt die Familie. Sie wird von drei unabhängigen Programmen über alle `t`-Mengen von Spalten geprüft (mindestens eines davon fremd, z. B. `cphfcheck.c` von `ca-tools`), jeweils mit Negativkontrolle. `ca_verify` läuft auf dem ausgerollten Array, wo Speicher und Zeit es erlauben. `verify_independent.py` entfällt für diese Arrays. Die Kette Familie → Array (Ausrollregel, auch affin) ist einmal an kleinen Fällen mit beiden Verifiern positiv und negativ belegt (§8 dieses Vermerks) und wird bei einer Änderung der Ausrollung wiederholt.
+
+Begründung: Die Ausrollung nach Sherwood, Martirosyan und Colbourn macht aus einer CPHF ein Covering Array. Die Arrays sind hier 3,5 Mio. bzw. 48 Mio. Zeilen lang; `verify_independent.py` ist für diese Größen nicht gebaut, und `ca_verify` scheiterte in der Sitzung am Speicher. `ca-tools` prüft CPHF-Einreichungen selbst nur an der Familie.
+
+## 8. Brückentest Familie → affine Form → Array (q = 5, 7)
+
+Ausgangsdateien `data/phase9_cphf_t6/cphf_q5_k12_stage1.json` und `cphf_q7_k16_stage1.json` (keine gestrichenen Spalten). Arbeitsverzeichnis `/tmp`, Arrays nicht im Repo.
+
+1. `python3 scripts/phase9_cphf_t6_to_catools.py <json> CPHF_2_<k>_<q>_6.txt --rebuild-check --selfcheck`: Neuaufbau gleich Datei, Rangprüfung `unc = 0` (beide).
+2. `cphfcheck CPHF_2_<k>_<q>_6.txt 6 <q> full`: `uncovered 0` (beide).
+3. `cphfcheck … expand CA_<N>_6_<k>_<q>.txt affine`; Negativkontrolle: letzte Zeile gestrichen.
+4. Beide eingefrorenen Verifier (`verifiers/SHA256SUMS` 3/3 OK), positiv und negativ:
+
+| Array | Familie (SHA-256) | Array (SHA-256) | `ca_verify` POS / NEG | `verify_independent.py` POS / NEG |
+| --- | --- | --- | --- | --- |
+| `CA(31245; 6, 12, 5)` | `CPHF_2_12_5_6.txt` (`ae6e047b7bb26132fceb0e82c23be2a3d13a260fdc56cd21ebc876e04d5475e2`) | `5015a819d4cacd93c517571f493a879d591b8e8bd03163f03fb7d1c572b1654d`; NEG (`N = 31244`) `65789599de0bd8b6114c1c69eceb48f70cf2605bb591c013cfaa07130ea0e99c` | rc `0` (`0,16 s`) / rc `1` (`0,16 s`) | rc `0` (`3,6 s`, alle `924` Mengen, `14.437.500` Interaktionen) / rc `1` (`4,1 s`) |
+| `CA(235291; 6, 16, 7)` | `CPHF_2_16_7_6.txt` (`6b973ef5a5014c5a7f5505851617e20a8b29b789abe88f6cb6d7651069c4577c`) | `25ed82d23d8ad73255f24295677d3942252678f111af7555a59304f3a236120d`; NEG (`N = 235290`) `38b263b18ee964839c61846d7283ac2bed7fdd125908d481f0cceef0e267c4a7` | rc `0` (`28,7 s`) / rc `1` (`28,2 s`) | rc `0` (`593,7 s`, alle `8008` Mengen, `942.133.192` Interaktionen) / rc `1` (`561,6 s`) |
+
+Hardware: 2 vCPU, `ca_verify` mit 2 Threads. **Ergebnis:** Die Kette Familie → affine Form (`scripts/phase9_cphf_t6_to_catools.py`) → Array (`cphfcheck expand … affine`) ist an diesen zwei Fällen mit beiden eingefrorenen Verifiern positiv und negativ belegt. Belegart: gerechnet am 29.11.2026. Für `q = 11, 17` gilt dieselbe Kette mit denselben Programmen; die Arrays selbst sind dort nicht mit den Verifiern geprüft (§5 Punkt 2).
+
+## 9. Erfüllung von `RULES.md` §3 „CPHF-Zertifikate“ für dieses Paket
+
+| Punkt | Erfüllung |
+| --- | --- |
+| 1. Drei Programme mit Commit und SHA-256 | (a) `scripts/phase9_cphf_t6_verify.c`, Commit `b6b94b5` (unverändert bis `d8020da`), SHA-256 `8ce713041a90e543…`; (b) `scripts/phase9_cphf_t6_check.py`, Commit `b6b94b5`, `c74b2ddf70a5154d…`; (c) fremd: `chrispbsmolen/ca-tools` `tools/cphf/cphfcheck.c` am Commit `2be5ad6`, `25349e3acdf31e7b…`. Alle drei `0` ungedeckt über alle 6-Mengen, Negativkontrollen schlagen an (§2). |
+| 2. `ca_verify` auf dem Array | **nicht gelaufen**: `CA(3543111; 6, 20, 11)` wurde beim Einlesen wegen der Speichergrenze der Sitzung beendet, `CA(48275121; 6, 27, 17)` nicht versucht. |
+| 3. `verify_independent.py` | entfällt. |
+| 4. Brücke, gleicher Konverter-Commit und gleiche Ausrollart | Brückentest §8 und beide Kandidaten mit demselben Konverter `scripts/phase9_cphf_t6_to_catools.py` (Commit `b6b94b5`, SHA-256 `6a10f52ff5a10576…`) und derselben Ausrollart `cphfcheck … expand … affine` (ca-tools `2be5ad6`). |
+| 5. Ablage | Familien und SHA-256 im Paketordner `submission_prep_cphf_t6/`, Array-SHA-256 und Logs hier (§2, §8); keine Arrays unter `results/`. |

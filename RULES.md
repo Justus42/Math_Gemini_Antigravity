@@ -35,6 +35,13 @@ Ein Kandidat gilt **nur dann** als gültiges Covering Array `CA(N; t, k, v)`, we
 
 Kandidaten, die nur einen Verifier bestehen oder ohne SHA-256-Hash und Verifikations-Log vorliegen, gelten als **ungültig**.
 
+**CPHF-Zertifikate (seit 29.11.2026, Entscheidung Justus zu PR `#69`).** Wird ein Covering Array als covering perfect hash family (CPHF) eingereicht, gilt statt der Punkte 1–2 oben:
+1. Prüfobjekt ist die Familie. Drei unabhängige Programme prüfen sie über alle `t`-Mengen von Spalten, mindestens eines davon fremd (z. B. `tools/cphf/cphfcheck.c` von `chrispbsmolen/ca-tools`), jeweils mit Negativkontrolle. Jedes Programm wird mit Commit (bei fremden Programmen Repo und Commit) und SHA-256 der Quelldatei genannt.
+2. Der Vermerk jeder Einreichung sagt ausdrücklich, ob `ca_verify` auf dem ausgerollten Array lief, mit Ergebnis, oder dass es nicht lief, mit Grund.
+3. `verify_independent.py` entfällt für diese Arrays.
+4. Die Kette Familie → Array ist mit beiden Verifiern positiv und negativ an kleinen Fällen belegt (Brückentest). Die Brücke gilt nur für denselben Konverter-Commit und dieselbe Ausrollart (z. B. `affine`) wie die Einreichung; ändert sich eines davon, wird der Brückentest wiederholt.
+5. Ablage: Familie, SHA-256 von Familie und Array und die Logs stehen im Einreichungsvermerk und im Paketordner; das Array selbst wird nicht unter `results/` abgelegt.
+
 ## 4. Solver- & Branch-Workflow
 
 - **Feature-Branches:** Jegliche Solver-Entwicklung und alle Suchläufe müssen auf einem dedizierten Feature-Branch stattfinden (z. B. `feat/<solver>-<cell>` oder `exp/<cell>-<run>`). Direkte Such-Commits auf `main` sind unzulässig.
