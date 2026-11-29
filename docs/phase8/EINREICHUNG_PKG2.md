@@ -49,10 +49,16 @@
 
 - `HOW.md`: Sitjar-Zeile wie in `jeserigk-ckrs-coset-2026-11`, mit dem Satz, dass der Rahmen auch für `jeserigk-phase8-pkg1-2026-11` gilt; Satz „Related work“ zu Özbudak–Potapov (wörtlich wie beauftragt); Tabellenstand `f5af2d9`.
 - `PR_BODY.md`: Tabellenstand `f5af2d9`; Werte und Differenzen unverändert.
-- `claims.csv` unverändert (`builds_on` wie bei Paket 1; `notes` nennen weiter `2be5ad6`).
-- Hinweis: Die DOI `10.5281/zenodo.24653969` steht bei `ca-tools` nur im Ordner `ozbudak-potapov-2026-11-external`, nicht in `ozbudak-potapov-2026-11`.
+- `claims.csv`: nur `notes` auf den Tabellenstand des Tages (`f5af2d9`), sonst unverändert (`builds_on` wie bei Paket 1).
+- Lesung Fable (19:00 MEZ, Commit `37edc5e`): kein Einwand; der Satz „Related work“ nennt beide Ordner und die DOI `10.5281/zenodo.24653969` als „supplementary record“.
 - **Lesung Fable (29.11.2026, 19:20 MEZ):** Textdiff `cdd9101` gelesen, Sitjar-Zeile und Tabellenstand ohne Befund. Der Satz „Related work“ nennt jetzt beide Ordner und führt die DOI als „supplementary record“. `claims.csv` (Spalte `notes`) nennt weiter `2be5ad6`; beim Bau des Fork-Branchs auf den Commit des Tages setzen. Nach dieser Änderung ist `check_submission` auf dem Ordner zu wiederholen.
 
 ## Gilt nur am Tag
 
 Die Prüfung gilt für `f5af2d9`. Ändert sich der HEAD vor dem Öffnen des PR (zum Beispiel durch den Tabellen-Bot), sind 2a und 2b neu zu rechnen.
+
+## Wiederholung auf dem endgültigen Ordner (19:15 MEZ)
+
+- `ca-tools` HEAD weiter `f5af2d9`; höchste PR-Nummer `#110`; Köpfe `#106`–`#110` unverändert (`8804bcf`, `cca9caf`, `d7841c3`, `70b00d2`, `e2d5647`). 2a und 2b gelten weiter.
+- Ordner mit `HOW.md` aus `37edc5e` und `claims.csv` mit neuen `notes`; Arrays SHA-256 `5/5` gleich.
+- `check_submission.py` (`f5af2d9`, 2 Threads, 15 min): **5/5 PASS, `verified`, `exceeds_table`**, gesamt `266,48 s` (`ca_verify` `18,61 s`, `19,54 s`, `22,84 s`, `26,51 s`, `28,92 s`); Credit-Check ohne Flags; `pr_contact.py` PASS.
