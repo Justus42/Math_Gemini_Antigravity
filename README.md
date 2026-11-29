@@ -1,6 +1,6 @@
 # Covering Arrays aus Nebenklassen von Reed-Solomon-Arrays (`covering-arrays-theory`)
 
-Arbeitsrepo von Justus Jeserigk. Verbindliche Regeln: [`RULES.md`](RULES.md) (Verifikation, Branches, Meldung nach außen) und [`AGENTS.md`](AGENTS.md). Laufender Stand: [`STATUS.md`](STATUS.md), Laufprotokoll: [`docs/RUN_LOG.md`](docs/RUN_LOG.md), Satzregister: [`docs/THEOREMS.md`](docs/THEOREMS.md), Listenregister: [`data/INDEX.csv`](data/INDEX.csv).
+Arbeitsrepo von Justus Jeserigk. Verbindliche Regeln: [`RULES.md`](RULES.md) (Verifikation, Branches, Meldung nach außen) und [`AGENTS.md`](AGENTS.md). Laufender Stand: [`STATUS.md`](STATUS.md), Laufprotokoll: [`docs/RUN_LOG.md`](docs/RUN_LOG.md), Satzregister: [`docs/THEOREMS.md`](docs/THEOREMS.md), Literaturregister: [`docs/LITERATURE.md`](docs/LITERATURE.md), Listenregister: [`data/INDEX.csv`](data/INDEX.csv).
 
 ## 1. Worum es geht
 
