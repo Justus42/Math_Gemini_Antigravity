@@ -2,7 +2,7 @@
 
 - Stand: 2026-11-27, 00:05 MEZ (Zeit der Datei; im Chat stand irrtümlich „ca. 01:00“). Autor: Claude (eigener Chat). Fortsetzung von [`NOTIZ_1_KLASSEN_OHNE_GERADE.md`](NOTIZ_1_KLASSEN_OHNE_GERADE.md).
 - Im Repo abgelegt am 27.11.2026, sonst unverändert. Einstieg und Berichtigungen: [`docs/PHASE8_UEBERSICHT.md`](../PHASE8_UEBERSICHT.md); dort steht auch, dass die geschlossene Formel im Tabellenbereich **nicht** die kleinsten Listen liefert.
-- Vergleichsstand: `Math_Gemini_Antigravity @ e3100f6`, `chrispbsmolen/ca-tools @ 808945f` (seit `e673ab4` zwei
+- Vergleichsstand: `covering-arrays-theory @ e3100f6`, `chrispbsmolen/ca-tools @ 808945f` (seit `e673ab4` zwei
   geänderte Zellen, `(3, 28, 3)` und `(3, 8, 5)`; keine mit `k = q + 2`).
 - **Rollenhinweis:** Rechnung und Argumente eines Prüfers, nicht fremdgeprüft, nichts im Repo. Kein
   Neuheitsanspruch. Nur Primzahlen `q`.
