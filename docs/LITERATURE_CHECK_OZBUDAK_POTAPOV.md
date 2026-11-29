@@ -86,7 +86,7 @@ CKRS Lemma 3.3 …“; `builds_on` = `oa-bush1952;fuse-ckrs2010;polychrome-bai20
 Jeserigk. Paket 2 nennt Sitjar nicht (Paket 3 nur für die zehn CP-SAT-Arrays).
 
 Was für „keine Änderung“ spricht: OP bauen nicht auf uns, wir nicht auf OP; nach HOW/SUPP ist `L_t(R)` kein Sonderfall
-von (a); öffentlich prüfbar sind OP erst seit 29.11. (PRs, Commits ab 19:20 +0300), unsere Bauart seit PR `#91`
+von (a); öffentlich prüfbar sind OP erst seit 29.11. (Zenodo-Record angelegt 15:18 UTC laut JSON-Export; PR-Commits ab 19:20 +0300), unsere Bauart seit PR `#91`
 (gemergt, `builds_on` verlinkt `PHASE7_T2_REDUCTION.md`) und seit 26.11. im Repo.
 
 Was offen bleibt: (i) Der Titel spricht allgemein von „surjections over finite abelian groups“; ob das Manuskript einen
@@ -125,7 +125,7 @@ für `CAN(6, 17, 6)`, `CAN(6, 19, 6)` und `CAN(3, k, 6)`, `k < 10816`, durch Spa
 | ca-tools PR `#103` `5407082`: HOW.md, constructions.csv, phf10816.json (Kopf) | im Repo gelesen (git); `f7540cb` nicht zugänglich |
 | ca-tools PR `#104` `b8223ab`: submissions/HOW.md, external.csv | im Repo gelesen (git) |
 | ca-tools `main @ 2be5ad6`: claims.csv von `#88`, `#91` | im Repo gelesen (git) |
-| Zenodo-Seite `records/24653969` | Seitenabruf gescheitert (29.11., ca. 17:30); Dateiliste, Zitat, Lizenz CC BY 4.0, Typ Dataset nur über Screenshots von Justus (17:29); Beschreibung und Datum: nicht zugänglich |
+| Zenodo-Record `24653969` (Metadaten) | JSON-Export von Justus angehängt, gelesen: `created` 2026-11-29T15:18:49Z, Version v1, Dataset, CC BY 4.0, keine `related_identifiers`/`references`; Seitenabruf selbst gescheitert |
 | Zenodo `README.txt` | von Justus angehängt, gelesen; MD5 `14d7e998…8561899` = MD5 im Record (Screenshot) |
 | Zenodo `supplementary_systems.txt` | von Justus angehängt, Z. 1–135 und Kopfzeilen gelesen; MD5 `e73a2dab…bde5af` = MD5 im Record (Screenshot) |
 | Manuskript „Covering arrays from surjections over finite abelian groups“ | nicht zugänglich (Websuche, kein Treffer) |
