@@ -1,6 +1,6 @@
 # Baer-v2: Korrektheit und Zählformel für alle `q = n^2`
 
-- **Status / Belegart:** Argument (Claude Fable, 29.11.2026, Erzeuger dieses Textes). **Noch nicht von einem unbeteiligten Modell gelesen** (Regel 2d offen). Das Argument benutzt nur die Spezifikation [`BAER_V2_SPEZIFIKATION.md`](BAER_V2_SPEZIFIKATION.md) §1–§2 und Körperarithmetik in `F_q`, keine Literatur.
+- **Status / Belegart:** Argument (Claude Fable, 29.11.2026, Erzeuger dieses Textes). Am 29.11.2026 von einem unbeteiligten Modell gelesen (Regel 2d, `openai/gpt-6.2-sol`): Gesamturteil **„trägt“**, mit zwei Formulierungsbefunden, die in dieser Fassung eingearbeitet sind (Lemma B: Trägerbeschreibung nur für Nichtfüllvorkommen; §7: kein Grenzwert behauptet). Gutachten: [`../openrouter/PHASE8_BAER_V2_REVIEW_gpt-6.2-sol.md`](../openrouter/PHASE8_BAER_V2_REVIEW_gpt-6.2-sol.md). Kein formaler Beweis, kein Urteil eines Menschen vom Fach. Das Argument benutzt nur die Spezifikation [`BAER_V2_SPEZIFIKATION.md`](BAER_V2_SPEZIFIKATION.md) §1–§2 und Körperarithmetik in `F_q`, keine Literatur.
 - **Gezählt:** (a) Für alle `21` Listen in `data/phase8_baer_v2/` stimmt die Zählformel aus §3 (`21/21`), und jedes Baer-Symbol hat auf beiden Seiten genau `q + n` Trägerpunkte (§5). (b) Eigener Nachbau der Spezifikation mit eigener Körperarithmetik ([`scripts/pruefer/baer_v2_nachbau.py`](../../scripts/pruefer/baer_v2_nachbau.py), reine Standardbibliothek, ca. `1 min`): `F_n` für jede Primzahlpotenz `n`, darüber `F_q = F_n[om]` mit `om^2 = e0 + e1*om` (deckt Charakteristik 2 ab). Für `n = 2, 3, 4, 5, 7, 8, 9` sind **alle** `181` zulässigen `(F, r)` gültig (Punktabdeckung, Geradentreffer beider Seiten, Paarabdeckung) mit `|R|` gleich Formel; für `v = q` ergibt das `22, 111, 336, 795, 2905, 4864, 7677`. Zusätzlich `q = 121` (`|R| = 16731`) und `q = 169` (`|R| = 32071`) für `v = q`, `r = floor(n/2)`, beide gültig. Neu gegenüber den Repo-Listen sind `q = 64, 81, 121, 169`. Der Nachbau nummeriert die Körperelemente anders als `GeneralGF`; verglichen werden Gültigkeit und Größe, nicht Bytes.
 - **Geltungsbereich:** Modell `M(R)` mit `k = q + 2`. Die Aussage ist eine **obere Schranke für `min |R|` im Modell**, keine Aussage über `CAN(t, q+2, v)`.
 - **Kein Neuheitsanspruch.** Nicht erfasst: Baer-v3 und der `q = 16`-Hybrid.
@@ -39,7 +39,7 @@ Zusammen mit Satz C.2 ([`NOTIZ_4_UNTERGRENZEN_C1_C2.md`](NOTIZ_4_UNTERGRENZEN_C1
   - `s = 0`, `F >= 1`: die `F^2` Paare werden verteilt, leere Punkte erhalten einen Füllvertreter; zusammen `max(n, F^2)`, und `(n - F)*(F - r) = 0`.
   - `s >= 1`: `F` Punkte mit je `F` Vertretern und `n - F` Punkte mit je `s = F - r`; zusammen `F^2 + (n - F)*(F - r) >= F + (n - F) = n`.
 
-Addition ergibt die Formel in §1. Für `F = n` ist der letzte Term `q`, also `|R| = q^2 + 2*q*n - 2*q - n*r*(n - r)`; das Minimum über `r` liegt bei `r = floor(n/2)`.
+Addition ergibt die Formel in §1. Für `F = n` ist der letzte Term `q`, also `|R| = q^2 + 2*q*n - 2*q - n*r*(n - r)`; das Minimum über `r` **innerhalb dieser Familie** liegt bei `r = floor(n/2)`.
 
 ## 4. Wohldefiniertheit und Punktabdeckung
 
@@ -47,21 +47,23 @@ Addition ergibt die Formel in §1. Für `F = n` ist der letzte Term `q`, also `|
 
 ## 5. Geradentreffer
 
-**Lemma B (Baer-Symbole).** Für `i in Fn_nz` und `j in F_n` treffen der a-Träger und der b-Träger von `K(i, j)` jede nicht-waagerechte Gerade. Abgesehen von Füllvorkommen (nur bei `F = 0`, Symbol `0`) haben beide Träger genau `q + n` Punkte.
+**Lemma B (Baer-Symbole).** Für `i in Fn_nz` und `j in F_n` treffen der a-Träger und der b-Träger von `K(i, j)` jede nicht-waagerechte Gerade. Ohne Füllvorkommen haben beide Träger genau `q + n` Punkte.
 
-*a-Seite.* Auf `d != 0` trägt der Punkt `(c, d)` das a-Symbol `K(i, j)` genau dann, wenn `w2 = i` und `p2((c - i*om)*w) = j`. Sei `(alpha, beta)` eine Gerade und `gamma := beta - i*om`. Auf der Geraden ist `(c - i*om)*w = gamma*w - alpha`. Für `w = w1 + i*om` mit `w1 in F_n` liefert (R1):
+*Füllvorkommen.* Nur bei `F = 0` ist `Fuell` ein Baer-Symbol, nämlich das Symbol `0 = K(Fn[1], Fn[0])`. Es steht dann zusätzlich auf den Geraden mit `w2 = 0` (a-Seite) bzw. `w1 = 0` (b-Seite) und an den Punkten mit `c2 = 0` auf `d = 0`. Diese Vorkommen vergrößern den Träger nur. Der folgende Beweis benutzt deshalb ausschließlich die Richtung „Bedingung erfüllt ⇒ Punkt liegt im Träger“; die Trägergröße `q + n` zählt die Nichtfüllvorkommen.
+
+*a-Seite.* Auf `d != 0` trägt der Punkt `(c, d)` das a-Symbol `K(i, j)`, wenn `w2 = i` und `p2((c - i*om)*w) = j` (für Nichtfüllvorkommen gilt auch die Umkehrung). Sei `(alpha, beta)` eine Gerade und `gamma := beta - i*om`. Auf der Geraden ist `(c - i*om)*w = gamma*w - alpha`. Für `w = w1 + i*om` mit `w1 in F_n` liefert (R1):
 
     p2(gamma*w - alpha) = w1*p2(gamma) + p2(gamma*i*om) - p2(alpha).
 
-Ist `p2(gamma) != 0`, gibt es genau ein `w1 in F_n` mit Wert `j`; das zugehörige `w` ist ungleich `0`, weil `i != 0`. Ist `p2(gamma) = 0`, so ist `p2(beta) = i`, und der Punkt `(beta, 0)` der Geraden liegt auf `d = 0` mit `c2 = i`. Dort erscheint jedes `K(i, j)` genau einmal als a-Symbol (an der Position `l` mit `(t + l) mod n = num(j)`).
+Ist `p2(gamma) != 0`, gibt es genau ein `w1 in F_n` mit Wert `j`; das zugehörige `w` ist ungleich `0`, weil `i != 0`. Ist `p2(gamma) = 0`, so ist `p2(beta) = i`, und der Punkt `(beta, 0)` der Geraden liegt auf `d = 0` mit `c2 = i`. Dort erscheint jedes `K(i, j)` als a-Symbol (als Nichtfüllvorkommen genau einmal, an der Position `l` mit `(t + l) mod n = num(j)`).
 
-*b-Seite.* Auf `d != 0` ist `b = K(i', j')` genau dann, wenn `w1 = i'` und `p1((c - i'*om)*w) = j'`. Mit `gamma' := beta - i'*om` und `w = i' + w2*om`, `w2 in F_n`:
+*b-Seite.* Auf `d != 0` ist `b = K(i', j')`, wenn `w1 = i'` und `p1((c - i'*om)*w) = j'` (für Nichtfüllvorkommen gilt auch die Umkehrung). Mit `gamma' := beta - i'*om` und `w = i' + w2*om`, `w2 in F_n`:
 
     p1(gamma'*w - alpha) = i'*p1(gamma') + w2*p1(gamma'*om) - p1(alpha),
 
-und nach (R2) ist `p1(gamma'*om) = e0*p2(gamma') = e0*(p2(beta) - i')`. Ist `p2(beta) != i'`, gibt es genau ein passendes `w2`. Ist `p2(beta) = i'`, liegt `(beta, 0)` auf `d = 0` mit `c2 = i'`, wo jedes `K(i', j')` genau einmal als b-Symbol erscheint.
+und nach (R2) ist `p1(gamma'*om) = e0*p2(gamma') = e0*(p2(beta) - i')`. Ist `p2(beta) != i'`, gibt es genau ein passendes `w2`. Ist `p2(beta) = i'`, liegt `(beta, 0)` auf `d = 0` mit `c2 = i'`, wo jedes `K(i', j')` als b-Symbol erscheint (als Nichtfüllvorkommen genau einmal).
 
-*Trägergröße.* a-Seite: `n` Geraden mit `w2 = i`, auf jeder `n` Punkte (die Abbildung `c -> p2((c - i*om)*w)` ist `F_n`-affin und surjektiv), dazu `n` Punkte auf `d = 0`; zusammen `q + n`. b-Seite analog.
+*Trägergröße (Nichtfüllvorkommen).* a-Seite: `n` Geraden mit `w2 = i`, auf jeder `n` Punkte (die Abbildung `c -> p2((c - i*om)*w)` ist `F_n`-affin und surjektiv), dazu `n` Punkte auf `d = 0`; zusammen `q + n`. b-Seite analog.
 
 **Vollgeraden-Symbole.**
 - `V_m` mit `m < r`: a-Seite konstant `V_m` auf der Geraden `w = Fn_nz[m]` (`w2 = 0`, `iota1 = m < r`); b-Seite konstant `V_m` auf `w = Fn_nz[m]*om` (`w1 = 0`, `iota2 = m`). Eine volle Waagerechte trifft jede nicht-waagerechte Gerade.
@@ -79,7 +81,7 @@ Da `c -> c*w` bijektiv ist und `(p1, p2)` die Koordinaten sind, nimmt `(a, b)` j
 **(V, K).** Sei `(V_m, K(i', j'))` gegeben, `iota' := nz_idx(i')`.
 - *`m < r`, `iota' = m`:* Auf der Geraden `w = i'` (`w2 = 0`) ist `a = V_m` konstant und `b = K(i', p1((c - i'*om)*i')) = K(i', i'*p1(c))` nach (R1), weil `p1(i'^2*om) = 0`. Über `c` durchläuft `i'*p1(c)` ganz `F_n`.
 - *`m < r`, `iota' >= r`:* Auf `w = i'` ist `a = V_{num(i'*p2(c))}`, falls dieser Index kleiner als `r` ist, und `b = K(i', i'*p1(c))`. Wähle `c` mit `i'*p2(c) = Fn[m]` und `i'*p1(c) = j'`.
-- *alle übrigen Fälle* (`iota' < r` mit `iota' != m`, oder `m >= r`): Dann liegt `V_m` in `L(iota')` an einer festen Position `l0`. An den `n` Punkten `c = c1 + i'*om` auf `d = 0` steht der Vertreter `(c, 0, V_m, K(i', Fn[(t + l0) mod n]))` mit `t = num(c1)`; über `t = 0, ..., n - 1` werden alle `j'` erreicht.
+- *alle übrigen Fälle* (entweder `m < r` und `iota' < r` mit `iota' != m`, oder `m >= r`): Dann liegt `V_m` in `L(iota')` an einer festen Position `l0`. An den `n` Punkten `c = c1 + i'*om` auf `d = 0` steht der Vertreter `(c, 0, V_m, K(i', Fn[(t + l0) mod n]))` mit `t = num(c1)`; über `t = 0, ..., n - 1` werden alle `j'` erreicht.
 
 Die Fallunterscheidung ist vollständig: `m < r` mit `iota' = m`, `m < r` mit `iota' >= r`, `m < r` mit `iota' < r` und `iota' != m`, sowie `m >= r`.
 
@@ -94,6 +96,6 @@ Damit sind alle `(q - n + F)^2 = v^2` Paare gedeckt. ∎
 
 ## 7. Offen
 
-1. Lesung dieses Arguments durch ein unbeteiligtes Modell (Regel 2d). Kritische Stellen zum Nachrechnen: (R2), die beiden Fälle `p2(gamma) = 0` bzw. `p2(beta) = i'` in Lemma B, und die Vollständigkeit der Fallunterscheidung in **(V, K)**.
-2. Der Koeffizient von `q^(3/2)` in `min |R|` für `v = q` liegt damit im Fenster `[1, 7/4]`. Ob Baer-v3 und der `q = 16`-Hybrid den führenden Koeffizienten senken oder nur den Term der Ordnung `q`, ist aus drei Datenpunkten (`108`, `334`/`332`, `791`) nicht zu entscheiden.
+1. Erledigt: Lesung durch ein unbeteiligtes Modell (Regel 2d, siehe Kopf). Weiter offen: Lesung durch einen Menschen vom Fach oder eine Formalisierung.
+2. Für `v = q` liegt der normierte Überschuss `(min |R| - q^2) / q^(3/2)` damit, sofern Satz C.2 trägt, für jede Quadrat-Primzahlpotenz zwischen `1 - (9/8)/sqrt(q)` und `7/4 - 2/sqrt(q) + ((n mod 2)/4)/q`; `liminf` und `limsup` liegen also in `[1, 7/4]`. **Ob ein Grenzwert existiert, folgt daraus nicht.** Die Schranke `7/4` ist nur das Optimum innerhalb der Familie `R(n, F, r)`. Ob Baer-v3 und der `q = 16`-Hybrid den führenden Term senken oder nur den Term der Ordnung `q`, ist aus drei Datenpunkten (`108`, `334`/`332`, `791`) nicht zu entscheiden.
 3. Der Statuskopf von `BAER_V2_SPEZIFIKATION.md` nennt blinden Nachbau und Regel-2d-Prüfung als ausstehend; er wurde hier nicht geändert.
