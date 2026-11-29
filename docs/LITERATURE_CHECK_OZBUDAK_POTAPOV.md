@@ -125,9 +125,9 @@ für `CAN(6, 17, 6)`, `CAN(6, 19, 6)` und `CAN(3, k, 6)`, `k < 10816`, durch Spa
 | ca-tools PR `#103` `5407082`: HOW.md, constructions.csv, phf10816.json (Kopf) | im Repo gelesen (git); `f7540cb` nicht zugänglich |
 | ca-tools PR `#104` `b8223ab`: submissions/HOW.md, external.csv | im Repo gelesen (git) |
 | ca-tools `main @ 2be5ad6`: claims.csv von `#88`, `#91` | im Repo gelesen (git) |
-| Zenodo-Seite `records/24653969` | nicht zugänglich (Seitenabruf 29.11., ca. 17:30, Client-Fehler) |
-| Zenodo `README.txt` | von Justus angehängt, gelesen (Herkunft aus dem Record nicht selbst geprüft) |
-| Zenodo `supplementary_systems.txt` | von Justus angehängt, Z. 1–135 und Kopfzeilen gelesen; SHA-256 `90f4c77d…c7d676` |
+| Zenodo-Seite `records/24653969` | Seitenabruf gescheitert (29.11., ca. 17:30); Dateiliste, Zitat, Lizenz CC BY 4.0, Typ Dataset nur über Screenshots von Justus (17:29); Beschreibung und Datum: nicht zugänglich |
+| Zenodo `README.txt` | von Justus angehängt, gelesen; MD5 `14d7e998…8561899` = MD5 im Record (Screenshot) |
+| Zenodo `supplementary_systems.txt` | von Justus angehängt, Z. 1–135 und Kopfzeilen gelesen; MD5 `e73a2dab…bde5af` = MD5 im Record (Screenshot) |
 | Manuskript „Covering arrays from surjections over finite abelian groups“ | nicht zugänglich (Websuche, kein Treffer) |
 | SETA-2026-Vortrag | nicht zugänglich (Websuche, kein Treffer) |
 | Eigenes Repo: PHASE7_T2_REDUCTION §1–3, L7 §4, L8 §4, pkg2/pkg3, L9 §2 | im Repo gelesen (git) |
