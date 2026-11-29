@@ -380,3 +380,16 @@ Die Änderungen selbst sind von niemandem gegengelesen. Belegart der Aussagen bl
 - **1.3, Kantenfärbung:** Der Klammerverweis auf „Gupta 1967“ ist gestrichen. Das Argument braucht ihn nicht (Knotenaufspaltung und Satz von König), und der Prüfer-Chat konnte die Angabe nicht belegen. Das ist keine Aussage darüber, ob der Verweis sachlich falsch war.
 
 Auch diese Änderungen sind von niemandem gegengelesen.
+
+## Lesevermerk Claude Fable (CA-Chat), 2026-11-29, 17:50–19:15 MEZ
+
+Zweite Claude-Instanz, kein unbeteiligtes Modell. Gelesen ist der Text im Stand `main @ da671a1`, nur für `v = q`.
+
+- **1.2, Punkt 2:** eigenständig hergeleitet, nicht den Argumenttext gelesen. Trifft die Gerade `c + alpha d = u` die schwere Gerade außerhalb von `A_0(e)`, so ist `u^2 - e^2` ein Nichtquadrat; die beiden Kandidaten `d = (u - eps e)/(alpha + eps e n_0)` haben `1/d + n_0 = (alpha + n_0 u)/(u - eps e)`, ihr Produkt ist `(alpha + n_0 u)^2/(u^2 - e^2)`, also liegt genau einer in `Delta`. Randfälle `alpha + n_0 u = 0` (Gerade durch `O`) und `alpha + eps e n_0 = 0` geprüft.
+- **1.3:** Abdeckung der drei Bedingungen, Kantenfärbung nach Knotenaufspaltung und Zählung nachvollzogen.
+- **1.4, Formel (a):** Algebra und Geltungsbereich nachgerechnet (`j >= 0` verlangt `q >= 19` bzw. `q >= 13`).
+- **1.4, Obergrenze:** Erwartungswert, Varianz und Schlussrechnung nachgerechnet; es ergibt sich `(7/5) q^2 + (8/5) q - 21/10 + q^(3/2)/(4 sqrt 2)`, innerhalb der behaupteten Schranke.
+- **Nicht geprüft:** 1.1, 1.5, die Untergrenze im Skelett, alles zu `v < q`.
+- **Nachbau:** [`phase8/PRIMZAHL_NACHBAU.md`](phase8/PRIMZAHL_NACHBAU.md) (Claude Opus); `scripts/pruefer/primzahl_nachbau.py` hier erneut gelaufen: Exit `0`, `191 s`, die drei Listen-SHA-256 stimmen.
+
+Belegart bleibt: Argument, von einem unbeteiligten Modell gelesen (Stand `b71b035`), kein formaler Beweis.
