@@ -12,7 +12,7 @@ This adds `submissions/jeserigk-phase9b-cphf-t6-2026-11/`: `certificates.csv`, t
 | CPHF(2; 20, 11, 6) | CA(3543111; 6, 20, 11) | one column more than CPHF(2; 19, 11, 6) (Bai, paper B) | 5300031 (row k = 21, CITED) |
 | CPHF(2; 27, 17, 6) | CA(48275121; 6, 27, 17) | one column more than CPHF(2; 26, 17, 6) (Bai, paper B) | 72412673 (CITED) |
 
-Construction: the strength-six analogue of Bai's two-row construction (paper B, `singer-cphf-bai2026`, Theorem 3.2 and Section 6), with other twist parameters and fewer deleted columns; affine expansion of Sherwood, Martirosyan and Colbourn (`cphf-smc2006`). Details, parameters and regeneration commands are in `HOW.md`.
+Construction: after the pattern of Bai's Theorem 3.2 (paper B, `singer-cphf-bai2026`: Singer orbits in row 1, a pencil in row 2), carried to strength six with other parameters found by search, and with a minimum set of columns deleted; affine expansion of Sherwood, Martirosyan and Colbourn (`cphf-smc2006`). Bai's strength-six families at the same N are a different construction (Singer orbits in both rows) and not members of our parametrization; details, parameters and regeneration commands are in `HOW.md`.
 
 Checks run locally: `tools/cphf/cphfcheck.c` (full and auto, 0 uncovered, negative controls fail), two programs of our own over all 6-sets, and `tools/check_certificates.py` on this folder (light and exact: every claim passed, both families estimated at well under one core-second).
 
