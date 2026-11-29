@@ -1,7 +1,8 @@
 # Notiz 4: Verschärfte Untergrenzen im Modell `M(R)` — Satz C.1 (Primzahlen, `91/68`) und Satz C.2 (Quadratzahlen, `-(9/8)q`)
 
-- **Stand:** 2026-11-27 (Branch `exp/phase8-bounds-q16hybrid`).
-- **Belegart (verbindlich):** Informelles Argument aus Vorwärts-Recherche, rechnerisch gegen Listen geprüft, Regel-2d-Prüfung am Sonntag offen.
+- **Stand:** Erstfassung 2026-11-27 (Branch `exp/phase8-bounds-q16hybrid`); auf `main` mit Sammel-PR `#58`, Asymptotik-Reparatur aus PR `#56`, Zitate aus PR `#60`/`#61`; redaktioneller Nachtrag 2026-11-29 (Branch `claude/phase8-phase9-sync-cleanup`).
+- **Belegart (verbindlich):** Informelles Argument aus Vorwärts-Recherche, rechnerisch gegen Listen geprüft. Gelesen von `openai/gpt-6.2-sol` am 28.11.2026 (Urteil je Satz „trägt mit Lücke“, Lücken in der Asymptotik; Reparatur in §2.3 und §3.3 eingearbeitet; [`PHASE8_NOTIZ4_REVIEW_gpt-6.2-sol.md`](../openrouter/PHASE8_NOTIZ4_REVIEW_gpt-6.2-sol.md)). Die Reparatur hat Claude Fable in einem eigenen Chat auf `main @ 5e6cb51` gegengelesen: mathematisch ohne Befund, vier redaktionelle Hinweise, hier umgesetzt (Angabe aus der Übergabe von Justus vom 29.11.2026; der Bericht liegt nicht im Repo).
+- **Geltungsbereich:** Satz C.1 gilt für ungerade Primzahlen `p` mit `v = p`, Satz C.2 für Quadrate von Primzahlpotenzen `q = n^2` mit `v = q`. Nicht erfasst sind Primzahlpotenzen, die weder Primzahl noch Quadrat sind (`q = 8, 27, 32, …`), sowie alle Fälle `v < q`; dort gilt nur die Schranke aus Notiz 3.
 - **Keine Außenwirkung:** Kein PR/Issue gegen `chrispbsmolen/ca-tools`, kein Neuheitsanspruch, kein formaler Beweis.
 - **Skript:** [`scripts/phase8_bounds_c1_c2.py`](../../scripts/phase8_bounds_c1_c2.py) (`std`-only, Laufzeit `< 2 s`).
 
@@ -9,7 +10,7 @@
 
 ## 1. Rahmen und Vorarbeit
 
-Wie in [`docs/PHASE8_ARGUMENTE.md`](../PHASE8_ARGUMENTE.md) und [`docs/phase8/NOTIZ_3_UNTERGRENZE_BAER.md`](NOTIZ_3_UNTERGRENZE_BAER.md) bezeichne `R \subset \mathbb{F}_q^4` eine Vertreterliste für das Stärke-2-Modell `M(R)` mit `v = q`:
+Wie in [`docs/PHASE8_ARGUMENTE.md`](../PHASE8_ARGUMENTE.md) und [`docs/phase8/NOTIZ_3_UNTERGRENZE_BAER.md`](NOTIZ_3_UNTERGRENZE_BAER.md) bezeichne `R` eine Vertreterliste für das Stärke-2-Modell `M(R)` mit `v = q`, also eine endliche Multimenge von Tupeln `(c, d, a, b) \in \mathbb{F}_q^2 \times V^2` mit `V = \{0, \dots, q-1\}` (so in `PHASE8_ARGUMENTE.md`; hier kurz `R \subset \mathbb{F}_q^4` geschrieben). Die Schranken gelten für Multimengen wie für Mengen, denn Streichen doppelter Vertreter erhält die drei Bedingungen und verkleinert `|R|`:
 1. **Punktabdeckung:** Jeder affine Punkt `(c, d) \in \mathbb{F}_q^2` trägt mindestens einen Vertreter `(c, d, a, b) \in R` (insbesondere hat jede Waagerechte `L_d = \{(c, d) : c \in \mathbb{F}_q\}` mindestens `M_d \ge q` Vertreter).
 2. **Geradentreffer:** Für jedes Symbol `s \in \{0, \dots, q-1\}` treffen die Träger `A_s = \{(c, d) : \exists b\,(c, d, s, b) \in R\}` und `B_s = \{(c, d) : \exists a\,(c, d, a, s) \in R\}` jede nicht-waagerechte Gerade `c + \alpha d = u` in `\mathrm{AG}(2, q)`.
 3. **Symbolpaare:** Jedes geordnete Paar `(a, b) \in \{0, \dots, q-1\}^2` tritt bei mindestens einem Vertreter in `R` auf.
@@ -73,7 +74,7 @@ Für jedes `a \in H_A` fixieren wir auf `d(a)` je einen Basisvertreter pro Punkt
    Addition mit `|R| - \Delta_A \ge p h_a + (p - h_a)\mathrm{bl}` aus `(1)` eliminiert `\Delta_A` und liefert `|R| \ge e_{3a}`; symmetrisch mit `\Delta_B` folgt `|R| \ge e_{3b}`.
 
 6. **Schranken `e_{5a}, e_{5b}` (Kopplung über Blokhuis–Brouwer / Bartoli–Héger–Kiss–Takáts Result 3.11):** Zerlege `\Delta_B = \Delta_B^{(H)} + \Delta_B^{(N)}` nach `a \in H_A` bzw. `a \notin H_A`; in `(2)` werden nur Vertreter mit `a \in H_A` benötigt, also `\Delta_A + \Delta_B^{(H)} \ge h_a h_b - S`.
-   Für jedes `a \notin H_A` sei `k_a` die Zahl der Waagerechten `d \in D_B`, die `A_a` meidet. Dann trifft `A_a` mindestens `u_B - k_a` Waagerechte, also gilt nach Blokhuis–Brouwer (1986) / Lemma J
+   Für jedes `a \notin H_A` sei `k_a` die Zahl der Waagerechten `d \in D_B`, die `A_a` meidet. Dann trifft `A_a` mindestens `u_B - k_a` Waagerechte, also gilt nach Blokhuis–Brouwer (1986) (Bartoli–Héger–Kiss–Takáts 2017, Result 3.11) / Lemma J (Notiz 3 §2.1)
    $$|R_a| \ge |A_a| \ge p + (u_B - k_a) - 1 = p + u_B - 1 - k_a.$$
    (Auch im Randfall `u_B = k_a = 0` gilt `|A_a| \ge p > p - 1`.) Auf jeder gemiedenen Waagerechten `d \in D_B` wähle ein `b_d \in B(d)`; das Paar `(a, b_d)` muss außerhalb von `d = d(b_d)` liegen und zählt in `\Delta_B^{(N)}`. Folglich `\Delta_B^{(N)} \ge \sum_{a \notin H_A} k_a`, und damit
    $$|R| \ge p h_a + \Delta_A + (p - h_a)(p + u_B - 1) - \Delta_B^{(N)}.$$
@@ -166,7 +167,7 @@ In allen Fällen ist `E \ge q n - \frac{9}{8} q` (Fall 1: `q n - q \ge q n - \fr
 | 47 | – | **2961** | 1.3404 | `(16, 35, 7, 10, 1)` | – | – |
 | 53 | – | **3764** | 1.3400 | `(18, 41, 6, 13, 1)` | – | – |
 
-*(Bemerkung: Für `p = 5` schließt Satz C.1 die Lücke vollständig auf `34 = 34`, unter Vorbehalt der ausstehenden Regel-2d-Prüfung des Arguments.)*
+*(Bemerkung: Für `p = 5` schließt Satz C.1 die Lücke vollständig auf `34 = 34`. Belegart weiterhin informelles Argument; Lesung durch Sol und Gegenlesen der Reparatur siehe Kopf.)*
 
 ### 4.2 Satz C.2 (Quadrat-Primzahlpotenzen `q = n^2`, `v = q`)
 
