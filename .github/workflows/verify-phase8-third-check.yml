@@ -1,0 +1,213 @@
+name: verify-phase8-third-check
+
+# Manueller Regel-2d-Drittpruefungs-Workflow fuer die 30 Phase-8-Pareto-Zellen (<= 50 MiB).
+# Nutzt den unabhaengigen C-Zaehler scripts/pruefer/zaehler.c (Claude Prueferchat, 26.11.2026)
+# zusaetzlich zu den bereits bestandenen Dual-Verifikationen (ca_verify + verify_independent.py).
+# Nur lesend gegen das Repo: kein Commit, keine Roh-CA-Dateien als Artifact, keine Aussenwirkung.
+
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "Zellumfang: remaining8 (die 8 lokal offenen schweren Zellen), open25 (alle 25 ohne np_count.py) oder all30 (alle 30 Pareto-Zellen)"
+        required: true
+        default: "remaining8"
+        type: choice
+        options: ["remaining8", "open25", "all30"]
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: m
+        env:
+          SCOPE_IN: ${{ inputs.scope }}
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import csv, json, os
+
+          rows = list(csv.DictReader(open("docs/phase8/pareto_le50MiB_b689967.csv")))
+          np_done5 = {
+              (4, 18, 14),
+              (3, 27, 20),
+              (3, 27, 21),
+              (3, 27, 22),
+              (3, 27, 23),
+          }
+          remaining8 = {
+              (4, 27, 20), (4, 27, 21), (4, 27, 22), (4, 27, 23), (4, 27, 24),
+              (4, 29, 24), (4, 29, 25), (5, 18, 14),
+          }
+
+          scope = os.environ["SCOPE_IN"]
+          inc = []
+          for r in rows:
+              key = (int(r["t"]), int(r["k"]), int(r["v"]))
+              if scope == "remaining8" and key not in remaining8:
+                  continue
+              if scope == "open25" and key in np_done5:
+                  continue
+              inc.append({
+                  "t": int(r["t"]),
+                  "k": int(r["k"]),
+                  "v": int(r["v"]),
+                  "N": int(r["N"]),
+                  "q": int(r["k"]) - 2,
+                  "list_path": r["list_path"],
+                  "ca_sha256": r["ca_sha256"],
+                  "ca_bytes": int(r["ca_bytes"]),
+                  "pkg": int(r["package_id"]),
+              })
+          print("matrix=" + json.dumps({"include": inc}))
+          EOF
+
+  third_check:
+    needs: plan
+    name: pkg${{ matrix.pkg }} CA(${{ matrix.N }};${{ matrix.t }},${{ matrix.k }},${{ matrix.v }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      T_VAL: ${{ matrix.t }}
+      K_VAL: ${{ matrix.k }}
+      V_VAL: ${{ matrix.v }}
+      N_VAL: ${{ matrix.N }}
+      Q_VAL: ${{ matrix.q }}
+      LIST_PATH: ${{ matrix.list_path }}
+      SHA_SOLL: ${{ matrix.ca_sha256 }}
+      BYTES_SOLL: ${{ matrix.ca_bytes }}
+      PKG_ID: ${{ matrix.pkg }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Integritaet (verifiers/ READ-ONLY + zaehler.c Build)
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD
+          sha256sum -c verifiers/SHA256SUMS
+          gcc -O3 -march=native -o /tmp/zaehler scripts/pruefer/zaehler.c
+
+      - name: Re-Lift, SHA-256 Check & zaehler.c POS + NEG
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/third_summary
+          python3 - <<'EOF'
+          import hashlib, json, os, subprocess, time
+          from pathlib import Path
+
+          t = int(os.environ["T_VAL"])
+          k = int(os.environ["K_VAL"])
+          v = int(os.environ["V_VAL"])
+          N = int(os.environ["N_VAL"])
+          q = int(os.environ["Q_VAL"])
+          lp = os.environ["LIST_PATH"]
+          sha_soll = os.environ["SHA_SOLL"]
+          bytes_soll = int(os.environ["BYTES_SOLL"])
+          pkg = int(os.environ["PKG_ID"])
+
+          fname = f"CA_{N}_{t}_{k}_{v}.txt"
+          out_path = Path("/tmp") / fname
+          cmd = ["python3", "scripts/phase7_lift.py", "--q", str(q), "--reps", lp, "--check-m", "--t", str(t), "--out", str(out_path)]
+          if v < q:
+              cmd += ["--v", str(v)]
+          t0 = time.time()
+          subprocess.run(cmd, check=True)
+          dt_lift = time.time() - t0
+
+          data = out_path.read_bytes()
+          sha = hashlib.sha256(data).hexdigest()
+          assert sha == sha_soll, f"SHA mismatch: {sha} != {sha_soll}"
+          assert len(data) == bytes_soll, f"Size mismatch: {len(data)} != {bytes_soll}"
+
+          t0 = time.time()
+          p = subprocess.run(["/tmp/zaehler", str(out_path), str(t), str(v), str(N), str(k)], capture_output=True, text=True)
+          dt_pos = time.time() - t0
+          print("POS:", p.stdout.strip(), p.stderr.strip())
+          assert p.returncode == 0, f"POS rc={p.returncode}"
+
+          neg_path = Path("/tmp") / f"neg_{fname}"
+          idx = data.rfind(b"\n", 0, len(data) - 1)
+          neg_path.write_bytes(data[:idx + 1])
+          t0 = time.time()
+          n = subprocess.run(["/tmp/zaehler", str(neg_path), str(t), str(v), str(N - 1), str(k)], capture_output=True, text=True)
+          dt_neg = time.time() - t0
+          print("NEG:", n.stdout.strip(), n.stderr.strip())
+          assert n.returncode == 1, f"NEG rc={n.returncode}"
+
+          out_path.unlink(missing_ok=True)
+          neg_path.unlink(missing_ok=True)
+
+          summary = {
+              "pkg": pkg, "t": t, "k": k, "v": v, "N": N, "file": fname,
+              "sha256": sha, "bytes": len(data),
+              "lift_sec": round(dt_lift, 2),
+              "pos_rc": p.returncode, "pos_sec": round(dt_pos, 2), "pos_out": p.stdout.strip(),
+              "neg_rc": n.returncode, "neg_sec": round(dt_neg, 2), "neg_out": n.stdout.strip(),
+              "status": "PASS",
+          }
+          Path(f"/tmp/third_summary/third_t{t}_k{k}_v{v}.json").write_text(json.dumps(summary, indent=2) + "\n")
+          EOF
+
+      - name: Upload kompaktes JSON-Summary (keine Roh-CA-Dateien)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: third-t${{ matrix.t }}-k${{ matrix.k }}-v${{ matrix.v }}
+          path: /tmp/third_summary/third_t${{ matrix.t }}_k${{ matrix.k }}_v${{ matrix.v }}.json
+          if-no-files-found: warn
+          retention-days: 14
+
+  summarize:
+    needs: third_check
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download kompakte JSON-Summaries
+        uses: actions/download-artifact@v4
+        with:
+          pattern: third-*
+          merge-multiple: true
+          path: /tmp/third_all
+
+      - name: Gesamt-Tabelle in GITHUB_STEP_SUMMARY
+        run: |
+          python3 - <<'EOF'
+          import glob, json, os
+          from pathlib import Path
+
+          rows = [json.loads(Path(p).read_text()) for p in sorted(glob.glob("/tmp/third_all/third_*.json"))]
+          rows.sort(key=lambda r: (r["pkg"], r["t"], r["k"], r["v"]))
+          Path("/tmp/third_all/phase8_third_check_combined.json").write_text(json.dumps(rows, indent=2) + "\n")
+
+          lines = [
+              "## Phase 8 Regel 2d (zaehler.c) Gesamtergebnis",
+              "",
+              "| Pkg | Zelle | `zaehler.c` POS | `zaehler.c` NEG | SHA-256 | Status |",
+              "|:---:|---|---|---|---|:---:|",
+          ]
+          for r in rows:
+              cell = f"`CA({r['N']}; {r['t']}, {r['k']}, {r['v']})`"
+              lines.append(
+                  f"| `pkg{r['pkg']}` | {cell} | `rc={r['pos_rc']}` ({r['pos_sec']}s) | `rc={r['neg_rc']}` ({r['neg_sec']}s) | `{r['sha256'][:16]}...` | **{r['status']}** |"
+              )
+          md = "\n".join(lines) + "\n"
+          print(md)
+          if os.environ.get("GITHUB_STEP_SUMMARY"):
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                  f.write(md)
+          EOF
+
+      - name: Upload kombiniertes JSON-Summary
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase8-third-check-combined
+          path: /tmp/third_all/phase8_third_check_combined.json
+          retention-days: 14
