@@ -5,11 +5,11 @@ Stand 2026-11-29, `main @ ee07193`. Höchstens 4.000 Zeichen: wer etwas einträg
 ## Offene PRs
 
 - **Außen:** [`ca-tools#111`](https://github.com/chrispbsmolen/ca-tools/pull/111), Paket 2 (5 Arrays), eingereicht 29.11.2026 (ca. 19:40 MEZ), Kopf `3d6e3da`, Basis `f5af2d9`; Prüfbericht offen ([Detail](docs/phase8/EINREICHUNG_PKG2.md)). Paket 1: [`ca-tools#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) am 29.11. gemergt (`1ca212f`).
-- **Innen:** keiner.
+- **Innen:** Branch `claude/phase8-pkg3-prep` (Paket-3-Text, Prüfung am Tag; [Detail](docs/phase8/EINREICHUNG_PKG3.md)).
 
 ## Ziele
 
-1. Paket 2 bei ca-tools (#111) bis zum Prüfbericht begleiten. Paket 3 (22 Zellen) wird vorbereitet, nicht eingereicht; Fork-Zweig erst nach PASS des Bots zu #111 und Freigabe.
+1. Paket 2 bei ca-tools (#111) bis zum Prüfbericht begleiten. Paket 3 (22 Zellen) einreichungsfertig: Tages-Check an `f5af2d9` ohne Kollision, `check_submission` 22/22 PASS; nicht eingereicht. Fork-Zweig erst nach PASS des Bots zu #111 und Freigabe.
 2. Phase 9B, CPHF `t = 6` (`q = 11, k = 20`; `q = 17, k = 27`): auf `main`; Bedingung „Reaktion auf #101“ erfüllt. Einreichung mit Freigabe, nach Paket 2 ([§5](docs/phase9/CPHF_T6_EINREICHUNG.md)).
 3. `M_3(R_3)`, `k = q + 3`: 13 Zellen `<= 50 MiB` dual-verifiziert, nicht eingereicht; offene Lemmata `P1`–`P11`.
 4. Theorie `M(R)`: beide Satzpaare im Register ([§0](docs/THEOREMS.md)): Quadrate Überschuss in `[1, 7/4] · q^(3/2)`, Primzahlen `|R|` in `[91/68, 7/5] · p^2`; Primzahl-Bauart unabhängig nachgebaut (PR #77). Fenster `[1, 7/4]`: sauberer Stopp ([Bericht](docs/phase8/BAER_WINDOW_ANALYSE.md)).
