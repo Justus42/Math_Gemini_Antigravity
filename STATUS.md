@@ -14,7 +14,7 @@ Stand 2026-11-29, `main @ 5ea6a20`. Höchstens 4.000 Zeichen: wer etwas einträg
 2. Phase 9B, CPHF `t = 6` (`q = 11, k = 20`; `q = 17, k = 27`): auf `main` (PR #69 gemergt). Einreichung erst nach der ersten Reaktion des Maintainers auf #101 und mit Freigabe ([§5](docs/phase9/CPHF_T6_EINREICHUNG.md)).
 3. `M_3(R_3)`, `k = q + 3`: 13 Zellen `<= 50 MiB` dual-verifiziert, nicht eingereicht; offene Lemmata `P1`–`P11`.
 4. Theorie `M(R)`: Satz B2 (obere Schranke, Baer-v2) auf `main`; Fenster `[1, 7/4]`: sauberer Stopp, kein Satz.
-5. `q = 4` exakt in `M(R)`: `|R| <= 21`? (gäbe `CA(336; 4, 6, 4)`, Tabelle `340`). Nur im Parallelprojekt-Chat. Bedingungen: Definition aus dem Repo; Eichung `q = 3` (`12` ja, `11` nein) und 22er-Liste aus `data/`; „unlösbar“ nur mit zweitgeprüftem Zertifikat; Fund: unabhängiger Prüfer, beide Verifier; Zeitlimit vorab; nur „höchstens 21“; keine Einreichung.
+5. `q = 4` exakt in `M(R)`: keine Liste mit `|R| <= 21`, Modell-Minimum `22` (**behauptet**; 32 Fälle, je DRAT von `drat-trim` bestätigt, Fallunterscheidung als Argument, nur vom Erzeuger gelesen; PR offen, Branch `claude/phase8-q4-minimum`, [Notiz](docs/phase8/q4_min22/NOTIZ.md)). `CA(336; 4, 6, 4)` aus dem Modell entfällt. Offen: Gegenlesen von Abschnitt 4 der Notiz durch einen unbeteiligten Chat.
 
 ## Gates
 
