@@ -1,6 +1,7 @@
 # Einreichung Paket 3 bei `ca-tools` (Lauf `P8-PREP-PKG3`)
 
-- **Stand:** 2026-11-29, Prüferchat; **nicht eingereicht**. Bot zu `#111` PASS (Angabe Justus), Freigabe Paket 3 von Justus (ca. 21:17 MEZ). Fable hat PR `#81` gelesen, kein Einwand. **Fork-Zweig** `Justus42/ca-tools:jeserigk-phase8-pkg3-2026-11 @ 24dcfba1e98b53d2596da2d03c4d76927d868f9a`, Basis `f5af2d9`, ein Commit, 24 neue Dateien, nichts außerhalb des Ordners (Compare-API). PR öffnet Justus.
+- **Eingereicht** als [ca-tools#113](https://github.com/chrispbsmolen/ca-tools/pull/113) von Justus (29.11.2026, vor 22:13 MEZ), Kopf `24dcfba` (`refs/pull/113/head` gleich), Basis `f5af2d9`; Prüfbericht offen.
+- **Stand davor:** 2026-11-29, Prüferchat. Bot zu `#111` PASS (Angabe Justus), Freigabe Paket 3 von Justus (ca. 21:17 MEZ). Fable hat PR `#81` gelesen, kein Einwand. **Fork-Zweig** `Justus42/ca-tools:jeserigk-phase8-pkg3-2026-11 @ 24dcfba1e98b53d2596da2d03c4d76927d868f9a`, Basis `f5af2d9`, ein Commit, 24 neue Dateien, nichts außerhalb des Ordners (Compare-API). PR öffnet Justus.
 - **Inhalt:** 22 Arrays aus `docs/phase8/submission_prep/pkg3/` (11 Baer-Gitter v3, 1 Spur-Baer-Hybrid, 10 Lifts aus 5 festen CP-SAT-Vertreterlisten), `N = m · q^(t-2)`; Ordner `submissions/jeserigk-phase8-pkg3-2026-11/`.
 - **Ziel:** `chrispbsmolen/ca-tools @ f5af2d98cc3305c56a100a8aa3c006a5ad91bf27` (`2026-11-29T17:32:38Z`).
 
