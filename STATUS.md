@@ -1,15 +1,15 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-11-29, `main @ ee34790`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
+Stand 2026-11-29, `main @ 968376d`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
 
 ## Offene PRs
 
-- **Außen:** keiner. [`ca-tools#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) (Paket 1) am 29.11. gemergt (`1ca212f`), Ordner unverändert; Maintainer: Dank, keine Auflagen ([Detail](docs/phase8/EINREICHUNG_PKG1.md)). `ca-tools main @ f5af2d9`; dort offen #106–#110 (29.11., 19:10 MEZ): keine gleiche Zelle, keine Dominanz gegenüber Paket 2, 3 und Phase 9B. Issue #86 (Text gesehen, Kommentare nicht): Aufruf, Arrays zu nur zitierten Größen einzureichen; kein Bezug zu den Paketen.
-- **Innen:** keiner.
+- **Außen:** keiner. [`ca-tools#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) (Paket 1) am 29.11. gemergt (`1ca212f`), Ordner unverändert; Maintainer: Dank, keine Auflagen ([Detail](docs/phase8/EINREICHUNG_PKG1.md)). `ca-tools main @ f5af2d9`; dort offen #106–#110 (29.11., 19:10 MEZ): keine gleiche Zelle, keine Dominanz gegenüber Paket 2, 3 und Phase 9B. Issue #86 gelesen: Aufruf, Arrays zu nur zitierten Größen einzureichen; keine Kommentare, kein Bezug zu den Paketen.
+- **Innen:** PR #79, Branch `claude/phase8-pkg2-text` (Paket-2-Text, Prüfung am Tag; [Detail](docs/phase8/EINREICHUNG_PKG2.md)).
 
 ## Ziele
 
-1. Paket 2 (5 Zellen): beim Einreichungschat in Vorbereitung (Sitjar-Zeile, neutraler Satz zu Özbudak–Potapov nach [Vermerk](docs/LITERATURE_CHECK_OZBUDAK_POTAPOV.md), Tagesprüfung 2a–2e). Paket 3 (22 Zellen) erst nach dem Prüfbericht zu Paket 2. Je Paket eigene Freigabe.
+1. Paket 2 (5 Zellen) einreichungsfertig, nicht eingereicht: Tages-Check an `ca-tools @ f5af2d9` ohne Kollision, `check_submission` 5/5 PASS; Text von Fable gelesen, Satz zu Özbudak–Potapov danach angepasst, deshalb `check_submission` vor dem Einreichen wiederholen. Paket 3 (22 Zellen) erst nach dem Prüfbericht zu Paket 2. Je Paket eigene Freigabe.
 2. Phase 9B, CPHF `t = 6` (`q = 11, k = 20`; `q = 17, k = 27`): auf `main`; Bedingung „Reaktion auf #101“ erfüllt. Einreichung mit Freigabe, nach Paket 2 ([§5](docs/phase9/CPHF_T6_EINREICHUNG.md)).
 3. `M_3(R_3)`, `k = q + 3`: 13 Zellen `<= 50 MiB` dual-verifiziert, nicht eingereicht; offene Lemmata `P1`–`P11`.
 4. Theorie `M(R)`: beide Satzpaare im Register ([§0](docs/THEOREMS.md)): Quadrate Überschuss in `[1, 7/4] · q^(3/2)`, Primzahlen `|R|` in `[91/68, 7/5] · p^2`; Primzahl-Bauart unabhängig nachgebaut (PR #77). Fenster `[1, 7/4]`: sauberer Stopp ([Bericht](docs/phase8/BAER_WINDOW_ANALYSE.md)).
@@ -31,7 +31,7 @@ Stand 2026-11-29, `main @ ee34790`. Höchstens 4.000 Zeichen: wer etwas einträg
 
 ## Offene Entscheidungen für Justus
 
-- Freigabe Paket 2: nach Tagesprüfung und gelesenem Textdiff.
+- Freigabe Paket 2; vor dem Öffnen des PR den HEAD von ca-tools prüfen, bei Änderung 2a/2b neu.
 - Sitjar-Zeile für Paket 1 beim Maintainer nachtragen (fehlt in der gemergten `HOW.md`)?
 - Regel „neue Aussage und Registerzeile im selben PR“ in `RULES.md` aufnehmen?
 - Untere Schranke für `CAN(4, 6, 4)` als Ziel im Mehrfachprojekt (Überschlag `264`, von niemandem gelesen)?
