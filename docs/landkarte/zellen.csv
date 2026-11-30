@@ -1,0 +1,677 @@
+q,t,k,N,k_quelle,N_qt,stufe,bauart,familie,eigen,N_tabelle_py,N_fremd,N_beleg,fusion_q,N_fusion,fusion_beleg,N_modell,modell_herkunft,modell_beleg,N_bai,bai_zeile,bai_beleg
+4,3,6,64,6,1.0000,CITED,orthogonal array,SCA_Busht,nein,64,64,T,5,123,F,88,|R|=22 (data/phase8_baer_v2/R_q4_v4_r1_m22.txt),Z,,,
+4,3,7,88,8,1.3750,CITED,Chateauneuf-Kreher NRB,CK_NRB,nein,88,88,T,7,337,F,,,,,,
+4,3,8,88,8,1.3750,CITED,Chateauneuf-Kreher NRB,CK_NRB,nein,88,88,T,7,337,F,,,,,,
+4,3,9,100,10,1.5625,CITED,Torres Jimenez,TJ,nein,100,100,T,8,504,F,,,,,,
+4,3,10,100,10,1.5625,CITED,Torres Jimenez,TJ,nein,100,100,T,9,719,F,,,,,,
+4,4,6,340,6,1.3281,CITED,simulated annealing (CKRS),CKRS,nein,340,340,T,5,623,F,352,|R|=22 (data/phase8_baer_v2/R_q4_v4_r1_m22.txt),Z,126952,ell q=16,B
+4,4,7,384,7,1.5000,CITED,CPHF 3-stage (IM-TJ-AJ-AG),cphfCA,nein,384,384,T,7,2395,F,420,m=105 (data/phase9_m3/R3_q4_t4_tspec_m105.txt),Z,126952,ell q=16,B
+4,4,8,416,8,1.6250,CITED,CPHF 3-stage (IM-TJ-AJ-AG),cphfCA,nein,416,416,T,7,2395,F,,,,126952,ell q=16,B
+4,4,9,448,9,1.7500,CITED,Derive from strength 5,derive,nein,448,448,T,8,4088,F,,,,126952,ell q=16,B
+4,4,10,496,12,1.9375,CITED,CPHF 3-stage (IM-TJ-AJ-AG),cphfCA,nein,496,496,T,9,6551,F,,,,126952,ell q=16,B
+4,5,6,1024,6,1.0000,CITED,orthogonal array,SCA_Busht,nein,1024,1024,T,5,3123,F,,,,31207,ell q=7,B
+4,5,7,1408,7,1.3750,CITED,CPHF 3-stage (IM-TJ-AJ-AG),cphfCA,nein,1408,1408,T,7,16801,F,,,,31207,ell q=7,B
+4,5,8,1600,8,1.5625,CITED,CPHF 3-stage (IM-TJ-AJ-AG),cphfCA,nein,1600,1600,T,7,16801,F,,,,31207,ell q=7,B
+4,5,9,1792,10,1.7500,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,1792,1792,T,8,32760,F,,,,31207,ell q=7,B
+4,5,10,1792,10,1.7500,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,1792,1792,T,9,59039,F,,,,31207,ell q=7,B
+4,6,6,4096,7,1.0000,CITED,orthogonal array,SCA_Busht,nein,4096,4096,T,5,15623,F,,,,218485,ell q=7,B
+4,6,7,4096,7,1.0000,CITED,orthogonal array,SCA_Busht,nein,4096,4096,T,7,117643,F,,,,218485,ell q=7,B
+4,6,8,5632,8,1.3750,CITED,CPHF 3-stage (IM-TJ-AJ-AG),cphfCA,nein,5632,5632,T,7,117643,F,,,,218485,ell q=7,B
+4,6,9,7128,9,1.7402,CITED,CPHF 3-stage (IM-TJ-AJ-AG),cphfCA,nein,7128,7128,T,8,262136,F,,,,218485,ell q=7,B
+4,6,10,7936,11,1.9375,CITED,CPHF 3-stage (IM-TJ-AJ-AG),cphfCA,nein,7936,7936,T,9,531431,F,,,,218485,ell q=7,B
+5,3,7,165,8,1.3200,VERIFIED,"Column extension of CA(165; 3, 7, 5): the parent array held fixed, an eighth column found ",columnExtension,nein,165,165,T,7,339,F,170,|R|=34 (data/phase7/R_q5_m34.txt),Z(phase7-Ersatz),,,
+5,3,8,165,8,1.3200,VERIFIED,"Column extension of CA(165; 3, 7, 5): the parent array held fixed, an eighth column found ",columnExtension,nein,165,165,T,7,339,F,214,m=214 (data/phase9_m3/R3_q5_fullbg3_m214.txt),Z,,,
+5,3,9,185,10,1.4800,CITED,Chateauneuf-Kreher NRB,CK_NRB,nein,185,185,T,8,506,F,,,,,,
+5,3,10,185,10,1.4800,CITED,Chateauneuf-Kreher NRB,CK_NRB,nein,185,185,T,9,721,F,,,,,,
+5,3,11,224,11,1.7920,VERIFIED,Column extension at fixed N by tabu search from Christopher Smolen's table array CA(185; 3,columnExtension,nein,224,224,T,11,1319,F,,,,,,
+5,3,12,225,12,1.8000,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,225,225,T,11,1319,F,,,,,,
+5,4,7,825,7,1.3200,VERIFIED,"Union of 33 cosets of a linear [7,2] code over GF(5) whose generator has rank 2 on every 4",groupOrbit,nein,825,825,T,7,2397,F,850,|R|=34 (data/phase7/R_q5_m34.txt),Z(phase7-Ersatz),126954,ell q=16,B
+5,4,8,1000,9,1.6000,VERIFIED,Row-deletion post-optimization by tabu search from T. N. Sitjar (tns-research)'s table arr,(leer),nein,1000,1000,T,7,2397,F,1070,m=214 (data/phase9_m3/R3_q5_fullbg3_m214.txt),Z,126954,ell q=16,B
+5,4,9,1000,9,1.6000,VERIFIED,Row-deletion post-optimization by tabu search from T. N. Sitjar (tns-research)'s table arr,(leer),nein,1000,1000,T,8,4090,F,,,,126954,ell q=16,B
+5,4,10,1125,11,1.8000,CITED,Derive from strength 5,derive,nein,1125,1125,T,9,6553,F,,,,126954,ell q=16,B
+5,4,11,1125,11,1.8000,CITED,Derive from strength 5,derive,nein,1125,1125,T,11,14629,F,,,,126954,ell q=16,B
+5,4,12,1225,14,1.9600,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,1225,1225,T,11,14629,F,,,,126954,ell q=16,B
+5,5,7,4250,7,1.3600,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(5), determinist",(leer),ja,4250,4375,T,7,16803,F,4250,|R|=34 (data/phase7/R_q5_m34.txt),Z(phase7-Ersatz),31209,ell q=7,B
+5,5,8,5000,8,1.6000,CITED,Xu-Ji-Dong,transversalDesign,nein,5000,5000,T,7,16803,F,5350,m=214 (data/phase9_m3/R3_q5_fullbg3_m214.txt),Z,31209,ell q=7,B
+5,5,9,5625,12,1.8000,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,5625,5625,T,8,32762,F,,,,31209,ell q=7,B
+5,5,10,5625,12,1.8000,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,5625,5625,T,9,59041,F,,,,31209,ell q=7,B
+5,5,11,5625,12,1.8000,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,5625,5625,T,11,161039,F,,,,31209,ell q=7,B
+5,5,12,5625,12,1.8000,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,5625,5625,T,11,161039,F,,,,31209,ell q=7,B
+5,6,7,15625,7,1.0000,CITED,orthogonal array,SCA_Busht,nein,15625,15625,T,7,117645,F,,,,218487,ell q=7,B
+5,6,8,25000,8,1.6000,CITED,Xu-Ji-Dong,transversalDesign,nein,25000,25000,T,7,117645,F,,,,218487,ell q=7,B
+5,6,9,28125,11,1.8000,CITED,Restricted CPHF Sim Annealing (TJ-IM),cphfCA,nein,28125,28125,T,8,262138,F,,,,218487,ell q=7,B
+5,6,10,28125,11,1.8000,CITED,Restricted CPHF Sim Annealing (TJ-IM),cphfCA,nein,28125,28125,T,9,531433,F,,,,218487,ell q=7,B
+5,6,11,28125,11,1.8000,CITED,Restricted CPHF Sim Annealing (TJ-IM),cphfCA,nein,28125,28125,T,11,1771549,F,,,,218487,ell q=7,B
+5,6,12,30625,12,1.9600,CITED,Restricted CPHF Sim Annealing (TJ-IM),cphfCA,nein,30625,30625,T,11,1771549,F,,,,218487,ell q=7,B
+7,3,9,470,9,1.3703,VERIFIED,Row-deletion post-optimization by tabu search from Aaron Dwyer's CA_Database table array C,(leer),nein,470,470,T,8,510,F,476,|R|=68 (data/phase7/R_q7_m68.txt),Z(phase7-Ersatz),,,
+7,3,10,477,10,1.3907,VERIFIED,Row-deletion post-optimization by tabu search from Aaron Dwyer's CA_Database table array C,(leer),nein,477,477,T,9,725,F,607,m=607 (data/phase9_m3/R3_q7_fullbg3_opt_paws_m607.txt),Z,,,
+7,3,11,637,16,1.8571,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,637,637,T,11,1323,F,,,,,,
+7,3,12,637,16,1.8571,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,637,637,T,11,1323,F,,,,,,
+7,3,13,637,16,1.8571,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,637,637,T,13,2185,F,,,,,,
+7,3,14,637,16,1.8571,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,637,637,T,13,2185,F,,,,,,
+7,3,15,637,16,1.8571,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,637,637,T,16,4078,F,,,,,,
+7,3,16,637,16,1.8571,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,637,637,T,16,4078,F,,,,,,
+7,4,9,3332,9,1.3878,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(7), determinist",(leer),ja,3332,3556,T,8,4094,F,3332,|R|=68 (data/phase7/R_q7_m68.txt),Z(phase7-Ersatz),126958,ell q=16,B
+7,4,10,4459,15,1.8571,CITED,"covering perfect hash family CPHF(2; 15, 7, 4) found by the authors' greedy column extensi",cphfCA,nein,4459,4459,T,9,6557,F,4249,m=607 (data/phase9_m3/R3_q7_fullbg3_opt_paws_m607.txt),Z,126958,ell q=16,B
+7,4,11,4459,15,1.8571,CITED,"covering perfect hash family CPHF(2; 15, 7, 4) found by the authors' greedy column extensi",cphfCA,nein,4459,4459,T,11,14633,F,,,,126958,ell q=16,B
+7,4,12,4459,15,1.8571,CITED,"covering perfect hash family CPHF(2; 15, 7, 4) found by the authors' greedy column extensi",cphfCA,nein,4459,4459,T,11,14633,F,,,,126958,ell q=16,B
+7,4,13,4459,15,1.8571,CITED,"covering perfect hash family CPHF(2; 15, 7, 4) found by the authors' greedy column extensi",cphfCA,nein,4459,4459,T,13,28549,F,,,,126958,ell q=16,B
+7,4,14,4459,15,1.8571,CITED,"covering perfect hash family CPHF(2; 15, 7, 4) found by the authors' greedy column extensi",cphfCA,nein,4459,4459,T,13,28549,F,,,,126958,ell q=16,B
+7,4,15,4459,15,1.8571,CITED,"covering perfect hash family CPHF(2; 15, 7, 4) found by the authors' greedy column extensi",cphfCA,nein,4459,4459,T,16,65518,F,,,,126958,ell q=16,B
+7,4,16,4753,18,1.9796,CITED,"covering perfect hash family CPHF(2; 18, 7, 4) found by the authors' greedy column extensi",cphfCA,nein,4753,4753,T,16,65518,F,,,,126958,ell q=16,B
+7,5,9,23324,9,1.3878,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(7), determinist",(leer),ja,23324,25039,T,8,32766,F,23324,|R|=68 (data/phase7/R_q7_m68.txt),Z(phase7-Ersatz),31213,ell q=7,B
+7,5,10,31213,13,1.8571,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=7",polynomial,nein,31213,31213,T,9,59045,F,29743,m=607 (data/phase9_m3/R3_q7_fullbg3_opt_paws_m607.txt),Z,31213,ell q=7,B
+7,5,11,31213,13,1.8571,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=7",polynomial,nein,31213,31213,T,11,161043,F,,,,31213,ell q=7,B
+7,5,12,31213,13,1.8571,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=7",polynomial,nein,31213,31213,T,11,161043,F,,,,31213,ell q=7,B
+7,5,13,31213,13,1.8571,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=7",polynomial,nein,31213,31213,T,13,371281,F,,,,31213,ell q=7,B
+7,5,14,33271,16,1.9796,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,33271,33271,T,13,371281,F,,,,33271,g2 q=7,B
+7,5,15,33271,16,1.9796,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,33271,33271,T,16,1048558,F,,,,33271,g2 q=7,B
+7,5,16,33271,16,1.9796,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,33271,33271,T,16,1048558,F,,,,33271,g2 q=7,B
+7,6,9,163268,9,1.3878,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(7), determinist",(leer),ja,163268,175273,T,8,262142,F,163268,|R|=68 (data/phase7/R_q7_m68.txt),Z(phase7-Ersatz),218491,ell q=7,B
+7,6,10,218491,13,1.8571,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=7",polynomial,nein,218491,218491,T,9,531437,F,208201,m=607 (data/phase9_m3/R3_q7_fullbg3_opt_paws_m607.txt),Z,218491,ell q=7,B
+7,6,11,218491,13,1.8571,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=7",polynomial,nein,218491,218491,T,11,1771553,F,,,,218491,ell q=7,B
+7,6,12,218491,13,1.8571,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=7",polynomial,nein,218491,218491,T,11,1771553,F,,,,218491,ell q=7,B
+7,6,13,218491,13,1.8571,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=7",polynomial,nein,218491,218491,T,13,4826797,F,,,,218491,ell q=7,B
+7,6,14,232897,16,1.9796,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,232897,232897,T,13,4826797,F,,,,232897,g2 q=7,B
+7,6,15,232897,16,1.9796,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,232897,232897,T,16,16777198,F,,,,232897,g2 q=7,B
+7,6,16,232897,16,1.9796,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,232897,232897,T,16,16777198,F,,,,232897,g2 q=7,B
+8,3,10,512,10,1.0000,CITED,orthogonal array,SCA_Busht,nein,512,512,T,9,727,F,728,|R|=91 (data/phase7/R_q8_m91.txt),Z(phase7-Ersatz),,,
+8,3,11,812,11,1.5859,VERIFIED,"hyperoval polynomial (poly2) construction; then row deletion + tabu repair (Nurmela 2004, ",polynomial,nein,812,812,T,11,1325,F,914,m=914 (data/phase9_m3/R3_q8_fullbg3_opt_paws_m914.txt),Z,,,
+8,3,12,848,16,1.6562,VERIFIED,"group construction of Chateauneuf-Kreher type: one orbit of 840 rows under C15 x AGL(1,8),",groupOrbit,nein,848,848,T,11,1325,F,,,,,,
+8,3,13,848,16,1.6562,VERIFIED,"group construction of Chateauneuf-Kreher type: one orbit of 840 rows under C15 x AGL(1,8),",groupOrbit,nein,848,848,T,13,2187,F,,,,,,
+8,3,14,848,16,1.6562,VERIFIED,"group construction of Chateauneuf-Kreher type: one orbit of 840 rows under C15 x AGL(1,8),",groupOrbit,nein,848,848,T,13,2187,F,,,,,,
+8,3,15,848,16,1.6562,VERIFIED,"group construction of Chateauneuf-Kreher type: one orbit of 840 rows under C15 x AGL(1,8),",groupOrbit,nein,848,848,T,16,4080,F,,,,,,
+8,3,16,848,16,1.6562,VERIFIED,"group construction of Chateauneuf-Kreher type: one orbit of 840 rows under C15 x AGL(1,8),",groupOrbit,nein,848,848,T,16,4080,F,,,,,,
+8,3,17,941,17,1.8379,VERIFIED,GPU frozen-core missing-tuple guided simulated annealing column extension from Abdullah Ba,(leer),nein,941,941,T,16,4080,F,,,,,,
+8,3,18,959,18,1.8730,VERIFIED,GPU frozen-core missing-tuple guided simulated annealing column extension from Abdullah Ba,(leer),nein,959,959,T,17,4895,F,,,,,,
+8,4,10,5824,10,1.4219,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(8), determinist",(leer),ja,5824,6101,T,9,6559,F,5824,|R|=91 (data/phase7/R_q8_m91.txt),Z(phase7-Ersatz),126960,ell q=16,B
+8,4,11,7680,15,1.8750,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,7680,7680,T,11,14635,F,7312,m=914 (data/phase9_m3/R3_q8_fullbg3_opt_paws_m914.txt),Z,126960,ell q=16,B
+8,4,12,7680,15,1.8750,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,7680,7680,T,11,14635,F,,,,126960,ell q=16,B
+8,4,13,7680,15,1.8750,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,7680,7680,T,13,28551,F,,,,126960,ell q=16,B
+8,4,14,7680,15,1.8750,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,7680,7680,T,13,28551,F,,,,126960,ell q=16,B
+8,4,15,7680,15,1.8750,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,7680,7680,T,16,65520,F,,,,126960,ell q=16,B
+8,4,16,8128,19,1.9844,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,8128,8128,T,16,65520,F,,,,126960,ell q=16,B
+8,4,17,8128,19,1.9844,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,8128,8128,T,16,65520,F,,,,126960,ell q=16,B
+8,4,18,8128,19,1.9844,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,8128,8128,T,17,83503,F,,,,126960,ell q=16,B
+8,5,10,46592,10,1.4219,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(8), determinist",(leer),ja,46592,49128,T,9,59047,F,46592,|R|=91 (data/phase7/R_q8_m91.txt),Z(phase7-Ersatz),61440,ell q=8,B
+8,5,11,61440,14,1.8750,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=8",polynomial,nein,61440,61440,T,11,161045,F,58496,m=914 (data/phase9_m3/R3_q8_fullbg3_opt_paws_m914.txt),Z,61440,ell q=8,B
+8,5,12,61440,14,1.8750,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=8",polynomial,nein,61440,61440,T,11,161045,F,,,,61440,ell q=8,B
+8,5,13,61440,14,1.8750,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=8",polynomial,nein,61440,61440,T,13,371283,F,,,,61440,ell q=8,B
+8,5,14,61440,14,1.8750,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=8",polynomial,nein,61440,61440,T,13,371283,F,,,,61440,ell q=8,B
+8,5,15,65024,15,1.9844,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,65024,65024,T,16,1048560,F,,,,111535,ell q=9,B
+8,5,16,65528,18,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,65528,65528,T,16,1048560,F,,,,111535,ell q=9,B
+8,5,17,65528,18,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,65528,65528,T,16,1048560,F,,,,166615,"buendel (5,17,9)",B
+8,5,18,65528,18,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,65528,65528,T,17,1419839,F,,,,307455,ell q=11,B
+8,6,10,372736,10,1.4219,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(8), determinist",(leer),ja,372736,393018,T,9,531439,F,372736,|R|=91 (data/phase7/R_q8_m91.txt),Z(phase7-Ersatz),491520,ell q=8,B
+8,6,11,491520,14,1.8750,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=8",polynomial,nein,491520,491520,T,11,1771555,F,467968,m=914 (data/phase9_m3/R3_q8_fullbg3_opt_paws_m914.txt),Z,491520,ell q=8,B
+8,6,12,491520,14,1.8750,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=8",polynomial,nein,491520,491520,T,11,1771555,F,,,,491520,ell q=8,B
+8,6,13,491520,14,1.8750,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=8",polynomial,nein,491520,491520,T,13,4826799,F,,,,491520,ell q=8,B
+8,6,14,491520,14,1.8750,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=8",polynomial,nein,491520,491520,T,13,4826799,F,,,,491520,ell q=8,B
+8,6,15,524280,15,2.0000,VERIFIED,"Sherwood CPHF(2;k,q,6) from the Singer tau-family with a minimum set of columns deleted, S",scphfCA,nein,524280,524280,T,16,16777200,F,,,,1003831,ell q=9,B
+8,6,16,753656,17,2.8750,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,753656,753656,T,16,16777200,F,,,,1003831,ell q=9,B
+8,6,17,753656,17,2.8750,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,753656,753656,T,16,16777200,F,,,,1499551,"buendel (6,17,9)",B
+8,6,18,782328,18,2.9843,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,782328,782328,T,17,24137551,F,,,,3382065,ell q=11,B
+9,3,11,972,11,1.3333,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(9) deterministi",(leer),ja,972,1089,T,11,1327,F,972,|R|=108 (data/phase8_baer_v3/R_q9_v9_baer3_m108.txt),Z,,,
+9,3,12,1185,12,1.6255,VERIFIED,Row-deletion post-optimization by tabu search from Aaron Dwyer's CA_Database table array C,(leer),nein,1185,1185,T,11,1327,F,1319,m=1319 (data/phase9_m3/R3_q9_fullbg3_opt_paws_m1319.txt),Z,,,
+9,3,13,1377,20,1.8889,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,1377,1377,T,13,2189,F,,,,,,
+9,3,14,1377,20,1.8889,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,1377,1377,T,13,2189,F,,,,,,
+9,3,15,1377,20,1.8889,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,1377,1377,T,16,4082,F,,,,,,
+9,3,16,1377,20,1.8889,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,1377,1377,T,16,4082,F,,,,,,
+9,3,17,1377,20,1.8889,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,1377,1377,T,16,4082,F,,,,,,
+9,3,18,1377,20,1.8889,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,1377,1377,T,17,4897,F,,,,,,
+9,3,19,1377,20,1.8889,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,1377,1377,T,19,6839,F,,,,,,
+9,3,20,1377,20,1.8889,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,1377,1377,T,19,6839,F,,,,,,
+9,4,11,8748,11,1.3333,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(9) deterministi",(leer),ja,8748,9801,T,11,14637,F,8748,|R|=108 (data/phase8_baer_v3/R_q9_v9_baer3_m108.txt),Z,126962,ell q=16,B
+9,4,12,12393,17,1.8889,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,12393,12393,T,11,14637,F,11871,m=1319 (data/phase9_m3/R3_q9_fullbg3_opt_paws_m1319.txt),Z,126962,ell q=16,B
+9,4,13,12393,17,1.8889,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,12393,12393,T,13,28553,F,,,,126962,ell q=16,B
+9,4,14,12393,17,1.8889,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,12393,12393,T,13,28553,F,,,,126962,ell q=16,B
+9,4,15,12393,17,1.8889,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,12393,12393,T,16,65522,F,,,,126962,ell q=16,B
+9,4,16,12393,17,1.8889,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,12393,12393,T,16,65522,F,,,,126962,ell q=16,B
+9,4,17,12393,17,1.8889,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,12393,12393,T,16,65522,F,,,,126962,ell q=16,B
+9,4,18,13041,21,1.9877,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,13041,13041,T,17,83505,F,,,,126962,ell q=16,B
+9,4,19,13041,21,1.9877,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,13041,13041,T,19,130301,F,,,,126962,ell q=16,B
+9,4,20,13041,21,1.9877,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,13041,13041,T,19,130301,F,,,,126962,ell q=16,B
+9,5,11,78732,11,1.3333,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(9) deterministi",(leer),ja,78732,88209,T,11,161047,F,78732,|R|=108 (data/phase8_baer_v3/R_q9_v9_baer3_m108.txt),Z,111537,ell q=9,B
+9,5,12,111537,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,111537,111537,T,11,161047,F,106839,m=1319 (data/phase9_m3/R3_q9_fullbg3_opt_paws_m1319.txt),Z,111537,ell q=9,B
+9,5,13,111537,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,111537,111537,T,13,371285,F,,,,111537,ell q=9,B
+9,5,14,111537,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,111537,111537,T,13,371285,F,,,,111537,ell q=9,B
+9,5,15,111537,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,111537,111537,T,16,1048562,F,,,,111537,ell q=9,B
+9,5,16,111537,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,111537,111537,T,16,1048562,F,,,,111537,ell q=9,B
+9,5,17,118089,20,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,118089,118089,T,16,1048562,F,,,,166617,"buendel (5,17,9)",B
+9,5,18,118089,20,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,118089,118089,T,17,1419841,F,,,,307457,ell q=11,B
+9,5,19,118089,20,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,118089,118089,T,19,2476079,F,,,,320767,g2 q=11,B
+9,5,20,118089,20,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,118089,118089,T,19,2476079,F,,,,320767,g2 q=11,B
+9,6,11,708588,11,1.3333,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(9) deterministi",(leer),ja,708588,793881,T,11,1771557,F,708588,|R|=108 (data/phase8_baer_v3/R_q9_v9_baer3_m108.txt),Z,1003833,ell q=9,B
+9,6,12,1003833,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,1003833,1003833,T,11,1771557,F,961551,m=1319 (data/phase9_m3/R3_q9_fullbg3_opt_paws_m1319.txt),Z,1003833,ell q=9,B
+9,6,13,1003833,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,1003833,1003833,T,13,4826801,F,,,,1003833,ell q=9,B
+9,6,14,1003833,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,1003833,1003833,T,13,4826801,F,,,,1003833,ell q=9,B
+9,6,15,1003833,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,1003833,1003833,T,16,16777202,F,,,,1003833,ell q=9,B
+9,6,16,1003833,16,1.8889,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=9",polynomial,nein,1003833,1003833,T,16,16777202,F,,,,1003833,ell q=9,B
+9,6,17,1498977,17,2.8206,VERIFIED,"elliptic two-block array + one pencil column, q=9; then 576 redundant rows of CA(1499553; ",polynomial,nein,1498977,1498977,T,16,16777202,F,,,,1499553,"buendel (6,17,9)",B
+9,6,18,1535265,18,2.8889,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,1535265,1535265,T,17,24137553,F,,,,3382067,ell q=11,B
+9,6,19,1587753,19,2.9876,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,1587753,1587753,T,19,47045861,F,,,,3528477,g2 q=11,B
+9,6,20,1594305,20,3.0000,CITED,SCPHF Random Extension (CLS),scphfCA,nein,1594305,1594305,T,19,47045861,F,,,,3528477,g2 q=11,B
+11,3,13,1870,13,1.4050,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(11) determinist",(leer),ja,1870,1991,T,13,2193,F,1870,|R|=170 (data/phase8/R_q11_m170.txt),Z,,,
+11,3,14,2079,14,1.5620,CITED,orthogonal array fuse fuse postop NCK,SCA_Busht,nein,2079,2079,T,13,2193,F,2417,m=2417 (data/phase9_m3/R3_q11_fullbg3_opt_paws_m2417.txt),Z,,,
+11,3,15,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,16,4086,F,,,,,,
+11,3,16,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,16,4086,F,,,,,,
+11,3,17,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,16,4086,F,,,,,,
+11,3,18,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,17,4901,F,,,,,,
+11,3,19,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,19,6843,F,,,,,,
+11,3,20,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,19,6843,F,,,,,,
+11,3,21,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,23,12143,F,,,,,,
+11,3,22,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,23,12143,F,,,,,,
+11,3,23,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,23,12143,F,,,,,,
+11,3,24,2541,24,1.9091,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,2541,2541,T,23,12143,F,,,,,,
+11,4,13,20570,13,1.4050,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(11) determinist",(leer),ja,20570,21901,T,13,28557,F,20570,|R|=170 (data/phase8/R_q11_m170.txt),Z,126966,ell q=16,B
+11,4,14,27544,14,1.8813,CITED,orthogonal array fuse fuse postop NCK,SCA_Busht,nein,27544,27544,T,13,28557,F,26587,m=2417 (data/phase9_m3/R3_q11_fullbg3_opt_paws_m2417.txt),Z,126966,ell q=16,B
+11,4,15,27951,20,1.9091,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,27951,27951,T,16,65526,F,,,,126966,ell q=16,B
+11,4,16,27951,20,1.9091,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,27951,27951,T,16,65526,F,,,,126966,ell q=16,B
+11,4,17,27951,20,1.9091,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,27951,27951,T,16,65526,F,,,,126966,ell q=16,B
+11,4,18,27951,20,1.9091,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,27951,27951,T,17,83509,F,,,,126966,ell q=16,B
+11,4,19,27951,20,1.9091,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,27951,27951,T,19,130305,F,,,,126966,ell q=16,B
+11,4,20,27951,20,1.9091,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,27951,27951,T,19,130305,F,,,,126966,ell q=16,B
+11,4,21,29161,24,1.9917,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,29161,29161,T,23,279817,F,,,,126966,ell q=16,B
+11,4,22,29161,24,1.9917,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,29161,29161,T,23,279817,F,,,,126966,ell q=16,B
+11,4,23,29161,24,1.9917,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,29161,29161,T,23,279817,F,,,,126966,ell q=16,B
+11,4,24,29161,24,1.9917,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,29161,29161,T,23,279817,F,,,,126966,ell q=16,B
+11,5,13,226270,13,1.4050,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(11) determinist",(leer),ja,226270,240911,T,13,371289,F,226270,|R|=170 (data/phase8/R_q11_m170.txt),Z,307461,ell q=11,B
+11,5,14,307461,18,1.9091,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=11",polynomial,nein,307461,307461,T,13,371289,F,292457,m=2417 (data/phase9_m3/R3_q11_fullbg3_opt_paws_m2417.txt),Z,307461,ell q=11,B
+11,5,15,307461,18,1.9091,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=11",polynomial,nein,307461,307461,T,16,1048566,F,,,,307461,ell q=11,B
+11,5,16,307461,18,1.9091,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=11",polynomial,nein,307461,307461,T,16,1048566,F,,,,307461,ell q=11,B
+11,5,17,307461,18,1.9091,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=11",polynomial,nein,307461,307461,T,16,1048566,F,,,,307461,ell q=11,B
+11,5,18,307461,18,1.9091,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=11",polynomial,nein,307461,307461,T,17,1419845,F,,,,307461,ell q=11,B
+11,5,19,320771,24,1.9917,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,320771,320771,T,19,2476083,F,,,,320771,g2 q=11,B
+11,5,20,320771,24,1.9917,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,320771,320771,T,19,2476083,F,,,,320771,g2 q=11,B
+11,5,21,320771,24,1.9917,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,320771,320771,T,23,6436319,F,,,,320771,g2 q=11,B
+11,5,22,320771,24,1.9917,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,320771,320771,T,23,6436319,F,,,,320771,g2 q=11,B
+11,5,23,320771,24,1.9917,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,320771,320771,T,23,6436319,F,,,,320771,g2 q=11,B
+11,5,24,320771,24,1.9917,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,320771,320771,T,23,6436319,F,,,,320771,g2 q=11,B
+11,6,13,2650021,13,1.4959,VERIFIED,"poly2 + pencil cover of AG(2,q) (certificates/proofs/PROOF_pencil.txt)",polynomial,nein,2650021,2650021,T,13,4826805,F,2488970,|R|=170 (data/phase8/R_q11_m170.txt),Z,3382071,ell q=11,B
+11,6,14,3528481,15,1.9917,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,3528481,3528481,T,13,4826805,F,3217027,m=2417 (data/phase9_m3/R3_q11_fullbg3_opt_paws_m2417.txt),Z,3382071,ell q=11,B
+11,6,15,3528481,15,1.9917,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,3528481,3528481,T,16,16777206,F,,,,3382071,ell q=11,B
+11,6,16,3543111,19,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 19, 11, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,3543111,3543111,T,16,16777206,F,,,,3382071,ell q=11,B
+11,6,17,3543111,19,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 19, 11, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,3543111,3543111,T,16,16777206,F,,,,3382071,ell q=11,B
+11,6,18,3543111,19,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 19, 11, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,3543111,3543111,T,17,24137557,F,,,,3382071,ell q=11,B
+11,6,19,3543111,19,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 19, 11, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,3543111,3543111,T,19,47045865,F,,,,3528481,g2 q=11,B
+11,6,20,5300031,21,2.9917,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,5300031,5300031,T,19,47045865,F,,,,3528481,g2 q=11,B
+11,6,21,5300031,21,2.9917,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,5300031,5300031,T,23,148035865,F,,,,3528481,g2 q=11,B
+11,6,22,5313341,22,2.9992,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,5313341,5313341,T,23,148035865,F,,,,3528481,g2 q=11,B
+11,6,23,5314681,23,3.0000,CITED,CPHF IPO 3 (WCS),cphfCA,nein,5314681,5314681,T,23,148035865,F,,,,3528481,g2 q=11,B
+11,6,24,6764131,26,3.8182,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,6764131,6764131,T,23,148035865,F,,,,3528481,g2 q=11,B
+13,3,15,3094,15,1.4083,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(13) determinist",(leer),ja,3094,3289,T,16,4090,F,3094,|R|=238 (data/phase8/R_q13_m238.txt),Z,,,
+13,3,16,3832,16,1.7442,CITED,orthogonal array fuse fuse fuse postop NCK,SCA_Busht,nein,3832,3832,T,16,4090,F,4026,m=4026 (data/phase9_m3/R3_q13_fullbg3_opt_paws_m4026.txt),Z,,,
+13,3,17,3848,17,1.7515,CITED,orthogonal array fuse fuse fuse postop NCK,SCA_Busht,nein,3848,3848,T,16,4090,F,,,,,,
+13,3,18,3863,18,1.7583,CITED,orthogonal array fuse fuse fuse postop NCK,SCA_Busht,nein,3863,3863,T,17,4905,F,,,,,,
+13,3,19,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,19,6847,F,,,,,,
+13,3,20,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,19,6847,F,,,,,,
+13,3,21,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,23,12147,F,,,,,,
+13,3,22,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,23,12147,F,,,,,,
+13,3,23,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,23,12147,F,,,,,,
+13,3,24,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,23,12147,F,,,,,,
+13,3,25,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,25,15601,F,,,,,,
+13,3,26,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,25,15601,F,,,,,,
+13,3,27,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,27,19655,F,,,,,,
+13,3,28,4225,28,1.9231,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,4225,4225,T,27,19655,F,,,,,,
+13,4,15,40222,15,1.4083,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(13) determinist",(leer),ja,40222,42757,T,16,65530,F,40222,|R|=238 (data/phase8/R_q13_m238.txt),Z,126970,ell q=16,B
+13,4,16,54925,21,1.9231,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,54925,54925,T,16,65530,F,52338,m=4026 (data/phase9_m3/R3_q13_fullbg3_opt_paws_m4026.txt),Z,126970,ell q=16,B
+13,4,17,54925,21,1.9231,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,54925,54925,T,16,65530,F,,,,126970,ell q=16,B
+13,4,18,54925,21,1.9231,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,54925,54925,T,17,83513,F,,,,126970,ell q=16,B
+13,4,19,54925,21,1.9231,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,54925,54925,T,19,130309,F,,,,126970,ell q=16,B
+13,4,20,54925,21,1.9231,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,54925,54925,T,19,130309,F,,,,126970,ell q=16,B
+13,4,21,54925,21,1.9231,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,54925,54925,T,23,279821,F,,,,126970,ell q=16,B
+13,4,22,56953,27,1.9941,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,56953,56953,T,23,279821,F,,,,126970,ell q=16,B
+13,4,23,56953,27,1.9941,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,56953,56953,T,23,279821,F,,,,126970,ell q=16,B
+13,4,24,56953,27,1.9941,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,56953,56953,T,23,279821,F,,,,126970,ell q=16,B
+13,4,25,56953,27,1.9941,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,56953,56953,T,25,390601,F,,,,126970,ell q=16,B
+13,4,26,56953,27,1.9941,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,56953,56953,T,25,390601,F,,,,162121,ell q=17,B
+13,4,27,56953,27,1.9941,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,56953,56953,T,27,531413,F,,,,260269,g2 q=19,B
+13,4,28,57109,29,1.9995,VERIFIED,"Sherwood CPHF(2;k,q,4) by tabu search, CPHF->CA expansion",scphfCA,nein,57109,57109,T,27,531413,F,,,,260269,g2 q=19,B
+13,5,15,522886,15,1.4083,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(13) determinist",(leer),ja,522886,555841,T,16,1048570,F,522886,|R|=238 (data/phase8/R_q13_m238.txt),Z,714025,ell q=13,B
+13,5,16,714025,21,1.9231,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=13",polynomial,nein,714025,714025,T,16,1048570,F,680394,m=4026 (data/phase9_m3/R3_q13_fullbg3_opt_paws_m4026.txt),Z,714025,ell q=13,B
+13,5,17,714025,21,1.9231,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=13",polynomial,nein,714025,714025,T,16,1048570,F,,,,714025,ell q=13,B
+13,5,18,714025,21,1.9231,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=13",polynomial,nein,714025,714025,T,17,1419849,F,,,,714025,ell q=13,B
+13,5,19,714025,21,1.9231,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=13",polynomial,nein,714025,714025,T,19,2476087,F,,,,714025,ell q=13,B
+13,5,20,714025,21,1.9231,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=13",polynomial,nein,714025,714025,T,19,2476087,F,,,,714025,ell q=13,B
+13,5,21,714025,21,1.9231,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=13",polynomial,nein,714025,714025,T,23,6436323,F,,,,714025,ell q=13,B
+13,5,22,740389,26,1.9941,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,740389,740389,T,23,6436323,F,,,,740389,g2 q=13,B
+13,5,23,740389,26,1.9941,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,740389,740389,T,23,6436323,F,,,,740389,g2 q=13,B
+13,5,24,740389,26,1.9941,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,740389,740389,T,23,6436323,F,,,,740389,g2 q=13,B
+13,5,25,740389,26,1.9941,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,740389,740389,T,25,9765601,F,,,,740389,g2 q=13,B
+13,5,26,740389,26,1.9941,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,740389,740389,T,25,9765601,F,,,,740389,g2 q=13,B
+13,5,27,742573,28,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,742573,742573,T,27,14348879,F,,,,2834793,g2 q=17,B
+13,5,28,742573,28,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,742573,742573,T,27,14348879,F,,,,2834793,g2 q=17,B
+13,6,15,9253764,15,1.9172,CITED,extended OA (Colbourn),augmentOA,nein,9253764,9253764,T,16,16777210,F,6797518,|R|=238 (data/phase8/R_q13_m238.txt),Z,9282325,ell q=13,B
+13,6,16,9651421,16,1.9995,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,9651421,9651421,T,16,16777210,F,8845122,m=4026 (data/phase9_m3/R3_q13_fullbg3_opt_paws_m4026.txt),Z,9282325,ell q=13,B
+13,6,17,9653605,22,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 22, 13, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,9653605,9653605,T,16,16777210,F,,,,9282325,ell q=13,B
+13,6,18,9653605,22,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 22, 13, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,9653605,9653605,T,17,24137561,F,,,,9282325,ell q=13,B
+13,6,19,9653605,22,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 22, 13, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,9653605,9653605,T,19,47045869,F,,,,9282325,ell q=13,B
+13,6,20,9653605,22,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 22, 13, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,9653605,9653605,T,19,47045869,F,,,,9282325,ell q=13,B
+13,6,21,9653605,22,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 22, 13, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,9653605,9653605,T,23,148035869,F,,,,9282325,ell q=13,B
+13,6,22,9653605,22,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 22, 13, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,9653605,9653605,T,23,148035869,F,,,,9625057,g2 q=13,B
+13,6,23,14480401,23,3.0000,CITED,SCPHF Random Extension (CLS),scphfCA,nein,14480401,14480401,T,23,148035869,F,,,,9625057,g2 q=13,B
+13,6,24,14480425,25,3.0000,CITED,CPHF IPO 3 (WCS),cphfCA,nein,14480425,14480425,T,23,148035869,F,,,,9625057,g2 q=13,B
+13,6,25,14480425,25,3.0000,CITED,CPHF IPO 3 (WCS),cphfCA,nein,14480425,14480425,T,25,244140601,F,,,,9625057,g2 q=13,B
+13,6,26,18564637,29,3.8462,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,18564637,18564637,T,25,244140601,F,,,,9625057,g2 q=13,B
+13,6,27,18564637,29,3.8462,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,18564637,18564637,T,27,387420461,F,,,,48191609,g2 q=17,B
+13,6,28,18564637,29,3.8462,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,18564637,18564637,T,27,387420461,F,,,,48191609,g2 q=17,B
+16,3,18,4096,18,1.0000,CITED,orthogonal array,SCA_Busht,nein,4096,4096,T,17,4911,F,5312,|R|=332 (data/phase8_q16_hybrid/R_q16_v16_trace_m332.txt),Z,,,
+16,3,19,6376,19,1.5566,VERIFIED,hyperoval-poly2 (Theorem 7.2 and Corollary 7.3 of Bai XunDi's preprint doi:10.5281/zenodo.,polynomial,nein,6376,6376,T,19,6853,F,,,,,,
+16,3,20,6670,20,1.6284,CITED,orthogonal array fuse fuse fuse postop NCK,SCA_Busht,nein,6670,6670,T,19,6853,F,,,,,,
+16,3,21,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,23,12153,F,,,,,,
+16,3,22,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,23,12153,F,,,,,,
+16,3,23,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,23,12153,F,,,,,,
+16,3,24,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,23,12153,F,,,,,,
+16,3,25,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,25,15607,F,,,,,,
+16,3,26,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,25,15607,F,,,,,,
+16,3,27,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,27,19661,F,,,,,,
+16,3,28,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,27,19661,F,,,,,,
+16,3,29,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,29,24363,F,,,,,,
+16,3,30,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,29,24363,F,,,,,,
+16,3,31,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,31,29761,F,,,,,,
+16,3,32,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,31,29761,F,,,,,,
+16,3,33,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,32,32736,F,,,,,,
+16,3,34,7936,34,1.9375,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,7936,7936,T,37,50611,F,,,,,,
+16,4,18,83519,18,1.2744,CITED,orthogonal array fuse,SCA_Busht,nein,83519,83519,T,17,83519,F,84992,|R|=332 (data/phase8_q16_hybrid/R_q16_v16_trace_m332.txt),Z,126976,ell q=16,B
+16,4,19,113866,19,1.7375,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(17) with reduce",(leer),ja,113866,114489,T,19,130315,F,,,,126976,ell q=16,B
+16,4,20,126976,25,1.9375,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=16",polynomial,nein,126976,126976,T,19,130315,F,,,,126976,ell q=16,B
+16,4,21,126976,25,1.9375,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=16",polynomial,nein,126976,126976,T,23,279827,F,,,,126976,ell q=16,B
+16,4,22,126976,25,1.9375,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=16",polynomial,nein,126976,126976,T,23,279827,F,,,,126976,ell q=16,B
+16,4,23,126976,25,1.9375,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=16",polynomial,nein,126976,126976,T,23,279827,F,,,,126976,ell q=16,B
+16,4,24,126976,25,1.9375,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=16",polynomial,nein,126976,126976,T,23,279827,F,,,,126976,ell q=16,B
+16,4,25,126976,25,1.9375,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=16",polynomial,nein,126976,126976,T,25,390607,F,,,,126976,ell q=16,B
+16,4,26,130816,31,1.9961,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,130816,130816,T,25,390607,F,,,,162127,ell q=17,B
+16,4,27,130816,31,1.9961,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,130816,130816,T,27,531419,F,,,,260275,g2 q=19,B
+16,4,28,130816,31,1.9961,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,130816,130816,T,27,531419,F,,,,260275,g2 q=19,B
+16,4,29,130816,31,1.9961,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,130816,130816,T,29,707255,F,,,,260275,g2 q=19,B
+16,4,30,130816,31,1.9961,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,130816,130816,T,29,707255,F,,,,260275,g2 q=19,B
+16,4,31,130816,31,1.9961,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,130816,130816,T,31,923491,F,,,,260275,g2 q=19,B
+16,4,32,131056,34,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,131056,131056,T,31,923491,F,,,,260275,g2 q=19,B
+16,4,33,131056,34,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,131056,131056,T,32,1048544,F,,,,260275,g2 q=19,B
+16,4,34,131056,34,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,131056,131056,T,37,1874119,F,,,,260275,g2 q=19,B
+16,5,18,1419855,18,1.3541,CITED,orthogonal array fuse,SCA_Busht,nein,1419855,1419855,T,17,1419855,F,1359872,|R|=332 (data/phase8_q16_hybrid/R_q16_v16_trace_m332.txt),Z,2031616,ell q=16,B
+16,5,19,2031616,25,1.9375,VERIFIED,elliptic two-block array (Theorem 3.1 and Corollary 3.3 of doi:10.5281/zenodo.24055371): t,polynomial,nein,2031616,2031616,T,19,2476093,F,,,,2031616,ell q=16,B
+16,5,20,2031616,25,1.9375,VERIFIED,elliptic two-block array (Theorem 3.1 and Corollary 3.3 of doi:10.5281/zenodo.24055371): t,polynomial,nein,2031616,2031616,T,19,2476093,F,,,,2031616,ell q=16,B
+16,5,21,2031616,25,1.9375,VERIFIED,elliptic two-block array (Theorem 3.1 and Corollary 3.3 of doi:10.5281/zenodo.24055371): t,polynomial,nein,2031616,2031616,T,23,6436329,F,,,,2031616,ell q=16,B
+16,5,22,2031616,25,1.9375,VERIFIED,elliptic two-block array (Theorem 3.1 and Corollary 3.3 of doi:10.5281/zenodo.24055371): t,polynomial,nein,2031616,2031616,T,23,6436329,F,,,,2031616,ell q=16,B
+16,5,23,2031616,25,1.9375,VERIFIED,elliptic two-block array (Theorem 3.1 and Corollary 3.3 of doi:10.5281/zenodo.24055371): t,polynomial,nein,2031616,2031616,T,23,6436329,F,,,,2031616,ell q=16,B
+16,5,24,2031616,25,1.9375,VERIFIED,elliptic two-block array (Theorem 3.1 and Corollary 3.3 of doi:10.5281/zenodo.24055371): t,polynomial,nein,2031616,2031616,T,23,6436329,F,,,,2031616,ell q=16,B
+16,5,25,2031616,25,1.9375,VERIFIED,elliptic two-block array (Theorem 3.1 and Corollary 3.3 of doi:10.5281/zenodo.24055371): t,polynomial,nein,2031616,2031616,T,25,9765607,F,,,,2031616,ell q=16,B
+16,5,26,2097136,34,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2097136,2097136,T,25,9765607,F,,,,2756191,ell q=17,B
+16,5,27,2097136,34,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2097136,2097136,T,27,14348885,F,,,,2834799,g2 q=17,B
+16,5,28,2097136,34,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2097136,2097136,T,27,14348885,F,,,,2834799,g2 q=17,B
+16,5,29,2097136,34,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2097136,2097136,T,29,20511123,F,,,,2834799,g2 q=17,B
+16,5,30,2097136,34,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2097136,2097136,T,29,20511123,F,,,,2834799,g2 q=17,B
+16,5,31,2097136,34,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2097136,2097136,T,31,28629121,F,,,,2834799,g2 q=17,B
+16,5,32,2097136,34,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2097136,2097136,T,31,28629121,F,,,,2834799,g2 q=17,B
+16,5,33,2097136,34,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2097136,2097136,T,32,33554400,F,,,,4945333,g2 q=19,B
+16,5,34,2097136,34,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2097136,2097136,T,37,69343915,F,,,,4945333,g2 q=19,B
+16,6,18,24137567,18,1.4387,CITED,orthogonal array fuse,SCA_Busht,nein,24137567,24137567,T,17,24137567,F,21757952,|R|=332 (data/phase8_q16_hybrid/R_q16_v16_trace_m332.txt),Z,32505856,ell q=16,B
+16,6,19,33554416,23,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 23, 16, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,33554416,33554416,T,19,47045875,F,,,,32505856,ell q=16,B
+16,6,20,33554416,23,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 23, 16, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,33554416,33554416,T,19,47045875,F,,,,32505856,ell q=16,B
+16,6,21,33554416,23,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 23, 16, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,33554416,33554416,T,23,148035875,F,,,,32505856,ell q=16,B
+16,6,22,33554416,23,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 23, 16, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,33554416,33554416,T,23,148035875,F,,,,32505856,ell q=16,B
+16,6,23,33554416,23,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 23, 16, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,33554416,33554416,T,23,148035875,F,,,,32505856,ell q=16,B
+16,6,24,33554431,25,2.0000,VERIFIED,"two-row CPHF(2; 25, 16, 6) from the elliptic two-block construction (Bai XunDi's preprint ",cphfCA,nein,33554431,33554431,T,23,148035875,F,,,,32505856,ell q=16,B
+16,6,25,33554431,25,2.0000,VERIFIED,"two-row CPHF(2; 25, 16, 6) from the elliptic two-block construction (Bai XunDi's preprint ",cphfCA,nein,33554431,33554431,T,25,244140607,F,,,,32505856,ell q=16,B
+16,6,26,48275119,26,2.8774,VERIFIED,"two-row Sherwood CPHF(2; 26, 17, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,48275119,50331616,T,25,244140607,F,,,,46855279,ell q=17,B
+16,6,27,50331646,28,3.0000,CITED,CPHF IPO 3 (WCS),cphfCA,nein,50331646,50331646,T,27,387420467,F,,,,48191615,g2 q=17,B
+16,6,28,50331646,28,3.0000,CITED,CPHF IPO 3 (WCS),cphfCA,nein,50331646,50331646,T,27,387420467,F,,,,48191615,g2 q=17,B
+16,6,29,65011696,33,3.8750,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,65011696,65011696,T,29,594823295,F,,,,48191615,g2 q=17,B
+16,6,30,65011696,33,3.8750,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,65011696,65011696,T,29,594823295,F,,,,48191615,g2 q=17,B
+16,6,31,65011696,33,3.8750,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,65011696,65011696,T,31,887503651,F,,,,48191615,g2 q=17,B
+16,6,32,65011696,33,3.8750,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,65011696,65011696,T,31,887503651,F,,,,48191615,g2 q=17,B
+16,6,33,65011696,33,3.8750,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,65011696,65011696,T,32,1073741792,F,,,,93961435,g2 q=19,B
+16,6,34,66060256,35,3.9375,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,66060256,66060256,T,37,2565726367,F,,,,93961435,g2 q=19,B
+17,3,19,6778,19,1.3796,CITED,orthogonal array fuse fuse postop NCK,SCA_Busht,nein,6778,6778,T,19,6855,F,7004,|R|=412 (data/phase8/R_q17_m412.txt),Z,,,
+17,3,20,6787,20,1.3814,CITED,orthogonal array fuse fuse postop NCK,SCA_Busht,nein,6787,6787,T,19,6855,F,,,,,,
+17,3,21,8854,21,1.8022,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(19) with reduce",(leer),ja,8854,9376,T,23,12155,F,,,,,,
+17,3,22,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,23,12155,F,,,,,,
+17,3,23,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,23,12155,F,,,,,,
+17,3,24,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,23,12155,F,,,,,,
+17,3,25,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,25,15609,F,,,,,,
+17,3,26,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,25,15609,F,,,,,,
+17,3,27,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,27,19663,F,,,,,,
+17,3,28,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,27,19663,F,,,,,,
+17,3,29,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,29,24365,F,,,,,,
+17,3,30,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,29,24365,F,,,,,,
+17,3,31,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,31,29763,F,,,,,,
+17,3,32,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,31,29763,F,,,,,,
+17,3,33,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,32,32738,F,,,,,,
+17,3,34,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,37,50613,F,,,,,,
+17,3,35,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,37,50613,F,,,,,,
+17,3,36,9537,36,1.9412,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,9537,9537,T,37,50613,F,,,,,,
+17,4,19,119068,19,1.4256,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(17) determinist",(leer),ja,119068,125137,T,19,130317,F,119068,|R|=412 (data/phase8/R_q17_m412.txt),Z,162129,ell q=17,B
+17,4,20,130317,20,1.5603,CITED,orthogonal array fuse fuse,SCA_Busht,nein,130317,130317,T,19,130317,F,,,,162129,ell q=17,B
+17,4,21,162129,26,1.9412,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=17",polynomial,nein,162129,162129,T,23,279829,F,,,,162129,ell q=17,B
+17,4,22,162129,26,1.9412,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=17",polynomial,nein,162129,162129,T,23,279829,F,,,,162129,ell q=17,B
+17,4,23,162129,26,1.9412,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=17",polynomial,nein,162129,162129,T,23,279829,F,,,,162129,ell q=17,B
+17,4,24,162129,26,1.9412,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=17",polynomial,nein,162129,162129,T,23,279829,F,,,,162129,ell q=17,B
+17,4,25,162129,26,1.9412,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=17",polynomial,nein,162129,162129,T,25,390609,F,,,,162129,ell q=17,B
+17,4,26,162129,26,1.9412,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1), q=17",polynomial,nein,162129,162129,T,25,390609,F,,,,162129,ell q=17,B
+17,4,27,166753,32,1.9965,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,166753,166753,T,27,531421,F,,,,260277,g2 q=19,B
+17,4,28,166753,32,1.9965,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,166753,166753,T,27,531421,F,,,,260277,g2 q=19,B
+17,4,29,166753,32,1.9965,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,166753,166753,T,29,707257,F,,,,260277,g2 q=19,B
+17,4,30,166753,32,1.9965,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,166753,166753,T,29,707257,F,,,,260277,g2 q=19,B
+17,4,31,166753,32,1.9965,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,166753,166753,T,31,923493,F,,,,260277,g2 q=19,B
+17,4,32,166753,32,1.9965,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,166753,166753,T,31,923493,F,,,,260277,g2 q=19,B
+17,4,33,167025,36,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,167025,167025,T,32,1048546,F,,,,260277,g2 q=19,B
+17,4,34,167025,36,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,167025,167025,T,37,1874121,F,,,,260277,g2 q=19,B
+17,4,35,167025,36,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,167025,167025,T,37,1874121,F,,,,260277,g2 q=19,B
+17,4,36,167025,36,1.9998,VERIFIED,Singer-cycle (cyclic) CPHF with 2 rows -> CA by the Sherwood-Martirosyan-Colbourn expansio,scphfCA,nein,167025,167025,T,37,1874121,F,,,,260277,g2 q=19,B
+17,5,19,2127329,19,1.4983,VERIFIED,"poly2 + pencil cover of AG(2,q) (certificates/proofs/PROOF_pencil.txt)",polynomial,nein,2127329,2127329,T,19,2476095,F,2024156,|R|=412 (data/phase8/R_q17_m412.txt),Z,2756193,ell q=17,B
+17,5,20,2476095,20,1.7439,CITED,orthogonal array fuse fuse,SCA_Busht,nein,2476095,2476095,T,19,2476095,F,,,,2756193,ell q=17,B
+17,5,21,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,23,6436331,F,,,,2756193,ell q=17,B
+17,5,22,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,23,6436331,F,,,,2756193,ell q=17,B
+17,5,23,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,23,6436331,F,,,,2756193,ell q=17,B
+17,5,24,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,23,6436331,F,,,,2756193,ell q=17,B
+17,5,25,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,25,9765609,F,,,,2756193,ell q=17,B
+17,5,26,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,25,9765609,F,,,,2756193,ell q=17,B
+17,5,27,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,27,14348887,F,,,,2834801,g2 q=17,B
+17,5,28,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,27,14348887,F,,,,2834801,g2 q=17,B
+17,5,29,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,29,20511125,F,,,,2834801,g2 q=17,B
+17,5,30,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,29,20511125,F,,,,2834801,g2 q=17,B
+17,5,31,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,31,28629123,F,,,,2834801,g2 q=17,B
+17,5,32,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,31,28629123,F,,,,2834801,g2 q=17,B
+17,5,33,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,32,33554402,F,,,,4945335,g2 q=19,B
+17,5,34,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,37,69343917,F,,,,4945335,g2 q=19,B
+17,5,35,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,37,69343917,F,,,,4945335,g2 q=19,B
+17,5,36,2839697,36,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,2839697,2839697,T,37,69343917,F,,,,4945335,g2 q=19,B
+17,6,19,46771760,19,1.9377,CITED,extended OA (Colbourn),augmentOA,nein,46771760,46771760,T,19,47045877,F,34410652,|R|=412 (data/phase8/R_q17_m412.txt),Z,46855281,ell q=17,B
+17,6,20,47045877,20,1.9491,CITED,orthogonal array fuse fuse,SCA_Busht,nein,47045877,47045877,T,19,47045877,F,,,,46855281,ell q=17,B
+17,6,21,48275121,26,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 26, 17, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,48275121,48275121,T,23,148035877,F,,,,46855281,ell q=17,B
+17,6,22,48275121,26,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 26, 17, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,48275121,48275121,T,23,148035877,F,,,,46855281,ell q=17,B
+17,6,23,48275121,26,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 26, 17, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,48275121,48275121,T,23,148035877,F,,,,46855281,ell q=17,B
+17,6,24,48275121,26,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 26, 17, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,48275121,48275121,T,23,148035877,F,,,,46855281,ell q=17,B
+17,6,25,48275121,26,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 26, 17, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,48275121,48275121,T,25,244140609,F,,,,46855281,ell q=17,B
+17,6,26,48275121,26,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 26, 17, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,48275121,48275121,T,25,244140609,F,,,,46855281,ell q=17,B
+17,6,27,72412673,27,3.0000,CITED,SCPHF Random Extension (CLS),scphfCA,nein,72412673,72412673,T,27,387420469,F,,,,48191617,g2 q=17,B
+17,6,28,72412705,29,3.0000,CITED,CPHF IPO 3 (WCS),cphfCA,nein,72412705,72412705,T,27,387420469,F,,,,48191617,g2 q=17,B
+17,6,29,72412705,29,3.0000,CITED,CPHF IPO 3 (WCS),cphfCA,nein,72412705,72412705,T,29,594823297,F,,,,48191617,g2 q=17,B
+17,6,30,93710545,35,3.8824,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,93710545,93710545,T,29,594823297,F,,,,48191617,g2 q=17,B
+17,6,31,93710545,35,3.8824,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,93710545,93710545,T,31,887503653,F,,,,48191617,g2 q=17,B
+17,6,32,93710545,35,3.8824,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,93710545,93710545,T,31,887503653,F,,,,48191617,g2 q=17,B
+17,6,33,93710545,35,3.8824,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,93710545,93710545,T,32,1073741794,F,,,,93961437,g2 q=19,B
+17,6,34,93710545,35,3.8824,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,93710545,93710545,T,37,2565726369,F,,,,93961437,g2 q=19,B
+17,6,35,93710545,35,3.8824,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,93710545,93710545,T,37,2565726369,F,,,,93961437,g2 q=19,B
+17,6,36,95130385,38,3.9412,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,95130385,95130385,T,37,2565726369,F,,,,93961437,g2 q=19,B
+19,3,21,9747,21,1.4211,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(19) determinist",(leer),ja,9747,10279,T,23,12159,F,9747,|R|=513 (data/phase8/R_q19_m513.txt),Z,,,
+19,3,22,11823,22,1.7237,CITED,orthogonal array fuse fuse fuse fuse postop NCK,SCA_Busht,nein,11823,11823,T,23,12159,F,,,,,,
+19,3,23,11847,23,1.7272,CITED,orthogonal array fuse fuse fuse fuse postop NCK,SCA_Busht,nein,11847,11847,T,23,12159,F,,,,,,
+19,3,24,11869,24,1.7304,CITED,orthogonal array fuse fuse fuse fuse postop NCK,SCA_Busht,nein,11869,11869,T,23,12159,F,,,,,,
+19,3,25,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,25,15613,F,,,,,,
+19,3,26,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,25,15613,F,,,,,,
+19,3,27,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,27,19667,F,,,,,,
+19,3,28,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,27,19667,F,,,,,,
+19,3,29,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,29,24369,F,,,,,,
+19,3,30,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,29,24369,F,,,,,,
+19,3,31,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,31,29767,F,,,,,,
+19,3,32,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,31,29767,F,,,,,,
+19,3,33,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,32,32742,F,,,,,,
+19,3,34,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,37,50617,F,,,,,,
+19,3,35,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,37,50617,F,,,,,,
+19,3,36,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,37,50617,F,,,,,,
+19,3,37,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,37,50617,F,,,,,,
+19,3,38,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,37,50617,F,,,,,,
+19,3,39,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,41,68877,F,,,,,,
+19,3,40,13357,40,1.9474,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,13357,13357,T,41,68877,F,,,,,,
+19,4,21,185193,21,1.4211,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(19) determinist",(leer),ja,185193,195301,T,23,279833,F,185193,|R|=513 (data/phase8/R_q19_m513.txt),Z,260281,g2 q=19,B
+19,4,22,253783,28,1.9474,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,253783,253783,T,23,279833,F,,,,260281,g2 q=19,B
+19,4,23,253783,28,1.9474,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,253783,253783,T,23,279833,F,,,,260281,g2 q=19,B
+19,4,24,253783,28,1.9474,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,253783,253783,T,23,279833,F,,,,260281,g2 q=19,B
+19,4,25,253783,28,1.9474,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,253783,253783,T,25,390613,F,,,,260281,g2 q=19,B
+19,4,26,253783,28,1.9474,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,253783,253783,T,25,390613,F,,,,260281,g2 q=19,B
+19,4,27,253783,28,1.9474,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,253783,253783,T,27,531425,F,,,,260281,g2 q=19,B
+19,4,28,253783,28,1.9474,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,253783,253783,T,27,531425,F,,,,260281,g2 q=19,B
+19,4,29,260281,36,1.9972,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,260281,260281,T,29,707261,F,,,,260281,g2 q=19,B
+19,4,30,260281,36,1.9972,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,260281,260281,T,29,707261,F,,,,260281,g2 q=19,B
+19,4,31,260281,36,1.9972,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,260281,260281,T,31,923497,F,,,,260281,g2 q=19,B
+19,4,32,260281,36,1.9972,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,260281,260281,T,31,923497,F,,,,260281,g2 q=19,B
+19,4,33,260281,36,1.9972,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,260281,260281,T,32,1048550,F,,,,260281,g2 q=19,B
+19,4,34,260281,36,1.9972,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,260281,260281,T,37,1874125,F,,,,260281,g2 q=19,B
+19,4,35,260281,36,1.9972,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,260281,260281,T,37,1874125,F,,,,260281,g2 q=19,B
+19,4,36,260281,36,1.9972,VERIFIED,genus-2 two-block array (Theorem 5.2 of the preprint): the functions of L(D) in the union ,polynomial,nein,260281,260281,T,37,1874125,F,,,,260281,g2 q=19,B
+19,4,37,260623,40,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,260623,260623,T,37,1874125,F,,,,559145,g2 q=23,B
+19,4,38,260623,40,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,260623,260623,T,37,1874125,F,,,,559145,g2 q=23,B
+19,4,39,260623,40,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,260623,260623,T,41,2825717,F,,,,559145,g2 q=23,B
+19,4,40,260623,40,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,260623,260623,T,41,2825717,F,,,,559145,g2 q=23,B
+19,5,21,3710719,21,1.4986,VERIFIED,"poly2 + pencil cover of AG(2,q) (certificates/proofs/PROOF_pencil.txt)",polynomial,nein,3710719,3710719,T,23,6436335,F,3518667,|R|=513 (data/phase8/R_q19_m513.txt),Z,4821877,ell q=19,B
+19,5,22,4945339,22,1.9972,CITED,3-Restricted SCPHF RE (CL),scphfCA,nein,4945339,4945339,T,23,6436335,F,,,,4821877,ell q=19,B
+19,5,23,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,23,6436335,F,,,,4821877,ell q=19,B
+19,5,24,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,23,6436335,F,,,,4821877,ell q=19,B
+19,5,25,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,25,9765613,F,,,,4821877,ell q=19,B
+19,5,26,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,25,9765613,F,,,,4821877,ell q=19,B
+19,5,27,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,27,14348891,F,,,,4821877,ell q=19,B
+19,5,28,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,27,14348891,F,,,,4821877,ell q=19,B
+19,5,29,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,29,20511129,F,,,,4945339,g2 q=19,B
+19,5,30,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,29,20511129,F,,,,4945339,g2 q=19,B
+19,5,31,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,31,28629127,F,,,,4945339,g2 q=19,B
+19,5,32,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,31,28629127,F,,,,4945339,g2 q=19,B
+19,5,33,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,32,33554406,F,,,,4945339,g2 q=19,B
+19,5,34,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,37,69343921,F,,,,4945339,g2 q=19,B
+19,5,35,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,37,69343921,F,,,,4945339,g2 q=19,B
+19,5,36,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,37,69343921,F,,,,4945339,g2 q=19,B
+19,5,37,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,37,69343921,F,,,,12860511,g2 q=23,B
+19,5,38,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,37,69343921,F,,,,12860511,g2 q=23,B
+19,5,39,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,41,115856157,F,,,,12860511,g2 q=23,B
+19,5,40,4952179,40,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,4952179,4952179,T,41,115856157,F,,,,12860511,g2 q=23,B
+19,6,21,91485342,21,1.9446,CITED,extended OA (Colbourn),augmentOA,nein,91485342,91485342,T,23,148035881,F,66854673,|R|=513 (data/phase8/R_q19_m513.txt),Z,91615663,ell q=19,B
+19,6,22,94091743,30,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 30, 19, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,94091743,94091743,T,23,148035881,F,,,,91615663,ell q=19,B
+19,6,23,94091743,30,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 30, 19, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,94091743,94091743,T,23,148035881,F,,,,91615663,ell q=19,B
+19,6,24,94091743,30,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 30, 19, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,94091743,94091743,T,23,148035881,F,,,,91615663,ell q=19,B
+19,6,25,94091743,30,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 30, 19, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,94091743,94091743,T,25,244140613,F,,,,91615663,ell q=19,B
+19,6,26,94091743,30,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 30, 19, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,94091743,94091743,T,25,244140613,F,,,,91615663,ell q=19,B
+19,6,27,94091743,30,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 30, 19, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,94091743,94091743,T,27,387420473,F,,,,91615663,ell q=19,B
+19,6,28,94091743,30,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 30, 19, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,94091743,94091743,T,27,387420473,F,,,,91615663,ell q=19,B
+19,6,29,94091743,30,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 30, 19, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,94091743,94091743,T,29,594823301,F,,,,93961441,g2 q=19,B
+19,6,30,94091743,30,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 30, 19, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,94091743,94091743,T,29,594823301,F,,,,93961441,g2 q=19,B
+19,6,31,141137641,31,3.0000,CITED,CPHF IPO 3 (WCS),cphfCA,nein,141137641,141137641,T,31,887503657,F,,,,93961441,g2 q=19,B
+19,6,32,183231307,37,3.8947,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,183231307,183231307,T,31,887503657,F,,,,93961441,g2 q=19,B
+19,6,33,183231307,37,3.8947,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,183231307,183231307,T,32,1073741798,F,,,,93961441,g2 q=19,B
+19,6,34,183231307,37,3.8947,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,183231307,183231307,T,37,2565726373,F,,,,93961441,g2 q=19,B
+19,6,35,183231307,37,3.8947,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,183231307,183231307,T,37,2565726373,F,,,,93961441,g2 q=19,B
+19,6,36,183231307,37,3.8947,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,183231307,183231307,T,37,2565726373,F,,,,93961441,g2 q=19,B
+19,6,37,183231307,37,3.8947,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,183231307,183231307,T,37,2565726373,F,,,,295791929,g2 q=23,B
+19,6,38,185707387,41,3.9474,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,185707387,185707387,T,37,2565726373,F,,,,295791929,g2 q=23,B
+19,6,39,185707387,41,3.9474,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,185707387,185707387,T,41,4750104197,F,,,,295791929,g2 q=23,B
+19,6,40,185707387,41,3.9474,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,185707387,185707387,T,41,4750104197,F,,,,295791929,g2 q=23,B
+23,3,25,15612,25,1.2831,CITED,orthogonal array fuse fuse postop NCK,SCA_Busht,nein,15612,15612,T,25,15621,F,17158,|R|=746 (data/phase8/R_q23_m746.txt),Z,,,
+23,3,26,15613,26,1.2832,CITED,orthogonal array fuse fuse postop NCK,SCA_Busht,nein,15613,15613,T,25,15621,F,,,,,,
+23,3,27,18325,27,1.5061,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(25) with reduce",(leer),ja,18325,19524,T,27,19675,F,,,,,,
+23,3,28,19549,28,1.6067,CITED,orthogonal array fuse fuse fuse fuse postop NCK,SCA_Busht,nein,19549,19549,T,27,19675,F,,,,,,
+23,3,29,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,29,24377,F,,,,,,
+23,3,30,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,29,24377,F,,,,,,
+23,3,31,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,31,29775,F,,,,,,
+23,3,32,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,31,29775,F,,,,,,
+23,3,33,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,32,32750,F,,,,,,
+23,3,34,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,37,50625,F,,,,,,
+23,3,35,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,37,50625,F,,,,,,
+23,3,36,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,37,50625,F,,,,,,
+23,3,37,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,37,50625,F,,,,,,
+23,3,38,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,37,50625,F,,,,,,
+23,3,39,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,41,68885,F,,,,,,
+23,3,40,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,41,68885,F,,,,,,
+23,3,41,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,41,68885,F,,,,,,
+23,3,42,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,41,68885,F,,,,,,
+23,3,43,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,43,79467,F,,,,,,
+23,3,44,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,43,79467,F,,,,,,
+23,3,45,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,47,103775,F,,,,,,
+23,3,46,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,47,103775,F,,,,,,
+23,3,47,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,47,103775,F,,,,,,
+23,3,48,23805,48,1.9565,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,23805,23805,T,47,103775,F,,,,,,
+23,4,25,390621,26,1.3959,CITED,orthogonal array fuse fuse,SCA_Busht,nein,390621,390621,T,25,390621,F,394634,|R|=746 (data/phase8/R_q23_m746.txt),Z,547515,ell q=23,B
+23,4,26,390621,26,1.3959,CITED,orthogonal array fuse fuse,SCA_Busht,nein,390621,390621,T,25,390621,F,,,,547515,ell q=23,B
+23,4,27,458125,27,1.6371,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(25) with reduce",(leer),ja,458125,531433,T,27,531433,F,,,,547515,ell q=23,B
+23,4,28,531433,28,1.8991,CITED,orthogonal array fuse fuse fuse fuse,SCA_Busht,nein,531433,531433,T,27,531433,F,,,,547515,ell q=23,B
+23,4,29,547515,33,1.9565,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,547515,547515,T,29,707269,F,,,,547515,ell q=23,B
+23,4,30,547515,33,1.9565,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,547515,547515,T,29,707269,F,,,,547515,ell q=23,B
+23,4,31,547515,33,1.9565,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,547515,547515,T,31,923505,F,,,,547515,ell q=23,B
+23,4,32,547515,33,1.9565,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,547515,547515,T,31,923505,F,,,,547515,ell q=23,B
+23,4,33,547515,33,1.9565,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,547515,547515,T,32,1048558,F,,,,547515,ell q=23,B
+23,4,34,559153,42,1.9981,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,559153,559153,T,37,1874133,F,,,,559153,g2 q=23,B
+23,4,35,559153,42,1.9981,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,559153,559153,T,37,1874133,F,,,,559153,g2 q=23,B
+23,4,36,559153,42,1.9981,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,559153,559153,T,37,1874133,F,,,,559153,g2 q=23,B
+23,4,37,559153,42,1.9981,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,559153,559153,T,37,1874133,F,,,,559153,g2 q=23,B
+23,4,38,559153,42,1.9981,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,559153,559153,T,37,1874133,F,,,,559153,g2 q=23,B
+23,4,39,559153,42,1.9981,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,559153,559153,T,41,2825725,F,,,,559153,g2 q=23,B
+23,4,40,559153,42,1.9981,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,559153,559153,T,41,2825725,F,,,,559153,g2 q=23,B
+23,4,41,559153,42,1.9981,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,559153,559153,T,41,2825725,F,,,,559153,g2 q=23,B
+23,4,42,559153,42,1.9981,VERIFIED,genus-2 two-block array (Theorem 5.2 of doi:10.5281/zenodo.24055371): the functions of L(D,polynomial,nein,559153,559153,T,41,2825725,F,,,,559153,g2 q=23,B
+23,4,43,559659,48,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,559659,559659,T,43,3418761,F,,,,,,
+23,4,44,559659,48,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,559659,559659,T,43,3418761,F,,,,,,
+23,4,45,559659,48,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,559659,559659,T,47,4879633,F,,,,,,
+23,4,46,559659,48,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,559659,559659,T,47,4879633,F,,,,,,
+23,4,47,559659,48,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,559659,559659,T,47,4879633,F,,,,,,
+23,4,48,559659,48,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,559659,559659,T,47,4879633,F,,,,,,
+23,5,25,9765621,26,1.5173,CITED,orthogonal array fuse fuse,SCA_Busht,nein,9765621,9765621,T,25,9765621,F,9076582,|R|=746 (data/phase8/R_q23_m746.txt),Z,12592845,ell q=23,B
+23,5,26,9765621,26,1.5173,CITED,orthogonal array fuse fuse,SCA_Busht,nein,9765621,9765621,T,25,9765621,F,,,,12592845,ell q=23,B
+23,5,27,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,27,14348899,F,,,,12592845,ell q=23,B
+23,5,28,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,27,14348899,F,,,,12592845,ell q=23,B
+23,5,29,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,29,20511137,F,,,,12592845,ell q=23,B
+23,5,30,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,29,20511137,F,,,,12592845,ell q=23,B
+23,5,31,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,31,28629135,F,,,,12592845,ell q=23,B
+23,5,32,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,31,28629135,F,,,,12592845,ell q=23,B
+23,5,33,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,32,33554414,F,,,,12592845,ell q=23,B
+23,5,34,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,37,69343929,F,,,,12860519,g2 q=23,B
+23,5,35,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,37,69343929,F,,,,12860519,g2 q=23,B
+23,5,36,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,37,69343929,F,,,,12860519,g2 q=23,B
+23,5,37,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,37,69343929,F,,,,12860519,g2 q=23,B
+23,5,38,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,37,69343929,F,,,,12860519,g2 q=23,B
+23,5,39,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,41,115856165,F,,,,12860519,g2 q=23,B
+23,5,40,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,41,115856165,F,,,,12860519,g2 q=23,B
+23,5,41,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,41,115856165,F,,,,12860519,g2 q=23,B
+23,5,42,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,41,115856165,F,,,,12860519,g2 q=23,B
+23,5,43,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,43,147008403,F,,,,,,
+23,5,44,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,43,147008403,F,,,,,,
+23,5,45,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,47,229344959,F,,,,,,
+23,5,46,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,47,229344959,F,,,,,,
+23,5,47,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,47,229344959,F,,,,,,
+23,5,48,12872663,48,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,12872663,12872663,T,47,229344959,F,,,,,,
+23,6,25,244140621,26,1.6492,CITED,orthogonal array fuse fuse,SCA_Busht,nein,244140621,244140621,T,25,244140621,F,208761386,|R|=746 (data/phase8/R_q23_m746.txt),Z,289635435,ell q=23,B
+23,6,26,244140621,26,1.6492,CITED,orthogonal array fuse fuse,SCA_Busht,nein,244140621,244140621,T,25,244140621,F,,,,289635435,ell q=23,B
+23,6,27,296071755,32,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 32, 23, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,296071755,296071755,T,27,387420481,F,,,,289635435,ell q=23,B
+23,6,28,296071755,32,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 32, 23, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,296071755,296071755,T,27,387420481,F,,,,289635435,ell q=23,B
+23,6,29,296071755,32,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 32, 23, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,296071755,296071755,T,29,594823309,F,,,,289635435,ell q=23,B
+23,6,30,296071755,32,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 32, 23, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,296071755,296071755,T,29,594823309,F,,,,289635435,ell q=23,B
+23,6,31,296071755,32,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 32, 23, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,296071755,296071755,T,31,887503665,F,,,,289635435,ell q=23,B
+23,6,32,296071755,32,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 32, 23, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,296071755,296071755,T,31,887503665,F,,,,289635435,ell q=23,B
+23,6,33,296071777,33,2.0000,VERIFIED,"two-row CPHF(2; 33, 23, 6) from the elliptic two-block construction (Bai XunDi's preprint ",cphfCA,nein,296071777,296071777,T,32,1073741806,F,,,,289635435,ell q=23,B
+23,6,34,444107665,34,3.0000,CITED,CPHF IPO 3 (WCS),cphfCA,nein,444107665,444107665,T,37,2565726381,F,,,,295791937,g2 q=23,B
+23,6,35,488281245,36,3.2984,VERIFIED,"two-row CPHF(2; 36, 25, 6) from the elliptic two-block construction (Bai XunDi's preprint ",cphfCA,nein,488281245,579270847,T,37,2565726381,F,,,,295791937,g2 q=23,B
+23,6,36,488281245,36,3.2984,VERIFIED,"two-row CPHF(2; 36, 25, 6) from the elliptic two-block construction (Bai XunDi's preprint ",cphfCA,nein,488281245,579270847,T,37,2565726381,F,,,,295791937,g2 q=23,B
+23,6,37,579270847,41,3.9130,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,579270847,579270847,T,37,2565726381,F,,,,295791937,g2 q=23,B
+23,6,38,579270847,41,3.9130,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,579270847,579270847,T,37,2565726381,F,,,,295791937,g2 q=23,B
+23,6,39,579270847,41,3.9130,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,579270847,579270847,T,41,4750104205,F,,,,295791937,g2 q=23,B
+23,6,40,579270847,41,3.9130,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,579270847,579270847,T,41,4750104205,F,,,,295791937,g2 q=23,B
+23,6,41,579270847,41,3.9130,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,579270847,579270847,T,41,4750104205,F,,,,295791937,g2 q=23,B
+23,6,42,585707167,45,3.9565,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,585707167,585707167,T,41,4750104205,F,,,,295791937,g2 q=23,B
+23,6,43,585707167,45,3.9565,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,585707167,585707167,T,43,6321363009,F,,,,,,
+23,6,44,585707167,45,3.9565,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,585707167,585707167,T,43,6321363009,F,,,,,,
+23,6,45,585707167,45,3.9565,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,585707167,585707167,T,47,10779215281,F,,,,,,
+23,6,46,591863669,51,3.9981,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,591863669,591863669,T,47,10779215281,F,,,,,,
+23,6,47,591863669,51,3.9981,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,591863669,591863669,T,47,10779215281,F,,,,,,
+23,6,48,591863669,51,3.9981,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,591863669,591863669,T,47,10779215281,F,,,,,,
+25,3,27,19679,28,1.2595,CITED,orthogonal array fuse fuse,SCA_Busht,nein,19679,19679,T,27,19679,F,19775,|R|=791 (data/phase8_baer_v3/R_q25_v25_baer3_m791.txt),Z,,,
+25,3,28,19679,28,1.2595,CITED,orthogonal array fuse fuse,SCA_Busht,nein,19679,19679,T,27,19679,F,,,,,,
+25,3,29,24300,30,1.5552,CITED,orthogonal array fuse fuse fuse fuse postop NCK,SCA_Busht,nein,24300,24300,T,29,24381,F,,,,,,
+25,3,30,24300,30,1.5552,CITED,orthogonal array fuse fuse fuse fuse postop NCK,SCA_Busht,nein,24300,24300,T,29,24381,F,,,,,,
+25,3,31,29511,32,1.8887,CITED,orthogonal array fuse fuse fuse fuse fuse fuse postop NCK,SCA_Busht,nein,29511,29511,T,31,29779,F,,,,,,
+25,3,32,29511,32,1.8887,CITED,orthogonal array fuse fuse fuse fuse fuse fuse postop NCK,SCA_Busht,nein,29511,29511,T,31,29779,F,,,,,,
+25,3,33,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,32,32754,F,,,,,,
+25,3,34,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,37,50629,F,,,,,,
+25,3,35,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,37,50629,F,,,,,,
+25,3,36,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,37,50629,F,,,,,,
+25,3,37,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,37,50629,F,,,,,,
+25,3,38,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,37,50629,F,,,,,,
+25,3,39,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,41,68889,F,,,,,,
+25,3,40,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,41,68889,F,,,,,,
+25,3,41,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,41,68889,F,,,,,,
+25,3,42,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,41,68889,F,,,,,,
+25,3,43,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,43,79471,F,,,,,,
+25,3,44,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,43,79471,F,,,,,,
+25,3,45,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,47,103779,F,,,,,,
+25,3,46,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,47,103779,F,,,,,,
+25,3,47,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,47,103779,F,,,,,,
+25,3,48,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,47,103779,F,,,,,,
+25,3,49,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,49,117601,F,,,,,,
+25,3,50,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,49,117601,F,,,,,,
+25,3,51,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,53,148821,F,,,,,,
+25,3,52,30625,52,1.9600,CITED,Chateauneuf-Kreher doubling,CK_doublingCA,nein,30625,30625,T,53,148821,F,,,,,,
+25,4,27,494375,27,1.2656,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(25) determinist",(leer),ja,494375,531437,T,27,531437,F,494375,|R|=791 (data/phase8_baer_v3/R_q25_v25_baer3_m791.txt),Z,765625,ell q=25,B
+25,4,28,531437,28,1.3605,CITED,orthogonal array fuse fuse,SCA_Busht,nein,531437,531437,T,27,531437,F,,,,765625,ell q=25,B
+25,4,29,691092,29,1.7692,VERIFIED,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(27) with reduce",(leer),ja,691092,707273,T,29,707273,F,,,,765625,ell q=25,B
+25,4,30,707273,30,1.8106,CITED,orthogonal array fuse fuse fuse fuse,SCA_Busht,nein,707273,707273,T,29,707273,F,,,,765625,ell q=25,B
+25,4,31,765625,36,1.9600,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,765625,765625,T,31,923509,F,,,,765625,ell q=25,B
+25,4,32,765625,36,1.9600,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,765625,765625,T,31,923509,F,,,,765625,ell q=25,B
+25,4,33,765625,36,1.9600,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,765625,765625,T,32,1048562,F,,,,765625,ell q=25,B
+25,4,34,765625,36,1.9600,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,765625,765625,T,37,1874137,F,,,,765625,ell q=25,B
+25,4,35,765625,36,1.9600,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,765625,765625,T,37,1874137,F,,,,765625,ell q=25,B
+25,4,36,765625,36,1.9600,VERIFIED,"elliptic two-block array, CAN(t,#E(F_q),q) <= 2q^t - q^(t-1) (certificates/proofs/PROOF_el",polynomial,nein,765625,765625,T,37,1874137,F,,,,765625,ell q=25,B
+25,4,37,780625,41,1.9984,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,780625,780625,T,37,1874137,F,,,,,,
+25,4,38,780625,41,1.9984,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,780625,780625,T,37,1874137,F,,,,,,
+25,4,39,780625,41,1.9984,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,780625,780625,T,41,2825729,F,,,,,,
+25,4,40,780625,41,1.9984,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,780625,780625,T,41,2825729,F,,,,,,
+25,4,41,780625,41,1.9984,CITED,2-Restricted SCPHF RE (CL),scphfCA,nein,780625,780625,T,41,2825729,F,,,,,,
+25,4,42,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,41,2825729,F,,,,,,
+25,4,43,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,43,3418765,F,,,,,,
+25,4,44,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,43,3418765,F,,,,,,
+25,4,45,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,47,4879637,F,,,,,,
+25,4,46,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,47,4879637,F,,,,,,
+25,4,47,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,47,4879637,F,,,,,,
+25,4,48,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,47,4879637,F,,,,,,
+25,4,49,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,49,5764753,F,,,,,,
+25,4,50,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,49,5764753,F,,,,,,
+25,4,51,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,53,7890425,F,,,,,,
+25,4,52,781225,52,1.9999,VERIFIED,"two-row Sherwood CPHF(2; 2q+2, q, 4) from the Singer cycle of PG(3,q) (Bai XunDi's preprin",scphfCA,nein,781225,781225,T,53,7890425,F,,,,,,
+25,5,27,14348903,28,1.4693,CITED,orthogonal array fuse fuse,SCA_Busht,nein,14348903,14348903,T,27,14348903,F,12359375,|R|=791 (data/phase8_baer_v3/R_q25_v25_baer3_m791.txt),Z,19140625,ell q=25,B
+25,5,28,14348903,28,1.4693,CITED,orthogonal array fuse fuse,SCA_Busht,nein,14348903,14348903,T,27,14348903,F,,,,19140625,ell q=25,B
+25,5,29,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,29,20511141,F,,,,19140625,ell q=25,B
+25,5,30,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,29,20511141,F,,,,19140625,ell q=25,B
+25,5,31,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,31,28629139,F,,,,19140625,ell q=25,B
+25,5,32,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,31,28629139,F,,,,19140625,ell q=25,B
+25,5,33,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,32,33554418,F,,,,19140625,ell q=25,B
+25,5,34,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,37,69343933,F,,,,19140625,ell q=25,B
+25,5,35,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,37,69343933,F,,,,19140625,ell q=25,B
+25,5,36,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,37,69343933,F,,,,19140625,ell q=25,B
+25,5,37,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,37,69343933,F,,,,28166369,ell q=27,B
+25,5,38,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,37,69343933,F,,,,28166369,ell q=27,B
+25,5,39,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,41,115856169,F,,,,,,
+25,5,40,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,41,115856169,F,,,,,,
+25,5,41,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,41,115856169,F,,,,,,
+25,5,42,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,41,115856169,F,,,,,,
+25,5,43,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,43,147008407,F,,,,,,
+25,5,44,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,43,147008407,F,,,,,,
+25,5,45,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,47,229344963,F,,,,,,
+25,5,46,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,47,229344963,F,,,,,,
+25,5,47,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,47,229344963,F,,,,,,
+25,5,48,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,47,229344963,F,,,,,,
+25,5,49,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,49,282475201,F,,,,,,
+25,5,50,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,49,282475201,F,,,,,,
+25,5,51,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,53,418195437,F,,,,,,
+25,5,52,19531225,52,2.0000,VERIFIED,"two-orbit Singer-cycle Sherwood CPHF(2; 2q+2, q, 5) (Bai XunDi's preprint doi:10.5281/zeno",scphfCA,nein,19531225,19531225,T,53,418195437,F,,,,,,
+25,6,27,387420485,28,1.5869,CITED,orthogonal array fuse fuse,SCA_Busht,nein,387420485,387420485,T,27,387420485,F,308984375,|R|=791 (data/phase8_baer_v3/R_q25_v25_baer3_m791.txt),Z,478515625,ell q=25,B
+25,6,28,387420485,28,1.5869,CITED,orthogonal array fuse fuse,SCA_Busht,nein,387420485,387420485,T,27,387420485,F,,,,478515625,ell q=25,B
+25,6,29,488281225,34,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 34, 25, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,488281225,488281225,T,29,594823313,F,,,,478515625,ell q=25,B
+25,6,30,488281225,34,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 34, 25, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,488281225,488281225,T,29,594823313,F,,,,478515625,ell q=25,B
+25,6,31,488281225,34,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 34, 25, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,488281225,488281225,T,31,887503669,F,,,,478515625,ell q=25,B
+25,6,32,488281225,34,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 34, 25, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,488281225,488281225,T,31,887503669,F,,,,478515625,ell q=25,B
+25,6,33,488281225,34,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 34, 25, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,488281225,488281225,T,32,1073741810,F,,,,478515625,ell q=25,B
+25,6,34,488281225,34,2.0000,VERIFIED,"two-row Sherwood CPHF(2; 34, 25, 6): the t = 6 analogue of the two-orbit Singer family T(r",scphfCA,nein,488281225,488281225,T,37,2565726385,F,,,,478515625,ell q=25,B
+25,6,35,488281249,36,2.0000,VERIFIED,"two-row CPHF(2; 36, 25, 6) from the elliptic two-block construction (Bai XunDi's preprint ",cphfCA,nein,488281249,488281249,T,37,2565726385,F,,,,478515625,ell q=25,B
+25,6,36,488281249,36,2.0000,VERIFIED,"two-row CPHF(2; 36, 25, 6) from the elliptic two-block construction (Bai XunDi's preprint ",cphfCA,nein,488281249,488281249,T,37,2565726385,F,,,,478515625,ell q=25,B
+25,6,37,947656249,37,3.8816,VERIFIED,"two-row CPHF(2; 36, 25, 6) from the elliptic two-block construction (Bai XunDi's preprint ",cphfCA,nein,947656249,957031225,T,37,2565726385,F,,,,717390625,"buendel (6,37,25)",B
+25,6,38,957031225,43,3.9200,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,957031225,957031225,T,37,2565726385,F,,,,760492067,ell q=27,B
+25,6,39,957031225,43,3.9200,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,957031225,957031225,T,41,4750104209,F,,,,,,
+25,6,40,957031225,43,3.9200,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,957031225,957031225,T,41,4750104209,F,,,,,,
+25,6,41,957031225,43,3.9200,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,957031225,957031225,T,41,4750104209,F,,,,,,
+25,6,42,957031225,43,3.9200,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,957031225,957031225,T,41,4750104209,F,,,,,,
+25,6,43,957031225,43,3.9200,CITED,"5,5-Restricted SCPHF RE (CL)",scphfCA,nein,957031225,957031225,T,43,6321363013,F,,,,,,
+25,6,44,966796825,49,3.9600,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,966796825,966796825,T,43,6321363013,F,,,,,,
+25,6,45,966796825,49,3.9600,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,966796825,966796825,T,47,10779215285,F,,,,,,
+25,6,46,966796825,49,3.9600,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,966796825,966796825,T,47,10779215285,F,,,,,,
+25,6,47,966796825,49,3.9600,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,966796825,966796825,T,47,10779215285,F,,,,,,
+25,6,48,966796825,49,3.9600,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,966796825,966796825,T,47,10779215285,F,,,,,,
+25,6,49,966796825,49,3.9600,CITED,5-Restricted SCPHF RE (CL),scphfCA,nein,966796825,966796825,T,49,13841287153,F,,,,,,
+25,6,50,976171825,54,3.9984,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,976171825,976171825,T,49,13841287153,F,,,,,,
+25,6,51,976171825,54,3.9984,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,976171825,976171825,T,53,22164361073,F,,,,,,
+25,6,52,976171825,54,3.9984,CITED,4-Restricted SCPHF RE (CL),scphfCA,nein,976171825,976171825,T,53,22164361073,F,,,,,,
