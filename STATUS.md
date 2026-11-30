@@ -1,11 +1,11 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-11-30, `main @ 71eab59`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
+Stand 2026-11-30, `main @ 61a6586`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
 
 ## Offene PRs
 
 - **Außen:** keine eigenen offen. Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`). ca-tools HEAD am 30.11.: `7f522b4`.
-- **Innen:** PR zu Branch `claude/bai2026d-tab3-abgleich` (Abgleich Bai2026d Tab. 3); PR zu `claude/redundanz-t3` (Redundanzmessung `t = 3`, [Bericht](docs/REDUNDANZ_T3.md)).
+- **Innen:** [`#88`](https://github.com/Justus42/covering-arrays-theory/pull/88) zu `claude/redundanz-t3` (Redundanzmessung `t = 3`, [Bericht](docs/REDUNDANZ_T3.md)). [Landkarte](docs/LANDKARTE.md) gegen `ca-tools @ 758e276` gemergt (#87).
 
 ## Ziele
 
