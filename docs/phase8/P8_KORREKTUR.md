@@ -42,6 +42,7 @@ Alle **30/30** Arrays byte-gleich neu erzeugt (SHA-256 gleich `pkg*/SHA256SUMS`)
 - **Liste:** `data/phase8_q16_hybrid/R_q16_v16_trace_m332.txt`, SHA-256 gleich `data/phase8_q16_hybrid/SHA256SUMS`; `M(R)`: 332 Zeilen, 0 Lücken.
 - **Ergebnis:** `N = 1359872` (= Vorhersage `332 · 16^3`), 0 Duplikate, SHA-256 `78a54efeca901232b8147c79d7ac0cac65e2ff7d1ed7d003e31d23443fd03837`, **55,50 MiB** (`58195968` B).
 - `ca_verify` Exit 0 (313,3 s, 2 Threads). `verify_independent`: **nicht gelaufen** (Schätzung ≈ 38 min CPU, Restbudget reichte nicht). Damit nach `RULES.md` §3 **noch nicht gültig**, nicht abgelegt.
+- **Nachtrag 30.11. (Zweitprüfer):** `55,50 MiB` liegt über dem `50 MiB`-Einzeldatei-Limit, nach dem das Repo Zellen sortiert (Herkunft des Limits nicht geprüft). Die Zelle zählt damit zum Phase-8-Rest und wartet auf den Prüfweg für große Arrays; die Angabe „knapp unter 50 MiB“ in [`LANDKARTE.md`](../LANDKARTE.md) A3 war eine Schätzung (`2·N·k` Byte) und ist dort berichtigt.
 
 ## Belegart
 

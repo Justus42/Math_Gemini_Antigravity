@@ -1,11 +1,11 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-11-30, `main @ 0897fec`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
+Stand 2026-11-30, `main @ 9b4526c`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
 
 ## Offene PRs
 
 - **Außen:** keine eigenen offen. Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`). ca-tools HEAD am 30.11.: `7f522b4`.
-- **Innen:** PR zu `claude/p8-korrektur` (P8-KORR, [Bericht](docs/phase8/P8_KORREKTUR.md)). [Landkarte](docs/LANDKARTE.md) gegen `ca-tools @ 758e276` gemergt (#87).
+- **Innen:** PR zu `claude/p8-korr-nachtrag` (Nachtrag zu P8-KORR, [Bericht](docs/phase8/P8_KORREKTUR.md)). [Landkarte](docs/LANDKARTE.md) gegen `ca-tools @ 758e276` gemergt (#87).
 
 ## Ziele
 
@@ -34,7 +34,7 @@ Stand 2026-11-30, `main @ 0897fec`. Höchstens 4.000 Zeichen: wer etwas einträg
 - Sitjar-Zeile für Paket 1 beim Maintainer nachtragen (fehlt in der gemergten `HOW.md`)?
 - Regel „neue Aussage und Registerzeile im selben PR“ in `RULES.md` aufnehmen?
 - Untere Schranke für `CAN(4, 6, 4)` als Ziel im Mehrfachprojekt?
-- Korrektur der 16 Duplikat-Zellen und `(5, 18, 16)` bei ca-tools: vorher `verify_independent` für 10 Arrays laufen lassen?
+- Duplikat-Korrektur (16 Zellen) und `(5, 18, 16)` (55,50 MiB, über 50 MiB) parken bis zum Prüfweg für große Arrays? `verify_independent` für 10 Arrays nicht gelaufen.
 
 ## Verweise
 
