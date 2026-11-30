@@ -51,6 +51,8 @@ Kandidaten, die nur einen Verifier bestehen oder ohne SHA-256-Hash und Verifikat
 - **Merge-Gate:** Ein Merge nach `main` erfolgt erst nach bestandener Dual-Verifikation, bestandener `verifiers/test_verifiers.py` und Freigabe.
 - **Budget-Ausweis (Suche vs. Reproduktion):** Suchbudget (Wall-Clock für Erstläufe) und lokal deterministische Reproduktions-Wiederholungen (2× byte-identisch mit `--target-n`, `--threads 1`) werden getrennt ausgewiesen und getrennt budgetiert; in `docs/RUN_LOG.md` werden stets beide Zeiten (Erstlauf-Summe und Gesamt-Wall-Clock inkl. Repro) angegeben. Wird `--target-n` innerhalb des gesetzten Zeitlimits nicht erreicht, gilt der Reproduktionslauf als **`FAIL`**. Die Bezeichnung „rechnerunabhängig bestätigt“ ist ausschließlich Arrays mit bestätigter Fremd-Reproduktion auf einer zweiten Maschine vorbehalten.
 - **Vorab-Prüfregel (Planung & Experimente):** Vor jedem neuen Konstruktions- oder Suchauftrag wird die erwartete Zeilengröße (Vorhersage) rechnerisch bestimmt und gegen die aktuelle `table/ca_frame.csv` (einschließlich größerer `k` derselben `(t, v)`-Reihe) geprüft, bevor ein Skript oder Solver geschrieben wird. Maßstab ist stets die aktuelle Tabelle, nicht eine Modellgrenze aus einem Einzelpaper.
+  - **Vergleichswert** ist das Minimum aus der `ca-tools`-Tabelle im GitHub-Repo (`table/`, nicht die Webseite `coveringarraytools.org`, deren Stand hinterherhinken kann) und den Ergebnistabellen der in der Library zitierten Arbeiten (z. B. Bai2026d Tab. 3).
+  - **Vorabtest für `M(R)`:** Ein Gewinn ist nur möglich, wo `(q'/q)^t > |R|/q^2`, mit `q'` dem nächsten Körper über `q`.
 
 ## Meldung nach außen
 
@@ -70,7 +72,7 @@ Kandidaten, die nur einen Verifier bestehen oder ohne SHA-256-Hash und Verifikat
 
 ## 5. Verbindliches `HANDOVER`-Format
 
-Jede Antwort endet mit einem kompakten `HANDOVER`-Codeblock (**max. 30 Zeilen, keine Adjektive**), der neben `branch`, `commit`, `target`, `live_record`, den letzten `3` Einträgen aus `docs/RUN_LOG.md` und `gate_status` verbindlich folgende Pflichtfelder enthält:
+Der Schlussbericht eines Auftrags endet mit einem kompakten `HANDOVER`-Codeblock (Pflicht nur dort, nicht nach jeder Zwischenantwort) (**max. 30 Zeilen, keine Adjektive**), der neben `branch`, `commit`, `target`, `live_record`, den letzten `3` Einträgen aus `docs/RUN_LOG.md` und `gate_status` verbindlich folgende Pflichtfelder enthält:
 
 - `files`: `<n neu> / <n geaendert, Pfade> / geschuetzte Pfade: leer?`
 - `deviations`: was vom Auftrag abwich oder nicht gemacht wurde, inkl. Budget (Erstlauf / Repro / gesamt); `"keine"` nur, wenn wirklich keine.
@@ -79,3 +81,9 @@ Jede Antwort endet mit einem kompakten `HANDOVER`-Codeblock (**max. 30 Zeilen, k
 - `decision_question`: je Option explizit Formel, Vorhersage, Tabellenwert.
 
 
+
+## 6. Ansatzregister
+
+- Vor jedem neuen Auftrag [`docs/ANSAETZE.md`](docs/ANSAETZE.md) lesen.
+- Ein PR, der einen Ansatz beginnt, parkt oder beendet, ändert dessen Zeile in `docs/ANSAETZE.md` im selben PR.
+- Ein PR, der eine neue Aussage einführt oder ihre Belegart ändert, ändert ihre Zeile in [`docs/THEOREMS.md`](docs/THEOREMS.md) im selben PR.
