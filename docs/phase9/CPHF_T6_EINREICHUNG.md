@@ -4,7 +4,7 @@
 - **Übernahme aus PR `#55`** (`exp/phase9-cphf-t6-pencil @ 26434fa`): `data/phase9_cphf_t6/` (`SHA256SUMS` 8/8 OK), `docs/phase9/CPHF_T6_*.md` (4 Dateien), `scripts/phase9_ap1_analyze.py`, `scripts/phase9_cphf_t6_check.py`, `scripts/phase9_cphf_t6_pencil.c`, `scripts/phase9_cphf_t6_verify.c`, `scripts/phase9_t6_pencil_scan.c`. **Nicht übernommen:** `STATUS.md` und `docs/RUN_LOG.md` (Vorschläge in §6).
 - **Paket:** [`submission_prep_cphf_t6/`](submission_prep_cphf_t6/) mit `certificates.csv`, `CPHF_2_20_11_6.txt`, `CPHF_2_27_17_6.txt`, `HOW.md`, `PR_BODY.md`, `SHA256SUMS`. Slug-Vorschlag: `jeserigk-phase9b-cphf-t6-2026-11`.
 - **Keine Außenwirkung.** Nichts eingereicht.
-- **Eingestellt am 30.11.2026 (Entscheidung Justus):** nicht eingereicht, dominiert durch Bai2026d Tab. 3 (Genus 2, Thm. 5.2): `CA(3528481; 6, 24, 11)` und `CA(48191617; 6, 32, 17)`. Abbruchvermerk §10.5. Paketordner auf dem Stand von `main @ 3a50317` (zuletzt geprüft konsistent, §10.2).
+- **Eingestellt am 30.11.2026 (Entscheidung Justus):** intern verifiziert, Einreichung eingestellt wegen Bai2026d Tab. 3. Nicht eingereicht, dominiert durch Bai2026d Tab. 3 (Genus 2, Thm. 5.2): `CA(3528481; 6, 24, 11)` und `CA(48191617; 6, 32, 17)`. Abbruchvermerk §10.5. Paketordner auf dem Stand von `main @ 3a50317` (zuletzt geprüft konsistent, §10.2).
 
 ## 1. Kandidaten
 
