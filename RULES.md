@@ -42,6 +42,13 @@ Kandidaten, die nur einen Verifier bestehen oder ohne SHA-256-Hash und Verifikat
 4. Die Kette Familie → Array ist mit beiden Verifiern positiv und negativ an kleinen Fällen belegt (Brückentest). Die Brücke gilt nur für denselben Konverter-Commit und dieselbe Ausrollart (z. B. `affine`) wie die Einreichung; ändert sich eines davon, wird der Brückentest wiederholt.
 5. Ablage: Familie, SHA-256 von Familie und Array und die Logs stehen im Einreichungsvermerk und im Paketordner; das Array selbst wird nicht unter `results/` abgelegt.
 
+**Große Arrays (über 50 MiB als Klartext; seit 30.11.2026, Entscheidung Justus zu PR `#93`).** Für ein Covering Array, das als Lift `L_t(R)` einer Liste `R` (oder deren Fusion) entsteht und über 50 MiB groß ist, gilt statt der Punkte 2–3 oben:
+1. Die Liste `R` ist mit zwei getrennt geschriebenen Programmen gegen `M(R)` geprüft (0 Lücken), mit Negativkontrolle; Liste und SHA-256 liegen unter `data/`.
+2. `./verifiers/ca_verify` läuft auf dem vollen Array mit Exit 0 (lokal oder in GitHub Actions); eine Negativkontrolle (letzte Zeile gestrichen) gibt Exit 1. Reicht die Zeit nicht für einen Lauf, wird mit `SHARD/NSHARDS` geteilt und mit `tools/ca_shard_merge.py` von `chrispbsmolen/ca-tools` gezeigt, dass jede `t`-Menge genau einmal geprüft wurde.
+3. Als zweiter, fremder Prüfer gilt `ca_count` aus `chrispbsmolen/ca-tools` (Commit und SHA-256 der Quelle genannt) auf dem vollen Array; `verify_independent.py` entfällt. Läuft keiner der beiden vollständig, ist das Array „nicht geprüft“ und wird nicht gemeldet.
+4. Ablage: Array (gezippt) in einer öffentlichen Ablage, SHA-256 der kanonischen Form und Logs im Einreichungsvermerk; das Array selbst nicht unter `results/`.
+5. Der Vermerk nennt für jedes Array, ob es durch die Teilläufe von ca-tools exakt geprüft wird oder nur SCREENED eingeht.
+
 ## 4. Solver- & Branch-Workflow
 
 - **Feature-Branches:** Jegliche Solver-Entwicklung und alle Suchläufe müssen auf einem dedizierten Feature-Branch stattfinden (z. B. `feat/<solver>-<cell>` oder `exp/<cell>-<run>`). Direkte Such-Commits auf `main` sind unzulässig.
