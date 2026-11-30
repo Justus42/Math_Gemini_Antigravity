@@ -68,13 +68,13 @@ Gelesen: Bai, paper B, `v2` (alphaXiv-Index), S. 1–3, 11–12, 17–20. Eintra
 4. ~~Eingereicht wird erst nach der ersten Reaktion des Maintainers auf PR `#101` (Phase 8, Paket 1); Entscheidung Justus, 29.11.2026.~~ **erledigt:** `#101` am 29.11. gemergt (`1ca212f`), Paket 2 (`#111`, `09dbc40`) und Paket 3 (`#113`, `b4bfc95`) ebenfalls.
 5. **Verkürzter Ablauf am Einreichungstag (Entscheidung Justus, 29.11.2026).** Statt des vollen Laufs vom 29.11. (§2, §3, §8):
    - a) `sha256sum` der Familien- und Paketdateien gegen diesen Vermerk (`submission_prep_cphf_t6/SHA256SUMS`, `data/phase9_cphf_t6/SHA256SUMS`, Konverter-SHA in §9).
-   - b) `ca-tools`: `git diff 2be5ad6..HEAD` für `tools/cphf/cphfcheck.c`, `tools/check_certificates.py`. Eigenes Repo: `git log` für `scripts/phase9_cphf_t6_to_catools.py` seit dem Brückentest (`b6b94b5`; `RULES.md` §3, CPHF Punkt 4).
+   - b) `ca-tools`: `git diff 2be5ad6..HEAD` für `tools/cphf/cphfcheck.c`, `tools/check_certificates.py` und die von `check_certificates.py` importierten Module `tools/check_submission.py`, `tools/cphf_cert.py`, `tools/builds_on.py`, `tools/provenance.py` (Ergänzung, Entscheidung Justus, 30.11.2026). Eigenes Repo: `git log` für `scripts/phase9_cphf_t6_to_catools.py` seit dem Brückentest (`b6b94b5`; `RULES.md` §3, CPHF Punkt 4).
    - c) ~~`python3 tools/consistency.py --check --pr`~~ entfällt (Entscheidung Justus, 30.11.2026; Grund in der Tabelle unten).
    - d) `python3 tools/check_certificates.py submissions/<slug> --light`.
    - e) Tagescheck 2a/2b am ca-tools-HEAD.
    - f) Neuaufbau beider Familien mit `--rebuild-check`, SHA-256 gleich (Regel 2e).
 
-   **Regel:** Ist b) nicht leer, gilt der volle Ablauf.
+   **Regel:** Ist b) bei `cphfcheck.c`, `check_certificates.py` oder dem Konverter nicht leer, gilt der volle Ablauf. Ein Diff nur in den importierten Modulen löst allein d) neu aus.
 
    **Entfällt gegenüber dem Lauf vom 29.11., mit Grund** (gilt nur, wenn a) und b) bestanden):
 
@@ -173,3 +173,18 @@ Ziel-HEAD **`ed85c95de881f8c8766b776c35cea578df5d0eb6`** (`2026-11-29T21:17:57-0
 | Paket | `sha256sum CPHF_2_20_11_6.txt CPHF_2_27_17_6.txt certificates.csv HOW.md > SHA256SUMS`; `sha256sum -c SHA256SUMS` | `0` | 4/4 OK. Neu: `HOW.md` `0870521457d6475b4577aa31fa0118f212247fb8f4e1bde1bfd0947857942f78`; `PR_BODY.md` `6e45421aefb7cbf6ecd5c4a1dce5c00689c1588de8794c6a4d2ad7c071592a7c`. Familien und `certificates.csv` unverändert. |
 
 **Ergebnis Nachtrag:** kein Abbruchkriterium erfüllt (b leer, keine Kollision, beide Tabellenwerte größer als unser N). Einreichung frei mit Freigabe von Justus; am Einreichungstag a), b), d), e), f) nach §5 Punkt 5 am dann gültigen HEAD.
+
+### 10.2 Nachtrag am 30.11.2026 (ca-tools `23d7331`)
+
+Ziel-HEAD **`23d7331d43e74d237bb5d652a16032c7d71304ee`** (Merge von `#119`; per `git ls-remote` bestätigt). Seit `ed85c95` gemergt: `#118` (`tools/consistency.py`, `tools/construction_cert.py`), `#119` (`tools/check_submission.py`, `tools/external_array.py`). Branch `claude/phase9b-d-wiederholung` ab `main @ f14a3ab`.
+
+| Schritt | Befehl | Exit | Ergebnis |
+| --- | --- | --- | --- |
+| b) ca-tools | `git diff --stat 2be5ad6..23d7331 -- tools/cphf/cphfcheck.c tools/check_certificates.py tools/check_submission.py tools/cphf_cert.py tools/builds_on.py tools/provenance.py` | `0` | nur `tools/check_submission.py` (12 +, 3 −, aus `#119`); die übrigen fünf leer. Nach Regel §5 Punkt 5: nur d) neu. |
+| b) eigenes Repo | `git log -- scripts/phase9_cphf_t6_to_catools.py` | `0` | einziger Commit `b6b94b5`; unverändert |
+| b) Ziel | `git diff --stat ed85c95..23d7331 -- table/ submissions/` | `0` | **leer**; daher Pakettext (`HOW.md`, `PR_BODY.md` mit Tabellenstand `ed85c95`) unverändert, Paket-`SHA256SUMS` 4/4 OK |
+| d) | `python3 tools/check_certificates.py submissions/jeserigk-phase9b-cphf-t6-2026-11 --light` (lokale Kopie am HEAD) | `0` | **PASS** beide, `exceeds_table` (5300031 bei `k = 21`; 72412673 bei `k = 27`), `family_sha256` `4351094d7c4ca8a8…` bzw. `094d710091ed9e8d…` (gleich §10), Zufallsscreen je 100000 6-Mengen ohne Lücke; `2 s` |
+| e) 2a | `python3 scripts/pruefer/tabelle.py <ca-tools @ 23d7331>/table/ 3543111,6,20,11 48275121,6,27,17` | `0` | `(6,20,11)`: **5300031** > 3543111; `(6,27,17)`: **72412673** > 48275121; unverändert |
+| e) 2b | Köpfe `refs/pull/*/head` gegen `23d7331` | `0` | nicht gemergt: `#120` (vanhorn, 10 Zeilen mit `t = 2, 3`), `#121` (smolen, `ca_count.c`, `tools/check_upgrades.py`, `tools/external_array.py`, Tests; keine Tabellenzeile). **Keine** Zeile mit `t = 6` und `v = 11` oder `17`; keiner berührt die sechs Dateien aus b). Status offen/geschlossen und Issues ohne API nicht lesbar. |
+
+**Ergebnis 10.2:** d) PASS, kein Abbruchkriterium erfüllt. Einreichung frei mit Freigabe von Justus.
