@@ -3,7 +3,8 @@
 - **Stand:** 29.11.2026, Claude (Phase-9B-Chat, Auftrag von Fable über Justus). Branch `phase9b/cphf-t6-einreichung` ab `main @ 69a83c1`.
 - **Übernahme aus PR `#55`** (`exp/phase9-cphf-t6-pencil @ 26434fa`): `data/phase9_cphf_t6/` (`SHA256SUMS` 8/8 OK), `docs/phase9/CPHF_T6_*.md` (4 Dateien), `scripts/phase9_ap1_analyze.py`, `scripts/phase9_cphf_t6_check.py`, `scripts/phase9_cphf_t6_pencil.c`, `scripts/phase9_cphf_t6_verify.c`, `scripts/phase9_t6_pencil_scan.c`. **Nicht übernommen:** `STATUS.md` und `docs/RUN_LOG.md` (Vorschläge in §6).
 - **Paket:** [`submission_prep_cphf_t6/`](submission_prep_cphf_t6/) mit `certificates.csv`, `CPHF_2_20_11_6.txt`, `CPHF_2_27_17_6.txt`, `HOW.md`, `PR_BODY.md`, `SHA256SUMS`. Slug-Vorschlag: `jeserigk-phase9b-cphf-t6-2026-11`.
-- **Keine Außenwirkung.** Nichts eingereicht; Freigabe durch Justus.
+- **Keine Außenwirkung.** Nichts eingereicht.
+- **Eingestellt am 30.11.2026 (Entscheidung Justus):** nicht eingereicht, dominiert durch Bai2026d Tab. 3 (Genus 2, Thm. 5.2): `CA(3528481; 6, 24, 11)` und `CA(48191617; 6, 32, 17)`. Abbruchvermerk §10.5. Paketordner auf dem Stand von `main @ 3a50317` (zuletzt geprüft konsistent, §10.2).
 
 ## 1. Kandidaten
 
@@ -64,6 +65,8 @@ Gelesen: Bai, paper B, `v2` (alphaXiv-Index), S. 1–3, 11–12, 17–20. Eintra
 
 ## 5. Offen vor einer Einreichung
 
+> **Nicht eingereicht, dominiert durch Bai2026d Tab. 3** (§10.5; Phase 9B eingestellt, Entscheidung Justus 30.11.2026). Die Punkte unten sind Stand vor dem Abbruch.
+
 1. Freigabe durch Justus (Regel 1).
 2. ~~Abweichung von `RULES.md` §3~~ **erledigt:** Justus hat den Regelzusatz „CPHF-Zertifikate“ am 29.11.2026 angenommen, mit zwei Schärfungen (Aussage zu `ca_verify` je Einreichung; Brücke nur für denselben Konverter-Commit und dieselbe Ausrollart, Programme mit Commit). Er steht jetzt in `RULES.md` §3. Erfüllung für dieses Paket: §9.
 3. Regel 2a/2b am Einreichungstag wiederholen.
@@ -94,6 +97,8 @@ Gelesen: Bai, paper B, `v2` (alphaXiv-Index), S. 1–3, 11–12, 17–20. Eintra
    | `pr_contact.py` auf `PR_BODY.md` | nur nach einer Änderung von `PR_BODY.md` nötig; zuletzt geändert und PASS am 30.11. (§10.1), SHA-256 dort. |
 
 ## 6. Vorschläge für den Einreichungs-Chat (nicht eingetragen)
+
+> **Nicht eingereicht, dominiert durch Bai2026d Tab. 3** (§10.5). Die Vorschläge unten sind gegenstandslos.
 
 **`docs/RUN_LOG.md`, neue Zeile:**
 
@@ -239,7 +244,9 @@ Auftrag Justus 30.11.: Bai-Satz zu `(6, 18, 11)` verworfen; §10 berichtigt (Abl
 
 **Ergebnis 10.4:** d) PASS. **Einreichung bleibt gesperrt**, bis Thm. 9.1/Tabelle 4 (paper B) und Thm. 5.2 (Bai2026d) im Original gelesen sind.
 
-### 10.5 Befund am 30.11.2026: Bai2026d dominiert beide Arrays (Abbruch)
+### 10.5 Abbruchvermerk 30.11.2026: Bai2026d dominiert beide Arrays
+
+**Entscheidung Justus, 30.11.2026: Phase 9B eingestellt (Option A).** Nicht eingereicht. `HOW.md`, `PR_BODY.md`, `SHA256SUMS` im Paketordner auf den Stand von `main @ 3a50317` zurückgesetzt (`HOW.md` `0870521457d6475b…`, `PR_BODY.md` `6e45421aefb7cbf6…`, `sha256sum -c` 4/4); die Ergänzungen und Hashes aus §10.3–10.4 gelten damit nicht mehr. Suchlinie CPHF `t = 6` geparkt. Kein Fork-Zweig, nichts nach außen.
 
 Gelesen (Abruf freigegeben von Justus, 30.11.): Bai XunDi, „Two-block covering arrays from elliptic curves and curves of genus two“, Preprint vom 8.11.2026 (`twoblock-bai2026`), Fassung `v1` im alphaXiv-Index (`2611.two-block-covering-arrays-curves`), S. 1–2, 7–13. Die Zenodo-Seiten selbst blieben gesperrt (Rate-Limit, API per `robots.txt`); paper B Thm. 9.1/Tab. 4 nicht gelesen, für den Befund nicht nötig (Bai2026d zitiert es als [3, Thm. 9.1]).
 
@@ -250,4 +257,4 @@ Gelesen (Abruf freigegeben von Justus, 30.11.): Bai XunDi, „Two-block covering
 
 **Folge:** `CA(3528481; 6, 24, 11)` dominiert unser `CA(3543111; 6, 20, 11)` (4 Spalten mehr, 14630 Zeilen weniger); `CA(48191617; 6, 32, 17)` dominiert unser `CA(48275121; 6, 27, 17)` (5 Spalten mehr, 83504 Zeilen weniger). Beide sind veröffentlicht (Zenodo, 8.11.2026) und als Rekord unterhalb der Tabelle angegeben, nur nicht als Instanz in ca-tools abgelegt. Antwort auf die Frage aus §10.4: **Thm. 5.2 schließt `t = 6` bei `q = 11, 17` nicht aus; es fehlt nur die Instanz in ca-tools.**
 
-**Abbruch.** Die Einreichung Phase 9B ist mit dem jetzigen Inhalt nicht vertretbar: eine Meldung „exceeds table“ ohne Hinweis auf eine veröffentlichte, dominierende Konstruktion widerspricht Regel 2c. Der Satz in `HOW.md` Zeile 3 („no two-block array … at commit 7f522b4“) ist für ca-tools wahr, aber ohne die Tabelle-3-Angabe irreführend; Pakettext nicht weiter geändert, Entscheidung bei Justus. Belegart: gelesen (Primärquelle, Fassung v1 über alphaXiv), nichts nachgerechnet.
+**Abbruch.** Die Einreichung Phase 9B ist mit dem jetzigen Inhalt nicht vertretbar: eine Meldung „exceeds table“ ohne Hinweis auf eine veröffentlichte, dominierende Konstruktion widerspricht Regel 2c. Der Satz in `HOW.md` Zeile 3 („no two-block array … at commit 7f522b4“) ist für ca-tools wahr, aber ohne die Tabelle-3-Angabe irreführend; Der Pakettext wurde danach zurückgesetzt (siehe oben). Belegart: gelesen (Primärquelle, Fassung v1 über alphaXiv), nichts nachgerechnet.
