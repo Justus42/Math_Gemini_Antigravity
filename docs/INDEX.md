@@ -29,6 +29,7 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`PR88_KORRESPONDENZ.md`](PR88_KORRESPONDENZ.md) | abgeschlossen |
 | [`Q8_HIGHER_T_ANALYSIS.md`](Q8_HIGHER_T_ANALYSIS.md) | abgeschlossen |
 | [`REDUNDANZ_T3.md`](REDUNDANZ_T3.md) | aktuell |
+| [`RICHTUNGSMENGEN.md`](RICHTUNGSMENGEN.md) | aktuell |
 | [`RUN_LOG.md`](RUN_LOG.md) | aktuell |
 | [`STAGING_PHASE7_37.md`](STAGING_PHASE7_37.md) | abgeschlossen (Paket #91) |
 | [`STAGING_REVIEW_PR34.md`](STAGING_REVIEW_PR34.md) | abgeschlossen |
