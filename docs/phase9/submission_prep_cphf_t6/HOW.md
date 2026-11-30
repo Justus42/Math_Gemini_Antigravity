@@ -11,7 +11,7 @@ The two families (q prime, K = GF(q^2) = GF(q)[i] / (i^2 - p0), zeta a primitive
 
 The twist parameters were found by computer search: for q = 11 exhaustively over all parameters up to the equivalences used in the search, for q = 17 over one slice of the parameters (equal norm) only. The deleted columns form a minimum set meeting all uncovered 6-sets, which are all of type 3 + 3.
 
-This submission consists of 2 families. Each gives a covering array with one column more than the two-row family of Bai at the same N, and smaller than the table at commit `2be5ad698b2d84eed71d9bd1839c5d32d7153664` for that number of columns:
+This submission consists of 2 families. Each gives a covering array with one column more than the two-row family of Bai at the same N, and smaller than the table at commit `ed85c95de881f8c8766b776c35cea578df5d0eb6` for that number of columns:
 - CPHF(2; 20, 11, 6) gives CA(3543111; 6, 20, 11); table at k = 20: 5300031 (row k = 21); Bai's CPHF(2; 19, 11, 6) gives the same N with 19 columns.
 - CPHF(2; 27, 17, 6) gives CA(48275121; 6, 27, 17); table at k = 27: 72412673; Bai's CPHF(2; 26, 17, 6) gives the same N with 26 columns.
 

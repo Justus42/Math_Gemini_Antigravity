@@ -7,7 +7,7 @@ ORCID:
 
 This adds `submissions/jeserigk-phase9b-cphf-t6-2026-11/`: `certificates.csv`, two family files and `HOW.md`. Nothing outside that folder changes.
 
-| family | array | at the same N | table at commit 2be5ad6 for this k |
+| family | array | at the same N | table at commit ed85c95 for this k |
 | --- | --- | --- | --- |
 | CPHF(2; 20, 11, 6) | CA(3543111; 6, 20, 11) | one column more than CPHF(2; 19, 11, 6) (Bai, paper B) | 5300031 (row k = 21, CITED) |
 | CPHF(2; 27, 17, 6) | CA(48275121; 6, 27, 17) | one column more than CPHF(2; 26, 17, 6) (Bai, paper B) | 72412673 (CITED) |

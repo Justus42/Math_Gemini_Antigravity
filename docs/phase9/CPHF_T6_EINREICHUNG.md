@@ -65,7 +65,31 @@ Gelesen: Bai, paper B, `v2` (alphaXiv-Index), S. 1–3, 11–12, 17–20. Eintra
 1. Freigabe durch Justus (Regel 1).
 2. ~~Abweichung von `RULES.md` §3~~ **erledigt:** Justus hat den Regelzusatz „CPHF-Zertifikate“ am 29.11.2026 angenommen, mit zwei Schärfungen (Aussage zu `ca_verify` je Einreichung; Brücke nur für denselben Konverter-Commit und dieselbe Ausrollart, Programme mit Commit). Er steht jetzt in `RULES.md` §3. Erfüllung für dieses Paket: §9.
 3. Regel 2a/2b am Einreichungstag wiederholen.
-4. Eingereicht wird erst nach der ersten Reaktion des Maintainers auf PR `#101` (Phase 8, Paket 1); Entscheidung Justus, 29.11.2026.
+4. ~~Eingereicht wird erst nach der ersten Reaktion des Maintainers auf PR `#101` (Phase 8, Paket 1); Entscheidung Justus, 29.11.2026.~~ **erledigt:** `#101` am 29.11. gemergt (`1ca212f`), Paket 2 (`#111`, `09dbc40`) und Paket 3 (`#113`, `b4bfc95`) ebenfalls.
+5. **Verkürzter Ablauf am Einreichungstag (Entscheidung Justus, 29.11.2026).** Statt des vollen Laufs vom 29.11. (§2, §3, §8):
+   - a) `sha256sum` der Familien- und Paketdateien gegen diesen Vermerk (`submission_prep_cphf_t6/SHA256SUMS`, `data/phase9_cphf_t6/SHA256SUMS`, Konverter-SHA in §9).
+   - b) `ca-tools`: `git diff 2be5ad6..HEAD` für `tools/cphf/cphfcheck.c`, `tools/check_certificates.py`. Eigenes Repo: `git log` für `scripts/phase9_cphf_t6_to_catools.py` seit dem Brückentest (`b6b94b5`; `RULES.md` §3, CPHF Punkt 4).
+   - c) ~~`python3 tools/consistency.py --check --pr`~~ entfällt (Entscheidung Justus, 30.11.2026; Grund in der Tabelle unten).
+   - d) `python3 tools/check_certificates.py submissions/<slug> --light`.
+   - e) Tagescheck 2a/2b am ca-tools-HEAD.
+   - f) Neuaufbau beider Familien mit `--rebuild-check`, SHA-256 gleich (Regel 2e).
+
+   **Regel:** Ist b) nicht leer, gilt der volle Ablauf.
+
+   **Entfällt gegenüber dem Lauf vom 29.11., mit Grund** (gilt nur, wenn a) und b) bestanden):
+
+   | Schritt vom 29.11. | Grund für den Wegfall |
+   | --- | --- |
+   | eigener C-Prüfer und Python-Prüfer über alle 6-Mengen, mit Negativkontrollen (§2) | Familien byte-gleich (a), Prüfer unverändert; das Ergebnis ist deterministisch. |
+   | `cphfcheck.c` `full`/`auto` und Negativkontrollen (§2) | `cphfcheck.c` ohne Diff (b), Familien gleich (a). |
+   | `check_certificates.py` exakt (§2) | Programm ohne Diff (b); die exakte Prüfung macht der Maintainer-Workflow nach dem Merge; `--light` bleibt (d). |
+   | Ausrollung `expand … affine`, Array-SHA-256 (§2) | Familie, `cphfcheck.c` und Ausrollart gleich; der Array-SHA folgt daraus. |
+   | Umwandlung `--selfcheck` (§2) | Konverter ohne Änderung seit `b6b94b5` (b); `--rebuild-check` läuft (f). |
+   | Brückentest `q = 5, 7` (§8) | `RULES.md` §3 Punkt 4 verlangt die Wiederholung nur bei geändertem Konverter-Commit oder geänderter Ausrollart; beides unverändert (b). |
+   | Literaturprüfung und Hyperebenen-Vergleich mit Bai (§4, Regel 2c) | Bais `t = 6`-Dateien und `table/references.csv` (Einträge `cphf-smc2006`, `singer-cphf-bai2026`) seit `2be5ad6` ohne Diff; neue Bai-Zeilen nur unterhalb `k = 20` bzw. bei anderem `v` (§10). |
+   | `consistency.py --check --pr` (Nachtrag, Entscheidung Justus, 30.11.2026) | Das Skript prüft Tabelle, `MANIFEST` und Dokumente des Ziels, nicht den Paketordner; es läuft als `consistency.yml` an jedem Pull Request des Ziels; lokal in 2 h nicht fertig geworden (§10). |
+   | `ca_verify` auf dem Array | lief schon am 29.11. nicht (Speicher, §9 Punkt 2); daran ändert sich nichts. |
+   | `pr_contact.py` auf `PR_BODY.md` | nur nach einer Änderung von `PR_BODY.md` nötig; zuletzt geändert und PASS am 30.11. (§10.1), SHA-256 dort. |
 
 ## 6. Vorschläge für den Einreichungs-Chat (nicht eingetragen)
 
@@ -109,4 +133,43 @@ Hardware: 2 vCPU, `ca_verify` mit 2 Threads. **Ergebnis:** Die Kette Familie →
 | 2. `ca_verify` auf dem Array | **nicht gelaufen**: `CA(3543111; 6, 20, 11)` wurde beim Einlesen wegen der Speichergrenze der Sitzung beendet, `CA(48275121; 6, 27, 17)` nicht versucht. |
 | 3. `verify_independent.py` | entfällt. |
 | 4. Brücke, gleicher Konverter-Commit und gleiche Ausrollart | Brückentest §8 und beide Kandidaten mit demselben Konverter `scripts/phase9_cphf_t6_to_catools.py` (Commit `b6b94b5`, SHA-256 `6a10f52ff5a10576…`) und derselben Ausrollart `cphfcheck … expand … affine` (ca-tools `2be5ad6`). |
-| 5. Ablage | Familien und SHA-256 im Paketordner `submission_prep_cphf_t6/`, Array-SHA-256 und Logs hier (§2, §8); keine Arrays unter `results/`. |
+| 5. Ablage | Familien und SHA-256 im Paketordner `submission_prep_cphf_t6/`, Array-SHA-256 und Logs hier (§2, §8); keine Arrays unter `results/`. Stand 30.11.2026 (nach §10 Nachtrag): `HOW.md` `0870521457d6475b4577aa31fa0118f212247fb8f4e1bde1bfd0947857942f78`, `PR_BODY.md` `6e45421aefb7cbf6ecd5c4a1dce5c00689c1588de8794c6a4d2ad7c071592a7c`; Familien unverändert. |
+
+## 10. Tagesprüfung am 30.11.2026 (verkürzter Ablauf, §5 Punkt 5)
+
+Claude, Branch `claude/phase9b-tagespruefung` ab `main @ 39789da`. Ziel `chrispbsmolen/ca-tools` HEAD **`7b924c6e42baab74fb41ee68a9deaeb067967b06`** (`2026-11-29T18:17:13-06:00`, per `git ls-remote` bestätigt). Lokale Kopie (`git worktree` am HEAD, Paket als `submissions/jeserigk-phase9b-cphf-t6-2026-11/` mit `certificates.csv`, beiden Familien, `HOW.md`); nichts nach außen. Gates: `verifiers/SHA256SUMS` 3/3, `test_verifiers.py` 23/23, `git diff main` auf geschützten Pfaden leer.
+
+| Schritt | Befehl | Exit | Ergebnis |
+| --- | --- | --- | --- |
+| a) | `sha256sum -c SHA256SUMS` in `docs/phase9/submission_prep_cphf_t6/` und `data/phase9_cphf_t6/`; `sha256sum` Konverter und `PR_BODY.md` | `0`, `0` | Paket 4/4 OK, Daten 8/8 OK. `CPHF_2_20_11_6.txt` `4ab6bfc718ebcf3dbc0e8dbd595ae8eeaf135425b3ffbaa21c467dd3229d0b2d`, `CPHF_2_27_17_6.txt` `6ffcc3078b6b844f973d214784638ed6caefffb54ea23457b73aa3bcc8453ebc`, Konverter `6a10f52ff5a10576…` (= §9), `PR_BODY.md` `9fd1537de41d0096…` (letzter Commit `d2d20c4`, 29.11.) |
+| b) ca-tools | `git diff --stat 2be5ad6..7b924c6 -- tools/cphf/cphfcheck.c tools/check_certificates.py tools/consistency.py` | `0` | **leer** (53 Commits dazwischen) |
+| b) eigenes Repo | `git log -- scripts/phase9_cphf_t6_to_catools.py` | `0` | einziger Commit `b6b94b5` (= Brückentest-Commit, §9 Punkt 4); keine Änderung seither |
+| c) | `python3 tools/consistency.py --check --pr` | — | **entfallen** per Nachtrag (§5 Punkt 5). Lauf: **nicht abgeschlossen.** Zwei Läufe (Start 00:53 und 01:34 UTC) am Zeitlimit der Sitzung beendet (zuletzt 2 h), ohne Ausgabe; das Skript gibt erst am Ende aus. Es lief in `check_constructions`/`check_constant_rows` (wiederholte `ca_verify`-Aufrufe an `t = 5, v = 3`-Arrays fremder Zeilen), 2 vCPU. Das Skript prüft Tabelle, Arrays und versionierte Markdown-Dateien; der unversionierte Paketordner wird davon nicht erfasst, und `HOW.md` nennt keine Repo-Pfade. |
+| d) | `python3 tools/check_certificates.py submissions/jeserigk-phase9b-cphf-t6-2026-11 --light` | `0` | **PASS** beide, `exceeds_table` (5300031 bei `k = 21`; 72412673 bei `k = 27`), Ausrollung `smc-1-affine`, `family_sha256` `4351094d7c4ca8a8…` bzw. `094d710091ed9e8d…`, Zufallsscreen je 100000 6-Mengen ohne Lücke (Hinweis, kein Beweis); `2 s` |
+| e) 2a | `python3 scripts/pruefer/tabelle.py <ca-tools>/table/ 3543111,6,20,11 48275121,6,27,17` | `0` | `(6,20,11)`: Tabelle **5300031** (`k' = 21`, CITED), unser N 3543111 kleiner. `(6,27,17)`: Tabelle **72412673** (`k' = 27`, CITED), unser N 48275121 kleiner. Werte gleich wie an `2be5ad6`. |
+| e) 2b | `git ls-remote origin 'refs/pull/*/merge'`; Diff der offenen PRs gegen HEAD | `0` | offen: `#116` (smolen, `t = 5, v = 3`), `#117` (vanhorn, `t = 5, v = 3`); **keine** Zeile mit `t = 6` und `v = 11` oder `17`. Issues: nicht lesbar (API für ca-tools in der Sitzung gesperrt, Seitenabruf von `robots.txt` verboten); die PR-Liste per Seitenabruf war veraltet (Stand 31.10.) und wurde nicht verwendet. |
+| f) | `python3 scripts/phase9_cphf_t6_to_catools.py data/phase9_cphf_t6/cphf_q11_k20_punc.json CPHF_2_20_11_6.txt --rebuild-check`, ebenso `q17_k27` | `0`, `0` | „Neuaufbau gleich Datei: True“ beide; SHA-256 gleich a) |
+
+**Seit `2be5ad6` neu in der Tabelle, geprüft:** `#106` (Bai, `external.csv`) bringt `(6, 18, 11) = 3382071` und `(6, 21, 13)`; beide berühren `k >= 20` bei `v = 11` bzw. `v = 17` nicht. Bais Dateien `submissions/bai-xundi-2026-11-cphf/` und die Einträge `cphf-smc2006`, `singer-cphf-bai2026` in `table/references.csv` ohne Diff.
+
+**Regel 3 (Dominanz):** Keine eigene Datei aus Paket 1–3 dominiert die beiden Arrays. Geprüft: `claims.csv` aller fünf `submissions/jeserigk-*` am HEAD (80 Zeilen) und `docs/phase8/submission_prep/pkg1..3/claims.csv`, `staging/`, `submission/`: keine Zeile mit `t = 6` und `v = 11` oder `17`.
+
+**Nicht gelaufen:** `ca_verify` auf den ausgerollten Arrays (wie §9 Punkt 2). Issue-Liste des Ziels (s. 2b).
+
+**Ergebnis:** a), b), d), e), f) bestanden; kein Abbruchkriterium erfüllt (b leer, Hashes gleich, keine Kollision, beide Tabellenwerte größer als unser N). c) nicht abgeschlossen; per Nachtrag entfallen (Entscheidung Justus, 30.11.2026: `consistency.yml` am Pull Request des Ziels genügt). Belegart: gerechnet am 30.11.2026, außer c).
+
+### 10.1 Nachtrag am 30.11.2026 (ca-tools `ed85c95`)
+
+Ziel-HEAD **`ed85c95de881f8c8766b776c35cea578df5d0eb6`** (`2026-11-29T21:17:57-06:00`, Merge von `#117`; per `git ls-remote` bestätigt). Seit `7b924c6` neu: `#116`, `#117` gemergt, dazu `dae916b` (Paket 1 u. a. in die Tabelle übernommen).
+
+| Schritt | Befehl | Exit | Ergebnis |
+| --- | --- | --- | --- |
+| b) ca-tools | `git diff --stat 2be5ad6..ed85c95 -- tools/cphf/cphfcheck.c tools/check_certificates.py` | `0` | **leer** |
+| b) eigenes Repo | `git log -- scripts/phase9_cphf_t6_to_catools.py` | `0` | einziger Commit `b6b94b5`; unverändert |
+| e) 2a | `python3 scripts/pruefer/tabelle.py <ca-tools @ ed85c95>/table/ 3543111,6,20,11 48275121,6,27,17` | `0` | `(6,20,11)`: Tabelle **5300031** (`k' = 21`, CITED) > 3543111. `(6,27,17)`: Tabelle **72412673** (`k' = 27`, CITED) > 48275121. Unverändert. |
+| e) 2b | `git ls-remote origin 'refs/pull/*/head'`; nicht gemergte Köpfe ab `#110` gegen `ed85c95` | `0` | nicht gemergt: `#118` (`tools/consistency.py`, `tools/construction_cert.py`), `#119` (`tools/check_submission.py`, `tools/external_array.py`), `#120` (vanhorn, 10 Zeilen mit `t = 2, 3`). **Keine** Zeile mit `t = 6` und `v = 11` oder `17`; keiner berührt `cphfcheck.c` oder `check_certificates.py`. Ob die drei offen oder geschlossen sind, ist ohne API nicht lesbar. Issues weiter nicht lesbar. |
+| Paket | `PR_BODY.md` Zeile 10 und `HOW.md` Zeile 14 auf `ed85c95` (Tabellenstand); `HOW.md` Zeile 43 bleibt `2be5ad6` (Werkzeug `cphfcheck.c`, dort gerechnet, seither ohne Diff) | | |
+| Paket | `python3 tools/pr_contact.py PR_BODY.md` (ca-tools `ed85c95`) | `0` | **PASS** |
+| Paket | `sha256sum CPHF_2_20_11_6.txt CPHF_2_27_17_6.txt certificates.csv HOW.md > SHA256SUMS`; `sha256sum -c SHA256SUMS` | `0` | 4/4 OK. Neu: `HOW.md` `0870521457d6475b4577aa31fa0118f212247fb8f4e1bde1bfd0947857942f78`; `PR_BODY.md` `6e45421aefb7cbf6ecd5c4a1dce5c00689c1588de8794c6a4d2ad7c071592a7c`. Familien und `certificates.csv` unverändert. |
+
+**Ergebnis Nachtrag:** kein Abbruchkriterium erfüllt (b leer, keine Kollision, beide Tabellenwerte größer als unser N). Einreichung frei mit Freigabe von Justus; am Einreichungstag a), b), d), e), f) nach §5 Punkt 5 am dann gültigen HEAD.
