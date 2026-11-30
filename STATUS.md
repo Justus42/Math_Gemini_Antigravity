@@ -4,11 +4,11 @@ Stand 2026-11-30. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledi
 
 ## Außen
 
-Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`). Keine eigenen PRs offen. ca-tools baut einen Prüfweg für große Arrays (Angabe Übergabenotiz 30.11.).
+Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`). Keine eigenen PRs offen. Prüfweg für große Arrays steht: `external.csv` mit exakten Teilläufen (`ca-tools @ 4f06702`, `submissions/README.md` „Size limits“).
 
 ## Ziele
 
-1. Phase 8: 30 Zellen gemergt. Rest (12 Zellen `t = 5, 6`, `(5, 18, 16)`, Duplikat-Korrektur) **geparkt** bis zum Prüfweg (ANSAETZE: `P8-REST`, `P8-5-18-16`, `P8-KORR`).
+1. Phase 8: 30 Zellen gemergt. Rest: 38 Zellen `t = 5, 6` (12 Rest-Zellen mit `(5, 18, 16)`, 26 Fusionsvarianten) unter jedem gelesenen Wert, alle **offen** wegen ungelesener Quellen (Özbudak–Potapov-Manuskript, „Tang“); 10 davon über dem Teillauf-Budget. Duplikat-Korrektur wartet auf Freigabe ([`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md); ANSAETZE: `P8-REST`, `P8-5-18-16`, `P8-KORR`).
 2. Phase 9B (CPHF `t = 6`): **eingestellt** 30.11. wegen Bai2026d Tab. 3 (ANSAETZE: `CPHF-T6`).
 3. `M_3(R_3)`, `k = q + 3`: 13 Zellen dual-verifiziert, nicht eingereicht; offene Lemmata `P1`–`P11` (ANSAETZE: `M3`).
 4. Theorie `M(R)`: Stand in [`docs/THEOREMS.md`](docs/THEOREMS.md) §0; offene Fragen in [`docs/FELD.md`](docs/FELD.md).
