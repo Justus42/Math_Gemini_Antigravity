@@ -9,30 +9,31 @@ Belegart je Zeile:
 
 ## 1. Blockaden
 
-Spalte „Schwierigkeit“ bleibt leer (füllt Fable).
+Spalte „Schwierigkeit / Nutzen“: Einschätzung von Fable (30.11.2026), keine Belegart. `P1`–`P11` sind nicht bewertet, weil Dok. A–C dafür nicht gelesen wurden. **Prüfschulden** (keine neue Mathematik nötig): `BL-B`, `BL-11-15`, `BL-AHX`, `BL-DRAT`. Alle anderen Zeilen sind mathematisch offen.
 
-| ID | fehlende Aussage | was sie freischaltet | bisher versucht | Schwierigkeit | Belegart |
+| ID | fehlende Aussage | was sie freischaltet | bisher versucht | Schwierigkeit / Nutzen | Belegart |
 |---|---|---|---|---|---|
-| BL-PRIM | Leitkonstante von `min |R|` bei Primzahlen `p`, `v = p`, im Intervall `[91/68, 7/5]` | exakter Stand von `M(R)` für Primzahlen | `TH-PRIM`, `P7-LISTE` | | sekundär (THEOREMS §0) |
-| BL-QUAD | Konstante `c` mit `min |R| = q^2 + (c + o(1)) q^(3/2)` bei `q = n^2`, `c` in `[1, 7/4]` | exakter Stand für Quadrate | `TH-QUAD`, `BAER-FENSTER`, `Q16-HYBRID` | | sekundär (THEOREMS §0) |
-| BL-REST | Untergrenze für `|R|` bei Primzahlpotenzen, die weder Primzahl noch Quadrat sind (`q = 8, 27, 32, …`) | Einordnung der Spur-Listen `q = 27` | keiner | | sekundär (Geltungsbereich Satz C.1, C.2) |
-| BL-CAN | Jede Untergrenze für `CAN(t, q+2, q)` aus dem Modell; das Register sagt nichts über `CAN` | Aussagen über `CAN` statt über `M(R)` | [`LITERATURE_CHECK_CAN_QPLUS2.md`](LITERATURE_CHECK_CAN_QPLUS2.md) (nur Literatur) | | sekundär (THEOREMS §0) |
-| BL-OA | Existenz nichtlinearer `OA(q^t; t, q+2, q)` für `q = 11, 13, 17, 19`, `t = 4..6` (linear ausgeschlossen) | Untergrenze `q^t + 1` für diese Zellen | Literaturkarte | | Primärquelle gelesen (Schluss von `LITERATURE_CHECK_CAN_QPLUS2.md`) |
-| BL-B | Gegenlesung von Aussage B (Umkehrung des Lifts, Primzahl `q`) durch Fable | Notwendigkeit der `M(R)`-Bedingung als Satz | `RICHTUNG` (Fable 30.11., ungelesen) | | sekundär (THEOREMS §1) |
-| BL-11-15 | Nachrechnung von Aussage 1.1 (Präzisierung ungelesen), 1.5 und der Untergrenze im Skelett | Belegart der Satz-C-Ketten | Sol-Lesung (Stand `b71b035`) | | sekundär (THEOREMS §1) |
-| BL-AHX | Dritt-Lesung: `L_t(R)` ist für Primzahl `q` ein `A(H, X)` mit `r = t - 2` | Einordnung gegen Özbudak–Potapov; Weg für `P8-REST` | `AHX`; Urteil (3), Manuskript fehlt | | sekundär (`LITERATURE_CHECK_OZBUDAK_POTAPOV.md`) |
-| BL-DRAT | DRAT-Zertifikate für `q = 4` im Repo | Teil (3) von Wert `q = 4` mit Zertifikat | Gegenprobe ohne Zertifikat (CaDiCaL, Glucose) | | sekundär (THEOREMS §1) |
-| P1 | `exh(q) + pad_light(q) = o(q^3)` | tatsächliche Führungskonstante von `m_det` und der `k`-Block-Familie | numerisch bis `q = 25` | | sekundär (THEOREMS §3) |
-| P2 | `pad_light = 0` für `q >= 9` | exakte Listengröße `m_det` | numerisch 10 Ordnungen | | sekundär (THEOREMS §3) |
-| P3 | Randfälle (`q mod 3, 5, k`, `k ∤ q`) erhalten Blockbilanz und Invarianten | `k`-Block-Familie für alle `q` | geprüft `q <= 25` | | sekundär (THEOREMS §3) |
-| P6 | `_max_bijection_gain` findet stets eine perfekte Zuordnung | M3 Satz 3 ohne Implementierungsvorbehalt | numerisch bis `q = 25` | | sekundär (THEOREMS §3) |
-| P7 | Duplikatfreie Platzierung außerhalb `2e < q - 2` (gerades `q`, `2e = q - 2`) | M3 Satz 2 (4) | keiner | | sekundär (THEOREMS §3) |
-| P8 | Quellredundanzlemma: gleichzeitige `3P`-Entnahmen erhalten `(S0)`–`(S2)` | Einsparung durch `3P`-Splitting allgemein | `suff = 0` für `q = 7..25` | | sekundär (THEOREMS §3) |
-| P9 | `B1_full`-Anschlusslemmata (3D-Abdeckung beim Einsetzen; Satz C.1 für Ersatzlisten) | `(2 + 145/1836) p^3` für `M_3` | Rechnung der Konstante | | sekundär (THEOREMS §3) |
-| P10 | Zeilen-gekoppelte LP-Zertifikate für `46/27`, `1879/1053`, `49/27`; Inventar- und Kostenlemma | Bedingungen 1 und 3 in Dok. C | `M3-H2PLHH` | | sekundär (THEOREMS §3) |
-| P11 | Überlappungslemma mit Deckel `<= 1/2` für `HHH`-Zylinder; Herleitung `38/81` | Bedingung 2 in Dok. C | Gegenbeispiele im Zylindermodell | | sekundär (THEOREMS §3) |
-| BL-HEBB | Erklärung, warum `k = q + 3` ab `t = 4` rund 1,86 statt 1,39–1,74 kostet | Ziele bei `k = q + 3` | `HEBBAR` | | Einschätzung (Übergabenotiz 30.11.) |
-| BL-SPIEL | Modell für Arrays ohne Zeilenspielraum (gut 80 % der Tupel genau einmal getroffen) | Untergrenzen für Streichung und Umbau | `RED-T3`, `OHNE-SPIEL` | | Primärquelle gelesen (Zahl, `REDUNDANZ_T3.md` §1); Frage: Einschätzung |
+| BL-PRIM | Leitkonstante von `min |R|` bei Primzahlen `p`, `v = p`, im Intervall `[91/68, 7/5]` | exakter Stand von `M(R)` für Primzahlen | `TH-PRIM`, `P7-LISTE` | hoch / gering: Lücke 4,4 %, beide Seiten ausgereizt; nur Modell | sekundär (THEOREMS §0) |
+| BL-QUAD | Konstante `c` mit `min |R| = q^2 + (c + o(1)) q^(3/2)` bei `q = n^2`, `c` in `[1, 7/4]` | exakter Stand für Quadrate | `TH-QUAD`, `BAER-FENSTER`, `Q16-HYBRID` | hoch / gering bis mittel: Kreislemma sperrt den naheliegenden Weg | sekundär (THEOREMS §0) |
+| BL-REST | Untergrenze für `|R|` bei Primzahlpotenzen, die weder Primzahl noch Quadrat sind (`q = 8, 27, 32, …`) | Einordnung der Spur-Listen `q = 27` | keiner | mittel / gering: Satz C.1 ohne die Primzahl-Schranke nachbauen | sekundär (Geltungsbereich Satz C.1, C.2) |
+| BL-CAN | Jede Untergrenze für `CAN(t, q+2, q)` aus dem Modell; das Register sagt nichts über `CAN` | Aussagen über `CAN` statt über `M(R)` | [`LITERATURE_CHECK_CAN_QPLUS2.md`](LITERATURE_CHECK_CAN_QPLUS2.md) (nur Literatur) | sehr hoch / hoch: das Modell sagt nichts über fremde Arrays; anderer Weg im Projekt can-464 | sekundär (THEOREMS §0) |
+| BL-OA | Existenz nichtlinearer `OA(q^t; t, q+2, q)` für `q = 11, 13, 17, 19`, `t = 4..6` (linear ausgeschlossen) | Untergrenze `q^t + 1` für diese Zellen | Literaturkarte | sehr hoch / hoch: laut Literaturkarte in den gelesenen Quellen offen | Primärquelle gelesen (Schluss von `LITERATURE_CHECK_CAN_QPLUS2.md`) |
+| BL-LIFT | Aussage A (Liftsatz) formal bewiesen, z. B. in Lean | Konstruktionszertifikat statt ausgerolltem Array: Liste `R`, Stärke-2-Prüfung von `M(R)`, Satz. Betrifft `P8-REST` (12 Zellen, Abstände bis 27 %) | Argument, zweimal von Sol gelesen; nachgezählt nur `q <= 9` | niedrig bis mittel / hoch: elementare Interpolation; offen ist, ob ca-tools den Weg annimmt | Einschätzung (Fable 30.11.); Belegart von Aussage A: sekundär (THEOREMS §1) |
+| BL-B | Gegenlesung von Aussage B (Umkehrung des Lifts, Primzahl `q`) durch Fable | Notwendigkeit der `M(R)`-Bedingung als Satz | `RICHTUNG` (Fable 30.11., ungelesen) | niedrig / mittel: mit `RICHTUNG` eine Seite; gäbe zugleich die Fassung für Primzahlpotenzen | sekundär (THEOREMS §1) |
+| BL-11-15 | Nachrechnung von Aussage 1.1 (Präzisierung ungelesen), 1.5 und der Untergrenze im Skelett | Belegart der Satz-C-Ketten | Sol-Lesung (Stand `b71b035`) | niedrig / mittel: Lesearbeit | sekundär (THEOREMS §1) |
+| BL-AHX | Dritt-Lesung: `L_t(R)` ist für Primzahl `q` ein `A(H, X)` mit `r = t - 2` | Einordnung gegen Özbudak–Potapov; Weg für `P8-REST` | `AHX`; Urteil (3), Manuskript fehlt | niedrig bis mittel / mittel: hängt am fehlenden Manuskript | sekundär (`LITERATURE_CHECK_OZBUDAK_POTAPOV.md`) |
+| BL-DRAT | DRAT-Zertifikate für `q = 4` im Repo | Teil (3) von Wert `q = 4` mit Zertifikat | Gegenprobe ohne Zertifikat (CaDiCaL, Glucose) | niedrig / gering: Rechenzeit und Ablage | sekundär (THEOREMS §1) |
+| P1 | `exh(q) + pad_light(q) = o(q^3)` | tatsächliche Führungskonstante von `m_det` und der `k`-Block-Familie | numerisch bis `q = 25` | nicht bewertet | sekundär (THEOREMS §3) |
+| P2 | `pad_light = 0` für `q >= 9` | exakte Listengröße `m_det` | numerisch 10 Ordnungen | nicht bewertet | sekundär (THEOREMS §3) |
+| P3 | Randfälle (`q mod 3, 5, k`, `k ∤ q`) erhalten Blockbilanz und Invarianten | `k`-Block-Familie für alle `q` | geprüft `q <= 25` | nicht bewertet | sekundär (THEOREMS §3) |
+| P6 | `_max_bijection_gain` findet stets eine perfekte Zuordnung | M3 Satz 3 ohne Implementierungsvorbehalt | numerisch bis `q = 25` | nicht bewertet | sekundär (THEOREMS §3) |
+| P7 | Duplikatfreie Platzierung außerhalb `2e < q - 2` (gerades `q`, `2e = q - 2`) | M3 Satz 2 (4) | keiner | nicht bewertet | sekundär (THEOREMS §3) |
+| P8 | Quellredundanzlemma: gleichzeitige `3P`-Entnahmen erhalten `(S0)`–`(S2)` | Einsparung durch `3P`-Splitting allgemein | `suff = 0` für `q = 7..25` | nicht bewertet | sekundär (THEOREMS §3) |
+| P9 | `B1_full`-Anschlusslemmata (3D-Abdeckung beim Einsetzen; Satz C.1 für Ersatzlisten) | `(2 + 145/1836) p^3` für `M_3` | Rechnung der Konstante | nicht bewertet | sekundär (THEOREMS §3) |
+| P10 | Zeilen-gekoppelte LP-Zertifikate für `46/27`, `1879/1053`, `49/27`; Inventar- und Kostenlemma | Bedingungen 1 und 3 in Dok. C | `M3-H2PLHH` | nicht bewertet | sekundär (THEOREMS §3) |
+| P11 | Überlappungslemma mit Deckel `<= 1/2` für `HHH`-Zylinder; Herleitung `38/81` | Bedingung 2 in Dok. C | Gegenbeispiele im Zylindermodell | nicht bewertet | sekundär (THEOREMS §3) |
+| BL-HEBB | Erklärung, warum `k = q + 3` ab `t = 4` rund 1,86 statt 1,39–1,74 kostet | Ziele bei `k = q + 3` | `HEBBAR` | niedrig bis mittel / mittel: Kandidat `RICHTUNG` (Richtungsmenge wächst bei `k = q + 3` von `t = 3` auf `t = 4`); Test: Stufe 1 von `M3-TSPEC` | Einschätzung (Übergabenotiz 30.11.) |
+| BL-SPIEL | Modell für Arrays ohne Zeilenspielraum (gut 80 % der Tupel genau einmal getroffen) | Untergrenzen für Streichung und Umbau | `RED-T3`, `OHNE-SPIEL` | mittel / unklar: Frage noch nicht scharf gestellt | Primärquelle gelesen (Zahl, `REDUNDANZ_T3.md` §1); Frage: Einschätzung |
 
 ## 2. Brücken
 
