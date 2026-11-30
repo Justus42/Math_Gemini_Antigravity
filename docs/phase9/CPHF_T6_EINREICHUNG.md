@@ -238,3 +238,16 @@ Auftrag Justus 30.11.: Bai-Satz zu `(6, 18, 11)` verworfen; §10 berichtigt (Abl
 | e) 2b | Köpfe `refs/pull/*/head` | `0` | nicht gemergt nur `#121` (Kopf `8c71ef2`, unverändert seit §10.2) |
 
 **Ergebnis 10.4:** d) PASS. **Einreichung bleibt gesperrt**, bis Thm. 9.1/Tabelle 4 (paper B) und Thm. 5.2 (Bai2026d) im Original gelesen sind.
+
+### 10.5 Befund am 30.11.2026: Bai2026d dominiert beide Arrays (Abbruch)
+
+Gelesen (Abruf freigegeben von Justus, 30.11.): Bai XunDi, „Two-block covering arrays from elliptic curves and curves of genus two“, Preprint vom 8.11.2026 (`twoblock-bai2026`), Fassung `v1` im alphaXiv-Index (`2611.two-block-covering-arrays-curves`), S. 1–2, 7–13. Die Zenodo-Seiten selbst blieben gesperrt (Rate-Limit, API per `robots.txt`); paper B Thm. 9.1/Tab. 4 nicht gelesen, für den Befund nicht nötig (Bai2026d zitiert es als [3, Thm. 9.1]).
+
+- **Thm. 5.2 (Blockkriterium):** Die Zeilen `C_Q1 ∪ C_Q2` bilden ein CA der Stärke `t` genau dann, wenn kein `x_T` in `([Q1] + W) ∩ ([Q2] + W)` liegt; die Bedingung (S2) hängt weder von `t` noch von `D` ab, für Genus 2: `[Q1 − Q2] ∉ Δ`. Zeilenzahl `2q^t − q^(t−2)`. **Keine Einschränkung auf `t` außer `t ≥ g`; `t = 6` ist nicht ausgeschlossen.**
+- **Thm. 6.4 / Kor. 6.5:** Existenz eines guten Paares bewiesen für `q ≥ 23`; für `q ≤ 19` durch die Kurven der Tabelle 2 belegt, mit (S2) per Programm nach Prop. 6.2 geprüft. Tabelle 2 enthält `q = 11, n = 24` und `q = 17, n = 32`.
+- **Tabelle 3 (Rekorde, Genus 2, Thm. 5.2), Zeilen `t = 6`:** `CA(3528481; 6, 24, 11)` (und `v = 10`: 3528479); `CA(48191617; 6, 32, 17)` bis `v = 14`. Zusätzlich elliptisch (Kor. 3.3) `CA(46855281; 6, 26, 17)` und `CA(3382071; 6, 18, 11)`.
+- **Prüfung in Abschnitt 6.6 (b):** Rangbedingung numerisch auf allen bzw. bis zu 1947792 `t`-Mengen für die Kurven der Tabelle 2 mit `q ≤ 19`, `t ∈ {4, 5, 6}` (außer `(q, t) = (11, 4)`); explizit ausgerollt und geprüft nur `CA(33271; 5, 16, 7)` und `CA(232897; 6, 16, 7)`.
+
+**Folge:** `CA(3528481; 6, 24, 11)` dominiert unser `CA(3543111; 6, 20, 11)` (4 Spalten mehr, 14630 Zeilen weniger); `CA(48191617; 6, 32, 17)` dominiert unser `CA(48275121; 6, 27, 17)` (5 Spalten mehr, 83504 Zeilen weniger). Beide sind veröffentlicht (Zenodo, 8.11.2026) und als Rekord unterhalb der Tabelle angegeben, nur nicht als Instanz in ca-tools abgelegt. Antwort auf die Frage aus §10.4: **Thm. 5.2 schließt `t = 6` bei `q = 11, 17` nicht aus; es fehlt nur die Instanz in ca-tools.**
+
+**Abbruch.** Die Einreichung Phase 9B ist mit dem jetzigen Inhalt nicht vertretbar: eine Meldung „exceeds table“ ohne Hinweis auf eine veröffentlichte, dominierende Konstruktion widerspricht Regel 2c. Der Satz in `HOW.md` Zeile 3 („no two-block array … at commit 7f522b4“) ist für ca-tools wahr, aber ohne die Tabelle-3-Angabe irreführend; Pakettext nicht weiter geändert, Entscheidung bei Justus. Belegart: gelesen (Primärquelle, Fassung v1 über alphaXiv), nichts nachgerechnet.

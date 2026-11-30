@@ -9,7 +9,7 @@ Stand 2026-11-30, `main @ 39789da`. Höchstens 4.000 Zeichen: wer etwas einträg
 
 ## Ziele
 
-1. Phase 9B, CPHF `t = 6` (`q = 11, k = 20`; `q = 17, k = 27`): frei, Einreichung mit Freigabe von Justus. Am Einreichungstag verkürzter Ablauf a, b, d, e, f ([§5 Punkt 5](docs/phase9/CPHF_T6_EINREICHUNG.md); `consistency.py` entfällt, Entscheidung Justus 30.11.). **Gesperrt:** Regel 2c unvollständig (Bai paper B Thm. 9.1/Tab. 4, Bai2026d Thm. 5.2 nicht im Original gelesen; Zenodo-Abruf ohne Freigabe), [§10.4](docs/phase9/CPHF_T6_EINREICHUNG.md). Prüfung an ca-tools `7f522b4`: d PASS; Tabelle 5300031 / 72412673 > N.
+1. Phase 9B, CPHF `t = 6` (`q = 11, k = 20`; `q = 17, k = 27`): frei, Einreichung mit Freigabe von Justus. Am Einreichungstag verkürzter Ablauf a, b, d, e, f ([§5 Punkt 5](docs/phase9/CPHF_T6_EINREICHUNG.md); `consistency.py` entfällt, Entscheidung Justus 30.11.). **Abbruch 30.11.:** Bai2026d (Tab. 3, Genus 2, Thm. 5.2) nennt `CA(3528481; 6, 24, 11)` und `CA(48191617; 6, 32, 17)`; beide dominieren unsere Arrays ([§10.5](docs/phase9/CPHF_T6_EINREICHUNG.md)). Einreichung nicht vertretbar; Entscheidung Justus.
 2. `M_3(R_3)`, `k = q + 3`: 13 Zellen `<= 50 MiB` dual-verifiziert, nicht eingereicht; offene Lemmata `P1`–`P11`.
 3. Theorie `M(R)`: beide Satzpaare im Register ([§0](docs/THEOREMS.md)): Quadrate Überschuss in `[1, 7/4] · q^(3/2)`, Primzahlen `|R|` in `[91/68, 7/5] · p^2`; Primzahl-Bauart unabhängig nachgebaut (PR #77). Fenster `[1, 7/4]`: sauberer Stopp ([Bericht](docs/phase8/BAER_WINDOW_ANALYSE.md)).
 4. `q = 4`, `v = 4` in `M(R)`: `min |R| = 22` (nur Modell; Lift `352`, Tabelle `(4, 6, 4) = 340`); Belegart im [Register](docs/THEOREMS.md).
