@@ -5,7 +5,7 @@ Stand 2026-11-30, `main @ 71eab59`. Höchstens 4.000 Zeichen: wer etwas einträg
 ## Offene PRs
 
 - **Außen:** keine eigenen offen. Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`). ca-tools HEAD am 30.11.: `7f522b4`.
-- **Innen:** PR zu Branch `claude/bai2026d-tab3-abgleich` (Abgleich Bai2026d Tab. 3).
+- **Innen:** PR zu Branch `claude/bai2026d-tab3-abgleich` (Abgleich Bai2026d Tab. 3); PR zu Branch `claude/landkarte` ([Landkarte](docs/LANDKARTE.md), gegen `ca-tools @ 758e276`).
 
 ## Ziele
 
