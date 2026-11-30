@@ -5,7 +5,7 @@ Stand 2026-11-30, `main @ 71eab59`. Höchstens 4.000 Zeichen: wer etwas einträg
 ## Offene PRs
 
 - **Außen:** keine eigenen offen. Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`). ca-tools HEAD am 30.11.: `7f522b4`.
-- **Innen:** PR zu Branch `claude/bai2026d-tab3-abgleich` (Abgleich Bai2026d Tab. 3).
+- **Innen:** PR zu Branch `claude/bai2026d-tab3-abgleich` (Abgleich Bai2026d Tab. 3); PR zu `claude/redundanz-t3` (Redundanzmessung `t = 3`, [Bericht](docs/REDUNDANZ_T3.md)).
 
 ## Ziele
 
@@ -33,6 +33,7 @@ Stand 2026-11-30, `main @ 71eab59`. Höchstens 4.000 Zeichen: wer etwas einträg
 - Sitjar-Zeile für Paket 1 beim Maintainer nachtragen (fehlt in der gemergten `HOW.md`)?
 - Regel „neue Aussage und Registerzeile im selben PR“ in `RULES.md` aufnehmen?
 - Untere Schranke für `CAN(4, 6, 4)` als Ziel im Mehrfachprojekt?
+- 5 gemergte Zellen `(3, 27, 20..24)` tragen 2–5 Duplikatzeilen (ohne: `17120`, `17246`, `17697`, `18323`, `19048`, dual gezählt): Korrektur bei ca-tools ja/nein? ([Bericht](docs/REDUNDANZ_T3.md))
 
 ## Verweise
 
