@@ -15,7 +15,7 @@ This submission consists of 2 families. Each gives a covering array with one col
 - CPHF(2; 20, 11, 6) gives CA(3543111; 6, 20, 11); table at k = 20: 5300031 (row k = 21); Bai's CPHF(2; 19, 11, 6) gives the same N with 19 columns.
 - CPHF(2; 27, 17, 6) gives CA(48275121; 6, 27, 17); table at k = 27: 72412673; Bai's CPHF(2; 26, 17, 6) gives the same N with 26 columns.
 
-Checked against `ca_table.csv.gz`, `ca_frame.csv` and `derived.csv` at that commit, against the open pull requests #98 to #101 (none has a row with t = 6 and v = 11 or 17) and against the open issues #85 and #86 (#86 lists sizes the table can only cite; both previous bests above are CITED). No claim of priority or of an improved asymptotic is made; the statements apply to these two cells.
+Checked against `ca_table.csv.gz`, `ca_frame.csv` and `derived.csv` at that commit (these files are unchanged up to commit `7f522b458093adc09eda22310bd6a417fa0a7f74` of 30 November), against the pull requests open on 29 November (#98 to #101) and those not yet merged when read on 30 November (#116 to #121); none has a row with t = 6 and v = 11 or 17. Also checked against the open issues #85 and #86, read on 29 November (#86 lists sizes the table can only cite; both previous bests above are CITED). No claim of priority or of an improved asymptotic is made; the statements apply to these two cells.
 
 Built from: nothing as starting arrays or ingredients. Published foundations:
 - Sherwood, Martirosyan and Colbourn (2006, `cphf-smc2006`): covering perfect hash families and the affine expansion.

@@ -133,7 +133,7 @@ Hardware: 2 vCPU, `ca_verify` mit 2 Threads. **Ergebnis:** Die Kette Familie →
 | 2. `ca_verify` auf dem Array | **nicht gelaufen**: `CA(3543111; 6, 20, 11)` wurde beim Einlesen wegen der Speichergrenze der Sitzung beendet, `CA(48275121; 6, 27, 17)` nicht versucht. |
 | 3. `verify_independent.py` | entfällt. |
 | 4. Brücke, gleicher Konverter-Commit und gleiche Ausrollart | Brückentest §8 und beide Kandidaten mit demselben Konverter `scripts/phase9_cphf_t6_to_catools.py` (Commit `b6b94b5`, SHA-256 `6a10f52ff5a10576…`) und derselben Ausrollart `cphfcheck … expand … affine` (ca-tools `2be5ad6`). |
-| 5. Ablage | Familien und SHA-256 im Paketordner `submission_prep_cphf_t6/`, Array-SHA-256 und Logs hier (§2, §8); keine Arrays unter `results/`. Stand 30.11.2026 (nach §10 Nachtrag): `HOW.md` `0870521457d6475b4577aa31fa0118f212247fb8f4e1bde1bfd0947857942f78`, `PR_BODY.md` `6e45421aefb7cbf6ecd5c4a1dce5c00689c1588de8794c6a4d2ad7c071592a7c`; Familien unverändert. |
+| 5. Ablage | Familien und SHA-256 im Paketordner `submission_prep_cphf_t6/`, Array-SHA-256 und Logs hier (§2, §8); keine Arrays unter `results/`. Stand 30.11.2026 (nach §10.3): `HOW.md` `951c6d76c2a954a3c15f344c76277ff67f5ec66c8d8c09250721557ead439e8d`, `PR_BODY.md` `6e45421aefb7cbf6ecd5c4a1dce5c00689c1588de8794c6a4d2ad7c071592a7c`; Familien unverändert. |
 
 ## 10. Tagesprüfung am 30.11.2026 (verkürzter Ablauf, §5 Punkt 5)
 
@@ -188,3 +188,21 @@ Ziel-HEAD **`23d7331d43e74d237bb5d652a16032c7d71304ee`** (Merge von `#119`; per 
 | e) 2b | Köpfe `refs/pull/*/head` gegen `23d7331` | `0` | nicht gemergt: `#120` (vanhorn, 10 Zeilen mit `t = 2, 3`), `#121` (smolen, `ca_count.c`, `tools/check_upgrades.py`, `tools/external_array.py`, Tests; keine Tabellenzeile). **Keine** Zeile mit `t = 6` und `v = 11` oder `17`; keiner berührt die sechs Dateien aus b). Status offen/geschlossen und Issues ohne API nicht lesbar. |
 
 **Ergebnis 10.2:** d) PASS, kein Abbruchkriterium erfüllt. Einreichung frei mit Freigabe von Justus.
+
+### 10.3 Nachtrag am 30.11.2026 (ca-tools `7f522b4`, HOW.md Zeile 18)
+
+Ziel-HEAD **`7f522b458093adc09eda22310bd6a417fa0a7f74`** (`2026-11-30T01:31:35-06:00`, Merge von `#120`; per `git ls-remote` bestätigt). Seit `23d7331` gemergt: `#122` (kukuiev, `t = 2, 3, 4`), `#120` (vanhorn, `t = 2, 3`). Branch `claude/phase9b-how-zeile18` ab `main @ 3a50317`.
+
+**Änderung (Bedingung der Freigabe, Justus 30.11.):** `HOW.md` Zeile 18 nannte „at that commit“ (seit §10.1 `ed85c95`) zusammen mit den PRs `#98`–`#101` und den Issues `#85`, `#86` vom 29.11. Neu: Tabellenabgleich am Commit aus Zeile 14 (`ed85c95`), mit dem Hinweis, dass die drei Tabellendateien bis `7f522b4` unverändert sind; PRs mit Datum und nur die gelesenen (29.11.: `#98`–`#101`; 30.11. nicht gemergt gelesen: `#116`–`#121`, §10 bis §10.3); Issues `#85`, `#86` ausdrücklich „read on 29 November“. Zeile 14 und `PR_BODY.md` bleiben bei `ed85c95`, weil die Tabellendateien seither gleich sind. Familien, `certificates.csv`, `PR_BODY.md` unverändert.
+
+| Schritt | Befehl | Exit | Ergebnis |
+| --- | --- | --- | --- |
+| a) | `sha256sum … > SHA256SUMS`; `sha256sum -c` im Paketordner und in `data/phase9_cphf_t6/` | `0` | Paket 4/4, Daten 8/8. Neu nur `HOW.md` `951c6d76c2a954a3c15f344c76277ff67f5ec66c8d8c09250721557ead439e8d`; `PR_BODY.md` `6e45421a…` (gleich §10.1) |
+| b) ca-tools | `git diff --stat 2be5ad6..7f522b4 --` die sechs Dateien aus §5 Punkt 5 b) | `0` | nur `tools/check_submission.py` (aus `#119`, wie §10.2); seit `23d7331` keiner der sechs geändert |
+| b) eigenes Repo | `git log -- scripts/phase9_cphf_t6_to_catools.py` | `0` | einziger Commit `b6b94b5` |
+| b) Ziel | `git diff --stat ed85c95..7f522b4 -- table/` | `0` | **leer**. `submissions/`: neue Ordner von `#120`, `#122` mit 169 Zeilen, `t = 2, 3, 4`; keine mit `t = 6` |
+| d) | `python3 tools/check_certificates.py submissions/jeserigk-phase9b-cphf-t6-2026-11 --light` (lokale Kopie am HEAD, neue `HOW.md`) | `0` | **PASS** beide, `exceeds_table`, `family_sha256` `4351094d…` / `094d7100…` (gleich §10) |
+| e) 2a | `python3 scripts/pruefer/tabelle.py <ca-tools @ 7f522b4>/table/ 3543111,6,20,11 48275121,6,27,17` | `0` | **5300031** > 3543111; **72412673** > 48275121; unverändert |
+| e) 2b | Köpfe `refs/pull/*/head` gegen `7f522b4` | `0` | nicht gemergt nur `#121` (Werkzeuge, keine Tabellenzeile, unverändert seit §10.2). Issues nicht gelesen. |
+
+**Ergebnis 10.3:** d) PASS, kein Abbruchkriterium erfüllt. Fork-Zweig erst nach Ja von Justus zu diesem PR.
