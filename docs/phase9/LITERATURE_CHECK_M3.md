@@ -55,7 +55,7 @@ Lokaler read-only Abgleich gegen **`chrispbsmolen/ca-tools @ b68996787557cb79153
 
 ## 3. Offene Restliste (`ungeprüft / offen`)
 
-1. **`Bai (2026d)` Voll-PDF (`doi:10.5281/zenodo.23787055`):** Bisher nur über Tabellenmetadaten in `ca-tools @ b689967` und Sekundärangaben geprüft; Volltextprüfung steht aus (insbesondere mögliche Zusatzbemerkungen zu `k = q + 3` oder Genus-2-Varianten).
+1. **`Bai (2026d)` Voll-PDF (`doi:10.5281/zenodo.23787055`):** Bisher nur über Tabellenmetadaten in `ca-tools @ b689967` und Sekundärangaben geprüft; Volltextprüfung steht aus (insbesondere mögliche Zusatzbemerkungen zu `k = q + 3` oder Genus-2-Varianten). **Nachtrag 30.11.2026:** Abgleich der 13 Zellen gegen Tab. 3 (`v1`): keine dominiert, [`../BAI2026D_TAB3_ABGLEICH.md`](../BAI2026D_TAB3_ABGLEICH.md).
 2. **`aadwyer/CA_Database` & Colbourn-/NIST-Vollabgleich:** Vollständiger Abgleich außerhalb von `ca-tools @ b689967` noch nicht durchgeführt.
 3. **Erneuter Live-Regel-2a/2b-Abgleich vor jeder späteren Einreichung:** Vor Freigabe eines Einreichungspakets müssen `ca-tools` `main`, offene PRs und Issues tagesaktuell neu geprüft werden (`b689967` ist Stand `2026-11-28T02:10:53Z`).
 4. **Regel-2d-Drittprüfung & CI-Lauf:** Regel-2d-Prüfung von [`M3_REGEL2D_BRIEF.md`](M3_REGEL2D_BRIEF.md) durchgeführt (GPT 6.2 Sol, 28.11.2026, mit Beanstandungen; Korrekturen K1–K11 in A, B, C, BRIEF und K12 hier eingearbeitet; vom Prüferchat auf `9d8e992` abgenommen, gemergt als `main @ 5e6cb51`). [`.github/workflows/verify-phase9-m3.yml`](../../.github/workflows/verify-phase9-m3.yml) Lauf `46191417356` (`main @ 5e6cb51`): `3/3 PASS` für `#6, #9, #13` (SHA-256 in [`M3_DETERMINISTISCH_LOG.md`](M3_DETERMINISTISCH_LOG.md) §7). Damit `13/13` Zellen dual-verifiziert; dieser Punkt ist erledigt.
