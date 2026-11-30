@@ -38,6 +38,8 @@
 
 ## 4. Regel 2c (Herkunft) und Vergleich mit Bais Familien
 
+> **Nachtrag 30.11.2026: 2c war unvollständig.** Gelesen waren nur S. 1–3, 11–12, 17–20 von paper B; Theorem 9.1 und Tabelle 4 (elliptische Zwei-Block-Arrays, `N = 2q^6 - q^5` bei `t = 6`) und Bai2026d (`twoblock-bai2026`, `doi:10.5281/zenodo.24055371`, Theorem 5.2, Genus 2, `N = 2q^6 - q^4`) fehlten. Beide Bauarten ergäben bei `q = 11, 17` mit genug Spalten kleinere `N` als unsere. Stand der Nachprüfung: §10.4.
+
 Gelesen: Bai, paper B, `v2` (alphaXiv-Index), S. 1–3, 11–12, 17–20. Eintrag in [`../LITERATURE.md`](../LITERATURE.md) (Bai2026-Singer, SMC2006).
 
 - **Muster:** Theorem 3.2 (Stärke 4): Zeile 1 zwei Bahnen der symmetrischen Potenz eines Singer-Zyklus von `PG(1, q)`, Zeile 2 zwei Bahnen einer zyklischen Gruppe der Ordnung `q + 1` auf Kegelschnitten eines Büschels. Unsere Familien übertragen dieses Muster auf `t = 6`: Zeile 1 `Sym^5`-Bahnen, Zeile 2 zwei Bahnen in den beiden Hyperebenen eines Büschels. Die Parameter wurden durch Suche gefunden.
@@ -86,7 +88,7 @@ Gelesen: Bai, paper B, `v2` (alphaXiv-Index), S. 1–3, 11–12, 17–20. Eintra
    | Ausrollung `expand … affine`, Array-SHA-256 (§2) | Familie, `cphfcheck.c` und Ausrollart gleich; der Array-SHA folgt daraus. |
    | Umwandlung `--selfcheck` (§2) | Konverter ohne Änderung seit `b6b94b5` (b); `--rebuild-check` läuft (f). |
    | Brückentest `q = 5, 7` (§8) | `RULES.md` §3 Punkt 4 verlangt die Wiederholung nur bei geändertem Konverter-Commit oder geänderter Ausrollart; beides unverändert (b). |
-   | Literaturprüfung und Hyperebenen-Vergleich mit Bai (§4, Regel 2c) | Bais `t = 6`-Dateien und `table/references.csv` (Einträge `cphf-smc2006`, `singer-cphf-bai2026`) seit `2be5ad6` ohne Diff; neue Bai-Zeilen nur unterhalb `k = 20` bzw. bei anderem `v` (§10). |
+   | Literaturprüfung und Hyperebenen-Vergleich mit Bai (§4, Regel 2c) | **Nachtrag 30.11.: Wegfall nicht gerechtfertigt, 2c war schon am 29.11. unvollständig (§4, §10.4).** Für den Hyperebenen-Vergleich gilt weiter: Bais `t = 6`-Dateien und `table/references.csv` (Einträge `cphf-smc2006`, `singer-cphf-bai2026`) seit `2be5ad6` ohne Diff; neue Bai-Zeilen nur unterhalb `k = 20` bzw. bei anderem `v` (§10). |
    | `consistency.py --check --pr` (Nachtrag, Entscheidung Justus, 30.11.2026) | Das Skript prüft Tabelle, `MANIFEST` und Dokumente des Ziels, nicht den Paketordner; es läuft als `consistency.yml` an jedem Pull Request des Ziels; lokal in 2 h nicht fertig geworden (§10). |
    | `ca_verify` auf dem Array | lief schon am 29.11. nicht (Speicher, §9 Punkt 2); daran ändert sich nichts. |
    | `pr_contact.py` auf `PR_BODY.md` | nur nach einer Änderung von `PR_BODY.md` nötig; zuletzt geändert und PASS am 30.11. (§10.1), SHA-256 dort. |
@@ -133,7 +135,7 @@ Hardware: 2 vCPU, `ca_verify` mit 2 Threads. **Ergebnis:** Die Kette Familie →
 | 2. `ca_verify` auf dem Array | **nicht gelaufen**: `CA(3543111; 6, 20, 11)` wurde beim Einlesen wegen der Speichergrenze der Sitzung beendet, `CA(48275121; 6, 27, 17)` nicht versucht. |
 | 3. `verify_independent.py` | entfällt. |
 | 4. Brücke, gleicher Konverter-Commit und gleiche Ausrollart | Brückentest §8 und beide Kandidaten mit demselben Konverter `scripts/phase9_cphf_t6_to_catools.py` (Commit `b6b94b5`, SHA-256 `6a10f52ff5a10576…`) und derselben Ausrollart `cphfcheck … expand … affine` (ca-tools `2be5ad6`). |
-| 5. Ablage | Familien und SHA-256 im Paketordner `submission_prep_cphf_t6/`, Array-SHA-256 und Logs hier (§2, §8); keine Arrays unter `results/`. Stand 30.11.2026 (nach §10.3): `HOW.md` `951c6d76c2a954a3c15f344c76277ff67f5ec66c8d8c09250721557ead439e8d`, `PR_BODY.md` `6e45421aefb7cbf6ecd5c4a1dce5c00689c1588de8794c6a4d2ad7c071592a7c`; Familien unverändert. |
+| 5. Ablage | Familien und SHA-256 im Paketordner `submission_prep_cphf_t6/`, Array-SHA-256 und Logs hier (§2, §8); keine Arrays unter `results/`. Stand 30.11.2026 (nach §10.4): `HOW.md` `6a9f57008a86492bfdcc2bcdc851463633da968f40c81c92433790e86b97d95c`, `PR_BODY.md` `a70b9c2879660a66f146244d78eba5dc10430047a2a3cc429bf0d12f49bfc74d`; Familien unverändert. |
 
 ## 10. Tagesprüfung am 30.11.2026 (verkürzter Ablauf, §5 Punkt 5)
 
@@ -150,7 +152,7 @@ Claude, Branch `claude/phase9b-tagespruefung` ab `main @ 39789da`. Ziel `chrispb
 | e) 2b | `git ls-remote origin 'refs/pull/*/merge'`; Diff der offenen PRs gegen HEAD | `0` | offen: `#116` (smolen, `t = 5, v = 3`), `#117` (vanhorn, `t = 5, v = 3`); **keine** Zeile mit `t = 6` und `v = 11` oder `17`. Issues: nicht lesbar (API für ca-tools in der Sitzung gesperrt, Seitenabruf von `robots.txt` verboten); die PR-Liste per Seitenabruf war veraltet (Stand 31.10.) und wurde nicht verwendet. |
 | f) | `python3 scripts/phase9_cphf_t6_to_catools.py data/phase9_cphf_t6/cphf_q11_k20_punc.json CPHF_2_20_11_6.txt --rebuild-check`, ebenso `q17_k27` | `0`, `0` | „Neuaufbau gleich Datei: True“ beide; SHA-256 gleich a) |
 
-**Seit `2be5ad6` neu in der Tabelle, geprüft:** `#106` (Bai, `external.csv`) bringt `(6, 18, 11) = 3382071` und `(6, 21, 13)`; beide berühren `k >= 20` bei `v = 11` bzw. `v = 17` nicht. Bais Dateien `submissions/bai-xundi-2026-11-cphf/` und die Einträge `cphf-smc2006`, `singer-cphf-bai2026` in `table/references.csv` ohne Diff.
+**Seit `2be5ad6` neu, geprüft:** `#106` (Bai, `submissions/bai-xundi-2026-11-deposit-t5t6/external.csv`) legt `CA(3382071; 6, 18, 11)` und `CA(9282325; 6, 21, 13)` ab, beide „elliptic two-block (Thm 9.1)“. **Berichtigung 30.11.:** Das sind Ablagen, keine Zeilen von `ca_table.csv.gz` (an `7f522b4` geprüft); die frühere Angabe „neu in der Tabelle“ war falsch. Beide berühren `k >= 20` bei `v = 11` bzw. `v = 17` nicht. Bais Dateien `submissions/bai-xundi-2026-11-cphf/` und die Einträge `cphf-smc2006`, `singer-cphf-bai2026` in `table/references.csv` ohne Diff.
 
 **Regel 3 (Dominanz):** Keine eigene Datei aus Paket 1–3 dominiert die beiden Arrays. Geprüft: `claims.csv` aller fünf `submissions/jeserigk-*` am HEAD (80 Zeilen) und `docs/phase8/submission_prep/pkg1..3/claims.csv`, `staging/`, `submission/`: keine Zeile mit `t = 6` und `v = 11` oder `17`.
 
@@ -206,3 +208,33 @@ Ziel-HEAD **`7f522b458093adc09eda22310bd6a417fa0a7f74`** (`2026-11-30T01:31:35-0
 | e) 2b | Köpfe `refs/pull/*/head` gegen `7f522b4` | `0` | nicht gemergt nur `#121` (Werkzeuge, keine Tabellenzeile, unverändert seit §10.2). Issues nicht gelesen. |
 
 **Ergebnis 10.3:** d) PASS, kein Abbruchkriterium erfüllt. Fork-Zweig erst nach Ja von Justus zu diesem PR.
+
+### 10.4 Nachtrag am 30.11.2026 (Regel 2c, Zwei-Block-Arrays von Bai; ca-tools `7f522b4`)
+
+Auftrag Justus 30.11.: Bai-Satz zu `(6, 18, 11)` verworfen; §10 berichtigt (Ablage, keine Tabellenzeile). 2c nachholen für paper B, Thm. 9.1 und Tabelle 4, sowie Bai2026d (`twoblock-bai2026`, `doi:10.5281/zenodo.24055371`), Thm. 5.2. Ziel-HEAD weiter **`7f522b458093adc09eda22310bd6a417fa0a7f74`** (per `git ls-remote` bestätigt).
+
+**Primärquellen nicht gelesen.** Der Abruf der Zenodo-Seiten `24054350` (paper B, v2) und `24055371` (Bai2026d) braucht in dieser Sitzung eine Freigabe, die nicht beantwortet wurde. Die Frage „Schließt Thm. 5.2 `t = 6` bei `q = 11, 17` aus, oder fehlt nur eine Instanz?“ ist **offen**. Gelesen wurde nur, was in ca-tools steht (Bais eigene Texte und Zeilen):
+
+| Quelle in ca-tools @ `7f522b4` | Inhalt |
+| --- | --- |
+| `submissions/bai-xundi-2026-11-deposit-t5t6/external.csv`, `HOW.md` | „elliptic two-block (Thm 9.1)“, Zeilen nach paper B, Tabelle 4: `CA(3382071; 6, 18, 11)`, `CA(9282325; 6, 21, 13)`; `N = 2q^6 - q^5` (nachgerechnet) |
+| `table/ca_table.csv` (Quelle paper B, Thm. 9.1, `cert_ell_t6_q*.json`) | `t = 6`: `(q, k, N) = (16, 25, 33554431)`, `(23, 33, 296071777)`, `(25, 36, 488281249)`; `N = 2q^6 - 1` (nachgerechnet) |
+| `submissions/bai-xundi-2026-11-genus2/HOW.md`, `claims.csv` | Thm. 5.2 (Bai2026d): Kurve `y^2 = f(x)` vom Geschlecht 2 mit zwei rationalen Punkten im Unendlichen, `V = L(a Inf+ + b Inf-)`, `a + b = t + 3`, zwei Stellen `Q1, Q2` vom Grad 2; `2q^t - q^(t-2)` Zeilen; Spalten = rationale Punkte; das Paar `Q1, Q2` „is chosen so that“ auf jeder `t`-Menge ein Block ein OA vom Index 1 ist. `t = 6`: nur `CA(232897; 6, 16, 7)` |
+| `table/ca_table.csv`, alle Zeilen mit `24055371` oder `24216385` | `t = 6` nur `(7, 16, 232897)` |
+
+**Keine Instanz** mit `t = 6`, `v = 11`, `k >= 20` oder `v = 17`, `k >= 27` aus diesen Bauarten am Tagescommit. Eine solche wäre kleiner als unsere: elliptisch `2q^6 - q^5` = 3382071 / 46855281, Genus 2 `2q^6 - q^4` = 3528481 / 48191617, unsere 3543111 / 48275121. Die Form `2q^6 - 1` (3543121 bei `q = 11`) wäre nicht kleiner.
+
+**Argument, nicht belegt (nicht im Pakettext):** Alle fünf elliptischen `t = 6`-Instanzen haben genau `k = q + 1 + floor(2 sqrt q)` Spalten, die Hasse-Weil-Höchstzahl rationaler Punkte (18, 21, 25, 33, 36). Wenn die Spalten bei Thm. 9.1 die rationalen Punkte sind (für Genus 2 sagt Bais Text das, für Thm. 9.1 nicht gelesen), ist elliptisch höchstens `k = 18` bei `q = 11` und `k = 26` bei `q = 17` möglich, also nie 20 bzw. 27. Für Genus 2 lässt die Serre-Schranke `q + 1 + 2 floor(2 sqrt q)` 24 (`q = 11`) und 34 (`q = 17`) Punkte zu; das schließt **nichts** aus. Ob Thm. 5.2 bei `t = 6` zusätzliche Bedingungen stellt (z. B. an `q` oder die Existenz von `Q1, Q2`), ist ungeklärt. Keine Genus-2-Rechnung (Auftrag).
+
+**Pakettext:** `HOW.md` Zeile 3 um einen Absatz ergänzt (an Zeile 3 angehängt, damit die Zeilenbezüge 14, 18, 43 gleich bleiben), nur mit den Angaben der Tabelle oben; `PR_BODY.md` Zeile 15 ein Halbsatz. Familien, `certificates.csv` unverändert.
+
+| Schritt | Befehl | Exit | Ergebnis |
+| --- | --- | --- | --- |
+| a) | `sha256sum … > SHA256SUMS`; `sha256sum -c` Paket und `data/phase9_cphf_t6/` | `0` | 4/4, 8/8. `HOW.md` `6a9f57008a86492bfdcc2bcdc851463633da968f40c81c92433790e86b97d95c`, `PR_BODY.md` `a70b9c2879660a66f146244d78eba5dc10430047a2a3cc429bf0d12f49bfc74d` |
+| `pr_contact.py` | `python3 tools/pr_contact.py PR_BODY.md` (ca-tools `7f522b4`) | `0` | **PASS** |
+| b) | `git diff --stat 2be5ad6..7f522b4` (sechs Dateien); Konverter-`git log` | `0` | wie §10.3: nur `check_submission.py` (`#119`); Konverter nur `b6b94b5` |
+| d) | `python3 tools/check_certificates.py submissions/jeserigk-phase9b-cphf-t6-2026-11 --light` | `0` | **PASS** beide, `exceeds_table`, `family_sha256` unverändert |
+| e) 2a | `tabelle.py` am HEAD | `0` | 5300031 > 3543111; 72412673 > 48275121 |
+| e) 2b | Köpfe `refs/pull/*/head` | `0` | nicht gemergt nur `#121` (Kopf `8c71ef2`, unverändert seit §10.2) |
+
+**Ergebnis 10.4:** d) PASS. **Einreichung bleibt gesperrt**, bis Thm. 9.1/Tabelle 4 (paper B) und Thm. 5.2 (Bai2026d) im Original gelesen sind.
