@@ -111,3 +111,16 @@ Vor einer Ablage sind die Grenzen bei Zenodo und GitHub nachzulesen; der Platz a
 - Vergleichswerte: T (a, b), Datensatz-Auszug und Primärquellen (c, d) wie in der Quellenliste, F (e).
 - Weg: Schätzung nach nachgeschriebenem Kostenmodell, an zwei ca-tools-Berichten geeicht.
 - Keine Aussage über Neuheit; nur „kleiner als `ca-tools @ 4f06702` und die gelesenen Quellen“.
+
+## Nachtrag Zweitprüfer (Claude Fable, 30.11.2026)
+
+Gelesen: `chrispbsmolen/ca-tools @ 4f06702` (`submissions/README.md`, drei Özbudak–Potapov-Ordner), `zellen.csv` dieses Berichts. Keine Rechnung außer den Proben in Punkt 4.
+
+1. **„Tang“ ist kein Autor einer Arbeit, sondern ein Fehler im Auftrag.** Gemeint war das ca-tools-Konto `tianqitang1` mit vier gemergten PRs (#107–#110: `sat-extension-23-34`, `quaternary-split`, `fusion-gf13`, `fusion-gf19`). Gemergte Einreichungen stehen in der Tabelle, Quelle a) deckt sie. Belegart: Commit-Titel gelesen, Ordner nicht geöffnet.
+2. **Özbudak–Potapov.** `ozbudak-potapov-2026-11-external/HOW.md` sagt, die übrigen Arrays derselben Arbeit lägen in `ozbudak-potapov-2026-11` (vierzehn Arrays) und `ozbudak-potapov-phf-2026-11` (ein Zertifikat). Alle dort genannten Arrays haben entweder `v = 6` mit `k <= 20` oder `v >= 12` mit `k <= 8`; das Zertifikat ist `t = 3`. Unsere Zellen haben `v >= 10` und `k >= 13`; dominieren könnte nur ein Array mit `k' >= k` und `v' >= v`. Keines der eingereichten erfüllt das. Belegart: Einreichungstext und Dateinamen gelesen; **das Manuskript ist ungelesen**, eine Formel darin über die eingereichten Arrays hinaus bleibt nicht ausgeschlossen.
+3. **Acht der 38 Zellen sind reine Fusionsableitungen** (`bauart` mit „Fusion -2*n“): `(5,19,16)`, `(5,21,18)`, `(5,25,20)`, `(5,25,21)`, `(6,15,12)`, `(6,21,18)`, `(6,25,20)`, `(6,25,21)`. ca-tools trägt eine Größe, die aus einer Tabellenzeile durch Fusion folgt und kein eigenes Array hat, nicht als Zeile ein, sondern leitet sie selbst ab (`submissions/README.md`, Einleitung). Diese acht sind also nicht einzureichen. Darunter sind alle vier Zellen mit Abstand unter 1 %.
+4. **Probe am Bai-Auszug** (weil `records.csv` nur über ein Hilfsmodell gelesen wurde): Für Primzahlen `q` und `k = q + 2` folgen die Werte der Formel `(3 q^t - q^(t-2)) / 2`. Nachgerechnet für `(5,19,17)`, `(5,21,19)`, `(5,25,23)`, `(6,13,11)`, `(6,15,13)`, `(6,19,17)`, `(6,21,19)`: 7 von 7 gleich. Der Auszug ist dort in sich stimmig; die übrigen Zeilen sind damit nicht geprüft.
+5. **Vorgeschlagene Menge:** 22 Zellen mit eigener Liste und exaktem Weg (`t = 5`: 14, `t = 6`: 8). Zurückgestellt: die 8 Zellen mit eigener Liste über dem Teillauf-Budget (`(6,25,22)`, `(6,25,23)`, `(6,27,20..25)`), weil SCREENED nicht als Bestwert zählt. Bei den Zellen mit `v < q` vor dem Erzeugen die `(q - v) · e` Duplikatzeilen entfernen ([`P8_KORREKTUR`](../phase8/P8_KORREKTUR.md)), `N` sinkt entsprechend.
+6. **Pilot:** die fünf Zellen unter 100 MiB, `(5,18,15)`, `(5,18,16)`, `(5,19,17)`, `(6,13,10)`, `(6,13,11)` (Abstände 4,2 bis 9,1 %), um den Weg `external.csv` einmal im Kleinen zu durchlaufen.
+
+Entscheidung bei Justus: Freigabe, Ausnahme zu `RULES.md` §3, Ablageort.
