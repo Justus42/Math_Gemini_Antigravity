@@ -1,19 +1,18 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-11-29, `main @ 5821cff`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
+Stand 2026-11-30, `main @ 39789da`. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md).
 
 ## Offene PRs
 
-- **Außen:** [`ca-tools#113`](https://github.com/chrispbsmolen/ca-tools/pull/113), Paket 3 (22 Arrays), eingereicht 29.11.2026 (vor 22:13 MEZ), Kopf `24dcfba`, Basis `f5af2d9`; Prüfbericht offen ([Detail](docs/phase8/EINREICHUNG_PKG3.md)). [`ca-tools#111`](https://github.com/chrispbsmolen/ca-tools/pull/111), Paket 2: Bot PASS (Angabe Justus), Merge offen. Paket 1: [`ca-tools#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) am 29.11. gemergt (`1ca212f`).
-- **Innen:** PR #82, Branch `claude/phase8-pkg3-fork` (Paket 3: `HOW.md` nennt #112, Einreichung #113 vermerkt).
+- **Außen:** keine eigenen offen. Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`). ca-tools HEAD am 30.11.: `7b924c6`.
+- **Innen:** PR zu Branch `claude/phase9b-tagespruefung` (Phase 9B: verkürzter Ablauf, Tagesprüfung 30.11.).
 
 ## Ziele
 
-1. Pakete 2 (#111) und 3 (#113) bei ca-tools bis zum Merge begleiten; Prüfung von #113 beim Ziel dauert geschätzt 60–70 min (konstante Zeilen). Weitere Einreichungen erst nach den Prüfberichten.
-2. Phase 9B, CPHF `t = 6` (`q = 11, k = 20`; `q = 17, k = 27`): auf `main`; Bedingung „Reaktion auf #101“ erfüllt. Einreichung mit Freigabe, nach Paket 2 ([§5](docs/phase9/CPHF_T6_EINREICHUNG.md)).
-3. `M_3(R_3)`, `k = q + 3`: 13 Zellen `<= 50 MiB` dual-verifiziert, nicht eingereicht; offene Lemmata `P1`–`P11`.
-4. Theorie `M(R)`: beide Satzpaare im Register ([§0](docs/THEOREMS.md)): Quadrate Überschuss in `[1, 7/4] · q^(3/2)`, Primzahlen `|R|` in `[91/68, 7/5] · p^2`; Primzahl-Bauart unabhängig nachgebaut (PR #77). Fenster `[1, 7/4]`: sauberer Stopp ([Bericht](docs/phase8/BAER_WINDOW_ANALYSE.md)).
-5. `q = 4`, `v = 4` in `M(R)`: `min |R| = 22` (nur Modell; Lift `352`, Tabelle `(4, 6, 4) = 340`); Belegart im [Register](docs/THEOREMS.md).
+1. Phase 9B, CPHF `t = 6` (`q = 11, k = 20`; `q = 17, k = 27`): frei, Einreichung mit Freigabe von Justus. Verkürzter Ablauf am Einreichungstag ([§5 Punkt 5](docs/phase9/CPHF_T6_EINREICHUNG.md)); Tagesprüfung am 30.11. an ca-tools `7b924c6` ([§10](docs/phase9/CPHF_T6_EINREICHUNG.md)): a, b (leer), d, e, f bestanden; c (`consistency.py`) nach 2 h nicht abgeschlossen, offen.
+2. `M_3(R_3)`, `k = q + 3`: 13 Zellen `<= 50 MiB` dual-verifiziert, nicht eingereicht; offene Lemmata `P1`–`P11`.
+3. Theorie `M(R)`: beide Satzpaare im Register ([§0](docs/THEOREMS.md)): Quadrate Überschuss in `[1, 7/4] · q^(3/2)`, Primzahlen `|R|` in `[91/68, 7/5] · p^2`; Primzahl-Bauart unabhängig nachgebaut (PR #77). Fenster `[1, 7/4]`: sauberer Stopp ([Bericht](docs/phase8/BAER_WINDOW_ANALYSE.md)).
+4. `q = 4`, `v = 4` in `M(R)`: `min |R| = 22` (nur Modell; Lift `352`, Tabelle `(4, 6, 4) = 340`); Belegart im [Register](docs/THEOREMS.md).
 
 ## Gates
 
@@ -33,7 +32,7 @@ Stand 2026-11-29, `main @ 5821cff`. Höchstens 4.000 Zeichen: wer etwas einträg
 
 - Sitjar-Zeile für Paket 1 beim Maintainer nachtragen (fehlt in der gemergten `HOW.md`)?
 - Regel „neue Aussage und Registerzeile im selben PR“ in `RULES.md` aufnehmen?
-- Untere Schranke für `CAN(4, 6, 4)` als Ziel im Mehrfachprojekt (Überschlag `264`, von niemandem gelesen)?
+- Untere Schranke für `CAN(4, 6, 4)` als Ziel im Mehrfachprojekt?
 
 ## Verweise
 
