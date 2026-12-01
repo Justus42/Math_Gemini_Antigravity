@@ -25,7 +25,7 @@ Ein Kandidat gilt **nur dann** als gültiges Covering Array `CA(N; t, k, v)`, we
 1. **Verifier 1 (offizieller C-Verifier):**
    `./verifiers/ca_verify <array_file> <t> <v>` mit **Exit-Code 0** abschließt.
 2. **Verifier 2 (unabhängiger Python-Verifier):**
-   `python3 verifiers/verify_independent.py <array_file> <t> <v> -n <N> -k <k>` mit **Exit-Code 0** abschließt.
+   `python3 verifiers/verify_independent.py <array_file> <t> <v> --expected-n <N> --expected-k <k>` mit **Exit-Code 0** abschließt.
 3. **Dokumentation unter `results/`:**
    Jeder verifizierte Kandidat wird zusammen mit folgenden Artefakten abgelegt:
    - die kanonische Array-Datei (`CA_<N>_<t>_<k>_<v>.txt`),
@@ -94,3 +94,4 @@ Der Schlussbericht eines Auftrags endet mit einem kompakten `HANDOVER`-Codeblock
 - Vor jedem neuen Auftrag [`docs/ANSAETZE.md`](docs/ANSAETZE.md) lesen.
 - Ein PR, der einen Ansatz beginnt, parkt oder beendet, ändert dessen Zeile in `docs/ANSAETZE.md` im selben PR.
 - Ein PR, der eine neue Aussage einführt oder ihre Belegart ändert, ändert ihre Zeile in [`docs/THEOREMS.md`](docs/THEOREMS.md) im selben PR.
+- Erledigte Zeilen wandern nach [`docs/history/ANSAETZE_erledigt.md`](docs/history/ANSAETZE_erledigt.md); im Register bleibt nur die ID in der Liste „Erledigt“.
