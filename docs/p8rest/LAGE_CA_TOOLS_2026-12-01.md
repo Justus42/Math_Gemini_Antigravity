@@ -38,3 +38,14 @@ Stand 01.12.2026, Claude (Opus), Branch `claude/lage-ca-tools` ab `main @ eec079
 ## Ergebnis
 
 **Pilot mit Änderung möglich.** Konkurrenz, Größengrenzen und Prüfweg sind unverändert; der Weg `external.csv` mit Nachprüfung auf `main` hat bei zwei großen Einreichungen funktioniert. Zu ändern: (1) `new`-Link in `builds_on` auf eine Methodenbeschreibung statt auf ein Laufprotokoll, und mit dem Label `method-confirmed` rechnen, falls PR #139 gemergt wird; (2) für die GitHub-Release-Ablage gibt es keinen Präzedenzfall: entweder eine Pilotzelle zuerst allein ablegen und den Bericht abwarten, oder auf Zenodo ausweichen, das alle bisherigen `external.csv`-Einreichungen nutzen.
+
+## Nachtrag Zweitprüfer (Claude Fable, 01.12.2026): was die neuen Commits sonst für uns bedeuten
+
+Gelesen: Commit-Titel `4f06702..cdd9d91`, `submissions/README.md` (Regeln zu `new`), `fusion-gf13-gf19-2026-11/HOW.md`, erste Zeile unserer `claims.csv` in Paket 1. Gerechnet: `python3 scripts/pruefer/landkarte.py PFAD/table/ cdd9d91` (nur Vergleich mit `docs/landkarte/zellen.csv`, Datei nicht überschrieben).
+
+1. **Landkarte am Tagescommit.** Im Fenster der Landkarte (676 Zellen) haben sich 17 Tabellenwerte geändert, alle durch Bais Ablage (`t = 5, 6`, `k >= q + 3`). Alle 27 Zellen, in denen ein eigenes Modell unter der Tabelle lag, liegen weiter darunter. Die 15 `M_3`-Zellen (`k = q + 3`) haben jetzt 3,5 bis 4,9 % Abstand; bei `(6, 14, 11)` und `(6, 16, 13)` hat er sich etwa halbiert (neue Tabellenwerte `3382071` und `9282325`).
+2. **Bais Formeln als Maßstab** (an je zwei Tabellenwerten nachgerechnet, Arbeiten dafür nicht gelesen): bei `k = q + 2`, `q` prim, `(3 q^t - q^(t-2)) / 2`, also rund `1,5 q^t`; die „elliptic two-block“-Zeilen bei `k >= q + 3` folgen `(2q - 1) q^(t-1)`, also `(2 - 1/q) q^t` (`31213 = 13 · 7^4`, `9282325 = 25 · 13^5`). Unsere Werte: rund `1,42 q^t` bei `k = q + 2`, `1,77` bis `1,83 q^t` bei `k = q + 3`.
+3. **Methode von Tang (`tianqitang1`):** Bush-OA, ein Symbol fusioniert, die frei gewordenen Einträge per SAT neu belegt und Zeilen gestrichen: 14 Zeilen weniger statt 2 (`CA(6845; 3, 20, 18)`), nach Nayeri–Colbourn–Konjevod. Unsere Arrays mit `v < q` haben ebenfalls freie Einträge (Anteil `(q - v)/q` der Auswertungsspalten); die Duplikatzeilen aus `P8-KORR` sind der einfachste Fall davon. Größenordnung bei Tang: 0,2 %.
+4. **Gutschrift:** Unsere Ordner bei ca-tools sind seit `4f06702` unverändert. `new` ist laut Anleitung für eine eigene Methode erlaubt, auch mit Link auf ein Code-Repository; eine Prüfung markiert aber „plain web links“ zur Bestätigung durch den Maintainer. Für den Pilot: `new` auf eine Methodenbeschreibung an festem Commit zeigen lassen, bekannte Zutaten (Bush, CKRS-Fusion) über ihre Referenz-IDs nennen.
+5. **Für das Projekt can-464:** Untere Schranken stehen jetzt bei jedem `k` (`26d37b7`, `03295fc`); Zählungen aus `lower_bounds.csv` von vor dem 30.11. können sich verschoben haben.
+
