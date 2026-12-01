@@ -8,7 +8,7 @@ $$
 \inf_{q\ge13}\frac{m(q)}{q^3}=1.
 $$
 
-Ein Gegenbeispiel zur Schranke $7q^3/4$ ergibt sich bei $q=3^6=729$. Die Liste hat weniger als $3q^3/2$ Vertreter und erfüllt sogar die vier Bedingungen im Modus `full-bg3`. Für $q=13$ liefert das Schichtargument in §5 die Untergrenze $m(13)\ge2366$.
+Ein Gegenbeispiel zur Schranke $7q^3/4$ ergibt sich bei $q=3^6=729$. Die Liste hat weniger als $3q^3/2$ Vertreter und erfüllt sogar die vier Bedingungen im Modus `full-bg3`. Für Primzahlen $p\ge11$ liefert der Ebenenschnitt in §6 die Untergrenze $m(p)\ge(91/68)p^3-O(p^2)$ und bei $p=13$ mindestens 2964 Vertreter.
 
 **Vermutet (Sol).** Die ursprüngliche Vorhersage betrifft $q=13$ und lautet $m(13)\ge3845$. Sie bleibt offen. [Sol, §3 Nr. 2](../openrouter/FELD_RICHTUNG_REVIEW_gpt-6.2-sol.md)
 
@@ -106,3 +106,35 @@ Einordnung (Fable):
 3. Die Listen sind `F_s`-lineare Mengen in `PG(5, q)`. Das ist dieselbe Art Objekt wie die Rédei- und Baer-Klassen bei `k = q + 2`, eine Stufe höher.
 4. Offen bleibt der Fall ohne Teilkörper: Für Primzahlen `p` ist nur `p^3 + p^2 <= m(p)` bekannt, gegen rund `1,83 p^3` bei `p = 13`.
 
+## 6. Untergrenze für Primzahlen ab 11 durch Ebenenschnitt
+
+**Bewiesen (Ebenenschnitt).** Sei $p\ge11$ eine Primzahl (der Beweis braucht nur $p\notin\{2,3,5,7\}$). Bezeichne $m_2(p)$ die kleinste Länge einer Vertreterliste im zweidimensionalen Modell $M(R)$ mit $v=p$. Für $T=4$ gilt $m(p)\ge p\,m_2(p)$. Es genügen Typ 0, Typ 1 für zwei feste Zusatzspalten und Typ 2 für ihr Paar mit der einzigen Normalen $(1,1,1)$. Typ 3 wird für diese Schranke nicht benötigt. [Bedingungen von $M_3$, §1.2](../phase9/M3_DETERMINISTIC_CONSTRUCTION_PROOF.md) · [Bedingungen von $M(R)$, §1](../phase8/NOTIZ_4_UNTERGRENZEN_C1_C2.md)
+
+**Beweis.** Fixiere die Zusatzspalten $a,b$. Zerlege eine gültige Liste $R$ nach den $p$ Ebenen $E_h=\{x+y+z=h\}$ in disjunkte Teillisten $R_h$. Innerhalb von $E_h$ sind $(y,z)$ freie Koordinaten, denn $x=h-y-z$. Projiziere jeden Vertreter aus $R_h$ auf $(y,z,a,b)$. Für jedes $h$ gelten die drei Pflichten des zweidimensionalen Modells.
+
+1. **Punkte (Typ 0).** Zu jedem $(y,z)$ gibt es einen Vertreter am Punkt $(h-y-z,y,z)$.
+2. **Symbolpaare (Typ 2).** Das Auswertungspaar $\{0,1\}$ hat $e_1=1$ und $e_2=0$. Seine Normalenform ist $x+e_1 y+(e_1^2-e_2)z=x+y+z$. Für jedes Wertepaar in $(a,b)$ nimmt diese Form jeden Wert $h$ an. Also kommt das Paar in jeder einzelnen Teilliste vor.
+3. **Geraden (Typ 1).** Die nichtwaagerechten Geraden in den Koordinaten $(y,z)$ haben die Richtungen $(-1-t,1)$ für $t\in\mathbb F_p$. Ihre Urbilder in $E_h$ sind Geraden mit Richtung $(t,-1-t,1)$. Typ 1 verlangt diese Richtung, sobald ein Tripel verschiedener Auswertungsstellen $e_1=1+t$ und $e_2=t$ hat. Für $t\notin\{0,1\}$ genügt $\{0,1,t\}$. Für $t=0$ dient $\{-2/7,3/7,6/7\}$. Die Summe ist $1$, und die Paarsumme ist $(-6-12+18)/49=0$. Der Nenner ist invertierbar ($p\ne7$) und die drei Zähler sind modulo $p$ verschieden ($p\nmid 3,5,8$). Für $t=1$ bilde jede Stelle $u$ dieses Tripels auf $1-u$ ab. Die neue Summe ist $3-e_1=2$, die neue Paarsumme $3-2e_1+e_2=1$. Damit muss jede Symbolklasse in $a$ und in $b$ jede dieser Geraden treffen. Weil die ganze Gerade in $E_h$ liegt, gehört auch ihr Zeuge zu $R_h$.
+
+Nach dem Streichen etwaiger identischer Projektionstupel bleiben alle drei Pflichten erfüllt. Folglich hat schon $R_h$ mindestens $m_2(p)$ Vertreter. Summieren über die disjunkten Ebenen ergibt $|R|=\sum_h |R_h|\ge p\,m_2(p)$. $\square$
+
+**Bewiesen (Folgerung aus Satz C.1).** Sei $L_{\mathrm{C.1}}(p)$ die endliche ganzzahlige Untergrenze für $m_2(p)$ aus Satz C.1. Der Ebenenschnitt liefert $m(p)\ge p\,L_{\mathrm{C.1}}(p)$. Aus der asymptotischen Abschätzung von C.1 folgt für Primzahlen $p\to\infty$
+
+$$
+m(p)\ \ge\ \frac{91}{68}\,p^3-O(p^2).
+$$
+
+Die Belegart von C.1 ist in der Quelle als „informelles Argument“ ausgewiesen. [Notiz 4, §§2.1–2.3](../phase8/NOTIZ_4_UNTERGRENZEN_C1_C2.md)
+
+**Gerechnet (endliche Formel).** Bei $p=13$ liefern sowohl die optimierte Auswertung als auch die vollständige Auswertung der C.1-Formel $228$. Positivkontrolle bei $p=5$ war der Tabellenwert $34$. [Auswertung](../../scripts/phase8_bounds_c1_c2.py) · [Vergleichswerte, §4.1](../phase8/NOTIZ_4_UNTERGRENZEN_C1_C2.md)
+
+Aus dem Repository-Stamm lassen sich beide Werte in der Reihenfolge Positivkontrolle, Zielwert ausgeben.
+
+```sh
+python3 -B -c 'from scripts.phase8_bounds_c1_c2 import bound_c1_exact as e, bound_c1_bruteforce as b; print([(p, e(p)[0], b(p)[0]) for p in (5, 13)])'
+```
+
+**Bewiesen (Folgerung bei 13).** Die 13 Ebenen benötigen damit zusammen mindestens $13\cdot228=2964$ Vertreter. Das sind 598 mehr als die $2366$ aus §5. Die stärkere Aussage $m(13)\ge3845$ bleibt **vermutet**.
+
+
+**Nachtrag (Claude Opus, 01.12.2026).** Grenze von $p\ge13$ auf $p\ge11$ gesenkt: Das Zeugentripel für $t=0$ braucht nur $p\notin\{2,3,5,7\}$; für $p=11,13,17$ per Aufzählung bestätigt (jedes $t$ hat eine 3-Menge mit $e_1=1+t$, $e_2=t$). Bei $p=11$: $11\cdot163=1793$ ($L_{\mathrm{C.1}}(11)=163$, exakt und Brute Force). Registerzeile: THEOREMS §2, „M3 Aussage P“.
