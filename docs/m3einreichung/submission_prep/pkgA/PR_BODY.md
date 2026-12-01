@@ -27,7 +27,7 @@ This pull request submits 13 covering arrays (77,998,308 bytes in total, each fi
 
 ### Notes
 
-- `HOW.md` describes both constructions. The twelve coset-lift arrays are claimed as individual arrays, each checked exhaustively; no general theorem is claimed.
+- `HOW.md` describes both constructions. The twelve coset-lift arrays are claimed as individual arrays, each checked exhaustively by three programs; no general theorem is claimed.
 - `builds_on` of the coset-lift rows uses `new` with a link to the method note at a fixed commit of our repository.
 - AI tools used: yes (details in `HOW.md`).
-- Only `submissions/<slug>/` is added (`claims.csv`, `HOW.md`, 13 array files).
+- Only `submissions/jeserigk-qplus3-2026-12/` is added (`claims.csv`, `HOW.md`, 13 array files).
