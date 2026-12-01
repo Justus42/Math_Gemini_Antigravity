@@ -1,6 +1,6 @@
 # Checkliste 2a–2e für den P8-Pilot (`docs/p8rest/CHECKLISTE_P8_PILOT.md`)
 
-**Abgeschlossen 01.12.2026, Meldung freigegeben (Justus, 18:47 MEZ).** Eine Zelle, `CA(1359872; 5, 18, 16)`, Weg `external.csv`, Ablage GitHub-Release `p8-pilot-2026-12` (Ausnahme `RULES.md` §3 „Große Arrays“). Ordner `submission_prep/jeserigk-qplus2-t5-2026-12/` (`external.csv`, `HOW.md`, Entwurf `PR_BODY.md`); Fork-Branch `Justus42/ca-tools:claude/p8-pilot`. Detail: [`P8_PILOT.md`](P8_PILOT.md).
+**Abgeschlossen 01.12.2026, Meldung freigegeben (Justus, 18:47 MEZ); gemeldet als [`ca-tools#145`](https://github.com/chrispbsmolen/ca-tools/pull/145).** Eine Zelle, `CA(1359872; 5, 18, 16)`, Weg `external.csv`, Ablage GitHub-Release `p8-pilot-2026-12` (Ausnahme `RULES.md` §3 „Große Arrays“). Ordner `submission_prep/jeserigk-qplus2-t5-2026-12/` (`external.csv`, `HOW.md`, Entwurf `PR_BODY.md`); Fork-Branch `Justus42/ca-tools:claude/p8-pilot`. Detail: [`P8_PILOT.md`](P8_PILOT.md).
 
 | Punkt | Ergebnis (01.12.2026) |
 |---|---|

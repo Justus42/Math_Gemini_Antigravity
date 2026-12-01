@@ -59,3 +59,7 @@ Erzeugung 9 s (+ Liste < 1 s). Prüfläufe: `ca_verify` 1117 s, `zaehler` 191 s,
 ## Nachtrag 01.12.2026, 18:47 MEZ: Checkliste abgeschlossen, Meldung freigegeben
 
 2a an `ca-tools @ 12d1ecc` (Fable: `1419855` unverändert; hier nachgerechnet, [`zellen_12d1ecc.csv`](zellen_12d1ecc.csv), kein Minimum geändert). 2b durch Justus. 2c mit Verweis auf `P8_REST_VORPRUEFUNG` und `LAGE`; offen: Bais zweite Arbeit und Colbourn–Lanus nicht im Volltext. Fork-Branch neu auf `12d1ecc`: `5ef6752be6c8b9fb1fd6368387b4b292466e464a`; `check_submission.py` ohne Fehler. Freigabe Justus für die Meldung. [Checkliste](CHECKLISTE_P8_PILOT.md).
+
+## Nachtrag 01.12.2026, abends: gemeldet als ca-tools #145
+
+Gemeldet von Justus: [`chrispbsmolen/ca-tools#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) (offen; Weg `external.csv`, Release `p8-pilot-2026-12`; wartet auf das Label `method-confirmed`). Angabe aus der Übergabe vom 01.12., 20:00; PR-Seite in dieser Sitzung nicht gelesen. Justus hat dort einen Kommentar zur kleineren Liste `m = 316` hinterlassen (Ersatz `CA(1294336; 5, 18, 16)`, eigener PR); bis zum Prüfbericht keine weitere Meldung dieser Bauart (`RULES.md`, „Meldung nach außen“ Nr. 7).
