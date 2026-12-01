@@ -26,3 +26,4 @@ Datum | Lauf-ID | Ziel | Ergebnis | Belegart | Detaildokument
 2026-12-01 | `M3-PKGA-REPRO` | 12 M_3-Arrays neu erzeugt + CA(7056;4,11,8), beide Verifier | SHA 12/12 gleich Protokoll; 13/13 POS rc=0, NEG rc=1 | Reproduktion, dual-verifiziert | [VERIFICATION_LOG](../results/phase9_m3/VERIFICATION_LOG.md)
 2026-12-01 | `M3-PKGA-2D` | Paket A, drittes Programm zaehler.c auf 13 Arrays | 13/13 POS rc=0, NEG rc=1 | drittes Programm (2d) | [VERIFICATION_LOG](../results/phase9_m3/VERIFICATION_LOG.md)
 2026-12-01 | `M3-PKGA-EINREICH` | Paket A, 2a an cdd9d91 + 2e frisch am Commit 6aa2d80 | 2a unverändert; 2e 13/13 SHA gleich; Ordner auf Fork-Branch bf71458 | Reproduktion (2e), Tabellenabgleich | [CHECKLISTE](m3einreichung/CHECKLISTE_PAKET_A.md)
+2026-12-01 | `M3-PKGA-PR142` | ca-tools PR #142 (Paket A, 13 Arrays) | Prüflauf ca-tools 13/13 bestanden; Merge offen | fremde Prüfung (Angabe Justus) | [CHECKLISTE](m3einreichung/CHECKLISTE_PAKET_A.md)
