@@ -1,17 +1,17 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-01. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Ansätze mit Status und Grund: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-01 abends. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Ansätze mit Status und Grund: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
-Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`); am 01.12. [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) Paket A `k = q + 3` (`b735083`, gelesen; Tabelleneintrag steht aus). Keine eigenen PRs offen. Prüfweg für große Arrays steht: `external.csv` mit exakten Teilläufen (`ca-tools @ 4f06702`, `submissions/README.md` „Size limits“).
+Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`); am 01.12. [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) Paket A `k = q + 3` (`b735083`, gelesen; Sitjar fehlt dort, Kommentar Justus). **Offen: [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) Pilot `CA(1359872; 5, 18, 16)`** (01.12., Justus; Release, wartet auf `method-confirmed`; Kommentar Justus zur Liste 316). Bis zum Prüfbericht keine weitere Meldung dieser Bauart.
 
 ## Ziele
 
-1. Phase 8: 30 Zellen gemergt. Rest: 38 Zellen `t = 5, 6` unter jedem gelesenen Wert ([`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md)); 8 reine Fusionsableitungen (nicht einzureichen), 8 über dem Teillauf-Budget (zurückgestellt), 22 Kandidaten. **Pilot `CA(1359872; 5, 18, 16)`** ([`P8_PILOT`](docs/p8rest/P8_PILOT.md)): Release [`p8-pilot-2026-12`](https://github.com/Justus42/covering-arrays-theory/releases/tag/p8-pilot-2026-12), SHA geprüft; [Checkliste](docs/p8rest/CHECKLISTE_P8_PILOT.md) abgeschlossen (`ca-tools @ 12d1ecc`), **Meldung freigegeben 01.12.**; PR öffnet Justus von `Justus42/ca-tools:claude/p8-pilot`. Duplikat-Korrektur geparkt.
+1. Phase 8: 30 Zellen gemergt. Rest: [`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md); Pilot gemeldet (#145, [`P8_PILOT`](docs/p8rest/P8_PILOT.md)). **Neu `LIN-2D` (#103):** lineare Listen `q^2 + q s - s` (105, 316, 745); 11 Zellen `v = q` unter jedem Wert an `ca-tools @ 460daa0` (7 Datei, 3 extern, 1 SCREENED), [`LIN2D_VORPRUEFUNG`](docs/p8rest/LIN2D_VORPRUEFUNG.md). Alte Listen 332, 791, 762 nicht mehr einreichen. Ersatz-Pilot `CA(1294336; 5, 18, 16)` (eigener PR), einreichen erst nach Antwort in #145. Duplikat-Korrektur geparkt.
 2. Phase 9B (CPHF `t = 6`): **eingestellt** 30.11. wegen Bai2026d Tab. 3 (ANSAETZE: `CPHF-T6`).
-3. `M_3(R_3)`, `k = q + 3`: **Paket A bei ca-tools gemergt (01.12., PR #142, Prüflauf 13/13):** 12 `M_3`-Zellen und `CA(7056; 4, 11, 8)`. Offen: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; Lemmata `P1`–`P11`.
-4. Theorie: [`docs/THEOREMS.md`](docs/THEOREMS.md) §0, [`docs/RICHTUNGSMENGEN.md`](docs/RICHTUNGSMENGEN.md), offene Fragen in [`docs/FELD.md`](docs/FELD.md). In Arbeit bei Codex (noch kein PR): Untergrenze `(7/4) q^3` für `M_3` (`SOL-3`); Zwischenstand „Gegenbeispiel“ ungeprüft.
+3. `M_3(R_3)`, `k = q + 3`: Paket A gemergt (#142, 13/13). Offen: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; `P1`–`P11`.
+4. Theorie: [`docs/THEOREMS.md`](docs/THEOREMS.md) §0, offene Fragen in [`docs/FELD.md`](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (`BL-QUAD`, hängt an Satz C.2). `M_3`: Codex #101 gemergt (keine einheitliche `c q^3`-Schranke mit `c > 1`; `m(13) >= 2366`). Astra (Chat): `m_3(p) >= p · m_2(p)`, also `>= 2964` bei `p = 13` (hängt an Satz C.1, `L_C.1(13) = 228` nachgerechnet); PR von Codex steht aus. Sonntag (Fable): Gegenlesen, Liftsatz für Lean, Literaturantworten.
 
 ## Gates
 
@@ -29,7 +29,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Nach dem Pilot: Paket B und die übrigen 21 Kandidaten einreichen, über welche Ablage?
+- Nach dem Prüfbericht zu #145: Ersatz `m = 316` statt `332`? Danach LIN-2D-Zellen (7 Datei, 2 extern ohne Pilot), Paket B und übrige `P8-REST`-Kandidaten `v < q`, über welche Ablage?
 - `main` auf „nur über Pull Requests“ stellen (seit 01.12. arbeitet auch Codex am Repo)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
 

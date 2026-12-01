@@ -63,3 +63,11 @@ Erzeugung 9 s (+ Liste < 1 s). Prüfläufe: `ca_verify` 1117 s, `zaehler` 191 s,
 ## Nachtrag 01.12.2026, abends: gemeldet als ca-tools #145
 
 Gemeldet von Justus: [`chrispbsmolen/ca-tools#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) (offen; Weg `external.csv`, Release `p8-pilot-2026-12`; wartet auf das Label `method-confirmed`). Angabe aus der Übergabe vom 01.12., 20:00; PR-Seite in dieser Sitzung nicht gelesen. Justus hat dort einen Kommentar zur kleineren Liste `m = 316` hinterlassen (Ersatz `CA(1294336; 5, 18, 16)`, eigener PR); bis zum Prüfbericht keine weitere Meldung dieser Bauart (`RULES.md`, „Meldung nach außen“ Nr. 7).
+
+## Nachtrag 01.12.2026, 21:50 MEZ: `new` gestrichen
+
+In #145 will der Maintainer `new` aus `builds_on` gestrichen haben (gleiche Methode wie `jeserigk-ckrs-coset-2026-11`, dort ohne Neuheitsanspruch); Justus hat zugestimmt und den Ersatz `m = 316` angekündigt. Beide Fassungen liegen bereit, jeweils ohne `new` und lokal mit `check_submission.py` „No flags“: nur `builds_on` geändert ([`submission_prep/jeserigk-qplus2-t5-2026-12/`](submission_prep/jeserigk-qplus2-t5-2026-12/)) oder Ersatz ([`submission_prep/ersatz_lin316/…`](submission_prep/ersatz_lin316/jeserigk-qplus2-t5-2026-12/), [`P8_ERSATZ_LIN316`](P8_ERSATZ_LIN316.md)). Fork-Branch `claude/p8-pilot` unverändert, bis der Maintainer sagt, welche er will.
+
+## Nachtrag 01.12.2026, 22:45 MEZ: Ersatz in #145
+
+Maintainer: auf die kürzere Fassung warten, zusammen mit der `builds_on`-Änderung pushen. Erledigt: Fork-Branch `claude/p8-pilot` @ `f7cba32` (Ersatz `CA(1294336; 5, 18, 16)`, ohne `new`), Release `p8-pilot-lin316-2026-12` (Justus). Einzelheiten: [`P8_ERSATZ_LIN316`](P8_ERSATZ_LIN316.md) §5. Der Release `p8-pilot-2026-12` (`m = 332`) bleibt stehen.
