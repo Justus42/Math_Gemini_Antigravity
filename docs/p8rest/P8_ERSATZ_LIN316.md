@@ -30,7 +30,7 @@ Die sechs Teile zerlegen `C(18, 5) = 8568` Mengen (`i ≡ s mod 6`, je 1428); je
 
 ## 4. Einreichungstexte
 
-[`submission_prep/ersatz_lin316/jeserigk-qplus2-t5-2026-12/`](submission_prep/ersatz_lin316/jeserigk-qplus2-t5-2026-12/): `external.csv`, `HOW.md` als Ersatz des Ordners in #145 (gleicher Slug), alle Links fest auf `452be3c` (#103). `builds_on` wie Pilot: `oa-bush1952;fuse-ckrs2010;polychrome-bai2026;pgl-s2026;new …/PHASE7_T2_REDUCTION.md`. Lokal mit `ca-tools @ 460daa0`: `check_submission.py --credit-offline` ohne Fehler (nur `new-link`-Hinweis), `method_review.py`: „no known method recognised“. Kein Fork-Branch, kein PR.
+[`submission_prep/ersatz_lin316/jeserigk-qplus2-t5-2026-12/`](submission_prep/ersatz_lin316/jeserigk-qplus2-t5-2026-12/): `external.csv`, `HOW.md` als Ersatz des Ordners in #145 (gleicher Slug), alle Links fest auf `452be3c` (#103). `builds_on` **ohne `new`** (Nachtrag 01.12. abends, Wunsch Maintainer in #145): `oa-bush1952;fuse-ckrs2010;polychrome-bai2026;pgl-s2026`; `HOW.md` behält den Satz zur hinreichenden Bedingung mit Link und sagt „no novelty is claimed“. Lokal mit `ca-tools @ 460daa0`: `check_submission.py --credit-offline` ohne Fehler, „No flags“, `method_review.py`: „no known method recognised“. Kein Fork-Branch, kein PR.
 
 **Vor der Meldung offen:** Antwort in #145; Checkliste 2a–2e am Tag (2b offene ca-tools-PRs hier nicht gelesen, 2c Literatur zu `F_s`-linearen Listen); Release und Wieder-Herunterladen.
 

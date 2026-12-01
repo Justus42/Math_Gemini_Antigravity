@@ -73,7 +73,7 @@ Kandidaten, die nur einen Verifier bestehen oder ohne SHA-256-Hash und Verifikat
 3. Nur Arrays einreichen, die keine andere eigene Datei dominiert (gleiches oder kleineres N bei mehr Spalten).
 4. Wortwahl: "kleiner als die Tabelle am Commit X". "Rekord" und "neu" nur mit Beleg. Die Bauart mit ihrer Herkunft nennen, fremde Vorarbeit zuerst.
 5. KI-Einsatz offenlegen: in `HOW.md` die Zeile `AI tools used: yes`, dazu die Werkzeuge (Gemini, Antigravity, Gegenprüfung durch Claude).
-6. Form bei `ca-tools`: ein Ordner `submissions/<slug>/` mit `claims.csv` (Kopf: `t,v,k,N,file,source_detail,construction,builds_on,credit,notes`), den Array-Dateien und `HOW.md`. Sonst ändert der Pull Request nichts.
+6. Form bei `ca-tools`: ein Ordner `submissions/<slug>/` mit `claims.csv` (Kopf: `t,v,k,N,file,source_detail,construction,builds_on,credit,notes`), den Array-Dateien und `HOW.md`. Sonst ändert der Pull Request nichts. **Bauart `k = q + 2`, Coset-Lift (Aussage A): `builds_on` ohne `new`** (Wunsch des Maintainers zu ca-tools #145, Zustimmung Justus 01.12.2026; gleiche Methode wie `jeserigk-ckrs-coset-2026-11`, kein Neuheitsanspruch). Der Satz zur hinreichenden Bedingung mit Link bleibt in `HOW.md`.
 7. Nach der Meldung: Link, Datum und Commit in `STATUS.md`. Bis zum Prüfbericht des Ziels keine weiteren Meldungen zur selben Bauart. Fehler sofort selbst korrigieren.
 8. Im Laufprotokoll zählt nur die Belegart. Wörter wie "heiß" oder "Near-Miss" sind kein Befund.
 
