@@ -5,6 +5,7 @@ q,v,Bauart,m,Datei,sha256,bester_Stand
 4,3,M(R) Baer-Gitter v2,18,data/phase8_baer_v2/R_q4_v3_r1_m18.txt,ab86273667ca99086e8b0f7955f22c5b24d4bbddeaa1663bd65cc2b3498bee2d,ja
 4,3,M(R) Baer-Gitter v1,20,data/phase8_baer/R_q4_v3_baer_m20.txt,3de2951fe999db7624e9aa282c2c557aae54c380fd4f4527c1d2bcdaecfd8367,nein
 4,3,"M(R) Baer-Gitter v1, Nachbau",20,data/phase8_baer_repro/R_q4_v3.txt,3de2951fe999db7624e9aa282c2c557aae54c380fd4f4527c1d2bcdaecfd8367,nein
+4,4,"M(R) lineare Liste (F_s-linear, F_q^x-skaliert)",22,data/phase8_linear2d/R_q4_lin_m22.txt,6fe916c027287218c9b5e7715ebb339fc550aad6a2decdd286fea46c297c8f8b,ja
 4,4,M(R) Baer-Gitter v2,22,data/phase8_baer_v2/R_q4_v4_r1_m22.txt,7bbac4efb09bb62d57c9eea3fe6fcdc8562582b3ed6121ec4c842614e776d7b5,ja
 4,4,M(R) Baer-Gitter v1,24,data/phase8_baer/R_q4_v4_baer_m24.txt,8f54b30079759d910019711b16e2f126a1984912afcc918dac8784b6246429f1,nein
 4,4,"M(R) Baer-Gitter v1, Nachbau",24,data/phase8_baer_repro/R_q4_v4.txt,8f54b30079759d910019711b16e2f126a1984912afcc918dac8784b6246429f1,nein
@@ -26,7 +27,8 @@ q,v,Bauart,m,Datei,sha256,bester_Stand
 9,8,"M(R) Phase 7, CP-SAT",104,data/phase7/R_q9_v8_m104.txt,a4cbc9214aa410ea8999d769f86d1ab4b84616877e1a8bb5f29af88917ab373f,nein
 9,8,M(R) Baer-Gitter v1,108,data/phase8_baer/R_q9_v8_baer_m108.txt,9fee35f68e70cb5d52b9a87f842c9a20e2687a49f8cc7d10e4a782a3d6a4658c,nein
 9,8,"M(R) Baer-Gitter v1, Nachbau",108,data/phase8_baer_repro/R_q9_v8.txt,9fee35f68e70cb5d52b9a87f842c9a20e2687a49f8cc7d10e4a782a3d6a4658c,nein
-9,9,M(R) Baer-Gitter v3,108,data/phase8_baer_v3/R_q9_v9_baer3_m108.txt,3e0a03ac8a97554ea647a04b2b461437cb3dcb2068c884c31fcc7530f724d5f0,ja
+9,9,"M(R) lineare Liste (F_s-linear, F_q^x-skaliert)",105,data/phase8_linear2d/R_q9_lin_m105.txt,8f4353e7932fd22da3c1d9bd07dc306c9f727f703057514f808281ebf1d27e78,ja
+9,9,M(R) Baer-Gitter v3,108,data/phase8_baer_v3/R_q9_v9_baer3_m108.txt,3e0a03ac8a97554ea647a04b2b461437cb3dcb2068c884c31fcc7530f724d5f0,nein
 9,9,M(R) Baer-Gitter v2,111,data/phase8_baer_v2/R_q9_v9_r1_m111.txt,f26c5dd1aee6e2cb2eeecdb1b9fa4f01f449c3ca3a678b524ce0f2893e291c08,nein
 9,9,"M(R) Klassen ohne volle Gerade, Loeserliste",113,data/phase8/R_q9_m113.txt,dc679d6bcbb726c43440efef87a272fbe6476edbd545798cadf90481a98beeb2,nein
 9,9,M(R) Phase 7,116,data/phase7/R_q9_m116.txt,26b025cf34fe61c949c68269bb09609e43291e5222fc4c8f5c260edd92b9771f,nein
@@ -56,7 +58,8 @@ q,v,Bauart,m,Datei,sha256,bester_Stand
 16,15,M(R) Baer-Gitter v2,318,data/phase8_baer_v2/R_q16_v15_r2_m318.txt,b2b2e9d62d89bd5bd485c4db5678e1b38d5137d3552741edcf9f75ec78aad3a3,nein
 16,15,M(R) Baer-Gitter v1,336,data/phase8_baer/R_q16_v15_baer_m336.txt,c49cfca582f10aa0701252a3e532667e148082b7d401b359c46270d98ac4782b,nein
 16,15,"M(R) Baer-Gitter v1, Nachbau",336,data/phase8_baer_repro/R_q16_v15.txt,c49cfca582f10aa0701252a3e532667e148082b7d401b359c46270d98ac4782b,nein
-16,16,M(R) Spur-Baer-Hybrid,332,data/phase8_q16_hybrid/R_q16_v16_trace_m332.txt,65317ce58a5b7354bd186915d494b13c5fb7cd4fea4bd42d4fb4cfd47ae74e28,ja
+16,16,"M(R) lineare Liste (F_s-linear, F_q^x-skaliert)",316,data/phase8_linear2d/R_q16_lin_m316.txt,e4dee352085ba36f711ed9f53d359238df19a4cb09c6730f2299238baf691165,ja
+16,16,M(R) Spur-Baer-Hybrid,332,data/phase8_q16_hybrid/R_q16_v16_trace_m332.txt,65317ce58a5b7354bd186915d494b13c5fb7cd4fea4bd42d4fb4cfd47ae74e28,nein
 16,16,M(R) Baer-Gitter v3,334,data/phase8_baer_v3/R_q16_v16_baer3_m334.txt,d1a5a78b48825e470bfcdfd627f13ee0876dbf2d6ddf166a9fd8f6005d728367,nein
 16,16,M(R) Baer-Gitter v2,336,data/phase8_baer_v2/R_q16_v16_r2_m336.txt,9fdcbf4b395ec899f186adcf2f2a8814984baf08f9aff262799a913ffb60289d,nein
 16,16,M(R) Baer-Gitter v1,352,data/phase8_baer/R_q16_v16_baer_m352.txt,243450beb23113f597edc4e4999aa28ab0d875c6586260e8853998e375e5b5c7,nein
@@ -92,7 +95,8 @@ q,v,Bauart,m,Datei,sha256,bester_Stand
 25,24,M(R) Baer-Gitter v1,800,data/phase8_baer/R_q25_v24_baer_m800.txt,4a080948059837be4e66fa4f001b8ff9edb4a712cfb9d3a1fd97fc3c312842d1,nein
 25,24,"M(R) Baer-Gitter v1, Nachbau",800,data/phase8_baer_repro/R_q25_v24.txt,4a080948059837be4e66fa4f001b8ff9edb4a712cfb9d3a1fd97fc3c312842d1,nein
 25,24,"M(R) Regel-Liste, Nachbau aus Beschreibung",863,data/phase8_repro/R_q25_v24_j1_n10_m863.txt,2003eb4344b62b6ef841f607e1343b3478ce6082ec0f4ec325c11e74b0243374,nein
-25,25,M(R) Baer-Gitter v3,791,data/phase8_baer_v3/R_q25_v25_baer3_m791.txt,0ea8edaad1af335725b885c69f013a7a57a562413abfe2102a7f2bd45e2449eb,ja
+25,25,"M(R) lineare Liste (F_s-linear, F_q^x-skaliert)",745,data/phase8_linear2d/R_q25_lin_m745.txt,b1ce2f28058c7285c0459967fc404f1f5cf3aee41753021498f59662ab2f4431,ja
+25,25,M(R) Baer-Gitter v3,791,data/phase8_baer_v3/R_q25_v25_baer3_m791.txt,0ea8edaad1af335725b885c69f013a7a57a562413abfe2102a7f2bd45e2449eb,nein
 25,25,M(R) Baer-Gitter v2,795,data/phase8_baer_v2/R_q25_v25_r2_m795.txt,b20ac7f8d6b2572fba000846bcc495128d886631ab50544e9c350c3a2ee1ff18,nein
 25,25,M(R) Baer-Gitter v1,825,data/phase8_baer/R_q25_v25_baer_m825.txt,e2481696f27601479e1cf23e7fb5dd63728a61a9cb0a437571b372e60b56855e,nein
 25,25,"M(R) Baer-Gitter v1, Nachbau",825,data/phase8_baer_repro/R_q25_v25.txt,e2481696f27601479e1cf23e7fb5dd63728a61a9cb0a437571b372e60b56855e,nein
