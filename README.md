@@ -2,6 +2,10 @@
 
 Arbeitsrepo von Justus Jeserigk. Verbindliche Regeln: [`RULES.md`](RULES.md) (Verifikation, Branches, Meldung nach außen) und [`AGENTS.md`](AGENTS.md). Laufender Stand: [`STATUS.md`](STATUS.md), Laufprotokoll: [`docs/RUN_LOG.md`](docs/RUN_LOG.md), Satzregister: [`docs/THEOREMS.md`](docs/THEOREMS.md), Literaturregister: [`docs/LITERATURE.md`](docs/LITERATURE.md), Listenregister: [`data/INDEX.csv`](data/INDEX.csv).
 
+| Mitwirkende | Rolle |
+|---|---|
+| Codex | Theorie zu `M_3`, Beweis und Gegenbeispiel für [SOL-3, Ansatz 2](docs/extern/M3_UNTERGRENZE_codex.md). |
+
 ## 1. Worum es geht
 
 Ein Covering Array `CA(N; t, k, v)` ist eine `N × k`-Matrix über `{0, …, v-1}`, in der für jede Wahl von `t` Spalten jedes der `v^t` Tupel mindestens einmal vorkommt. `CAN(t, k, v)` ist das kleinste solche `N`.
