@@ -8,7 +8,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Ziele
 
-1. Phase 8: 30 Zellen gemergt. Rest: 38 Zellen `t = 5, 6` unter jedem gelesenen Wert ([`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md)); 8 reine Fusionsableitungen (nicht einzureichen), 8 über dem Teillauf-Budget (zurückgestellt), 22 Kandidaten. **Pilot mit einer Zelle in Arbeit (01.12.):** `CA(1359872; 5, 18, 16)` über `external.csv`, Ablage als GitHub-Release in diesem Repo (bei ca-tools ohne Präzedenzfall). Meldung nur mit Freigabe und Checkliste 2a–2e. Duplikat-Korrektur geparkt.
+1. Phase 8: 30 Zellen gemergt. Rest: 38 Zellen `t = 5, 6` unter jedem gelesenen Wert ([`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md)); 8 reine Fusionsableitungen (nicht einzureichen), 8 über dem Teillauf-Budget (zurückgestellt), 22 Kandidaten. **Pilot mit einer Zelle, `CA(1359872; 5, 18, 16)`, vorbereitet (01.12., [`P8_PILOT`](docs/p8rest/P8_PILOT.md)):** 2a an `ca-tools` neu, drei Prüfer POS/NEG (`verify_independent` geteilt), Ordner `jeserigk-qplus2-t5-2026-12` (`external.csv`) auf Fork-Branch `claude/p8-pilot`. **Offen: Release `p8-pilot-2026-12` (Upload durch Justus; diese Sitzungen dürfen keine Releases anlegen), danach `scripts/p8pilot/check_release.sh`.** Meldung nur mit Freigabe und [Checkliste](docs/p8rest/CHECKLISTE_P8_PILOT.md) 2a–2e. Duplikat-Korrektur geparkt.
 2. Phase 9B (CPHF `t = 6`): **eingestellt** 30.11. wegen Bai2026d Tab. 3 (ANSAETZE: `CPHF-T6`).
 3. `M_3(R_3)`, `k = q + 3`: **Paket A bei ca-tools gemergt (01.12., PR #142, Prüflauf 13/13):** 12 `M_3`-Zellen und `CA(7056; 4, 11, 8)`. Offen: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; Lemmata `P1`–`P11`.
 4. Theorie: [`docs/THEOREMS.md`](docs/THEOREMS.md) §0, [`docs/RICHTUNGSMENGEN.md`](docs/RICHTUNGSMENGEN.md), offene Fragen in [`docs/FELD.md`](docs/FELD.md). In Arbeit bei Codex (noch kein PR): Untergrenze `(7/4) q^3` für `M_3` (`SOL-3`); Zwischenstand „Gegenbeispiel“ ungeprüft.
@@ -30,10 +30,8 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 ## Offene Entscheidungen für Justus
 
 - Nach dem Pilot: Paket B und die übrigen 21 Kandidaten einreichen, über welche Ablage?
-- Geltungsbereich des Liftsatzes: `README.md` nennt `t <= q + 2`, `docs/RICHTUNGSMENGEN.md` setzt `t <= q` voraus.
 - `main` auf „nur über Pull Requests“ stellen (seit 01.12. arbeitet auch Codex am Repo)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Sitjar-Zeile für Paket 1 beim Maintainer nachtragen?
 
 ## Verweise
 
