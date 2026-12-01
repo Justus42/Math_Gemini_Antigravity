@@ -25,7 +25,7 @@ Ein Kandidat gilt **nur dann** als gültiges Covering Array `CA(N; t, k, v)`, we
 1. **Verifier 1 (offizieller C-Verifier):**
    `./verifiers/ca_verify <array_file> <t> <v>` mit **Exit-Code 0** abschließt.
 2. **Verifier 2 (unabhängiger Python-Verifier):**
-   `python3 verifiers/verify_independent.py <array_file> <t> <v> --expected-n <N> --expected-k <k>` mit **Exit-Code 0** abschließt.
+   `python3 verifiers/verify_independent.py <array_file> <t> <v> -n <N> -k <k>` mit **Exit-Code 0** abschließt.
 3. **Dokumentation unter `results/`:**
    Jeder verifizierte Kandidat wird zusammen mit folgenden Artefakten abgelegt:
    - die kanonische Array-Datei (`CA_<N>_<t>_<k>_<v>.txt`),
