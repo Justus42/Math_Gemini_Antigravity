@@ -3,8 +3,6 @@ Email: j.jeserigk.dev@outlook.de
 Affiliation: Independent researcher
 ORCID: 
 
-<!-- ENTWURF. Am Tag der Einreichung: Tabellen-Commit und Spalte "Table N" neu (Checkliste 2a). -->
-
 ### Summary
 
 This pull request submits 13 covering arrays (77,998,308 bytes in total, each file at most 50 MiB), all smaller than the table of `chrispbsmolen/ca-tools` at commit `cdd9d91963f9f8829518b53d820b9833dc20f7a8` (smallest `N` at the same `t` and `v` and any `k' >= k`):
@@ -26,6 +24,9 @@ This pull request submits 13 covering arrays (77,998,308 bytes in total, each fi
 | `(4, 11, 8)` | `7056` | `7680` | `624` | Bai's two-new-columns construction (polychrome-bai2026, Thm. 6.2), post-optimized |
 
 ### Notes
+
+- Checked today (2026-12-01) against the table at `cdd9d91` and the open pull requests (#132, #136, #138–#141): none has a smaller or equal value at any of the 13 cells.
+- Every array was checked exhaustively over all `t`-sets of columns by three programs (`ca_verify`, a separate Python verifier, a separate C counter), each with a negative control; all 13 files were regenerated today from the pinned commit and match their recorded SHA-256.
 
 - `HOW.md` describes both constructions. The twelve coset-lift arrays are claimed as individual arrays, each checked exhaustively by three programs; no general theorem is claimed.
 - `builds_on` of the coset-lift rows uses `new` with a link to the method note at a fixed commit of our repository.
