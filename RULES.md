@@ -94,3 +94,4 @@ Der Schlussbericht eines Auftrags endet mit einem kompakten `HANDOVER`-Codeblock
 - Vor jedem neuen Auftrag [`docs/ANSAETZE.md`](docs/ANSAETZE.md) lesen.
 - Ein PR, der einen Ansatz beginnt, parkt oder beendet, ändert dessen Zeile in `docs/ANSAETZE.md` im selben PR.
 - Ein PR, der eine neue Aussage einführt oder ihre Belegart ändert, ändert ihre Zeile in [`docs/THEOREMS.md`](docs/THEOREMS.md) im selben PR.
+- Erledigte Zeilen wandern nach [`docs/history/ANSAETZE_erledigt.md`](docs/history/ANSAETZE_erledigt.md); im Register bleibt nur die ID in der Liste „Erledigt“.

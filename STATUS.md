@@ -10,7 +10,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 1. Phase 8: 30 Zellen gemergt. Rest: 38 Zellen `t = 5, 6` unter jedem gelesenen Wert ([`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md)); davon 8 reine Fusionsableitungen (nicht einzureichen), 8 über dem Teillauf-Budget (zurückgestellt), 22 Kandidaten. **Pilot beschlossen (Justus, 30.11.):** die 5 Zellen unter 100 MiB über `external.csv`, Ablage als GitHub-Release in diesem Repo, Ausnahme für große Arrays in `RULES.md` §3. **Start 1.12., zuerst Lagebestimmung** bei ca-tools seit `4f06702` (Konkurrenz, neue Vorgaben des Maintainers, Erfahrungen mit dem Weg). Die Meldung selbst braucht weiter Freigabe und Checkliste 2a–2e. Duplikat-Korrektur wartet auf Freigabe.
 2. Phase 9B (CPHF `t = 6`): **eingestellt** 30.11. wegen Bai2026d Tab. 3 (ANSAETZE: `CPHF-T6`).
-3. `M_3(R_3)`, `k = q + 3`: 13 Zellen dual-verifiziert, nicht eingereicht; offene Lemmata `P1`–`P11` (ANSAETZE: `M3`).
+3. `M_3(R_3)`, `k = q + 3`: Paket A vorbereitet (13 Arrays, 74,38 MiB, 13/13 dual-verifiziert, 01.12.), 2d erledigt; wartet auf Freigabe und Checkliste 2b, 2e ([`CHECKLISTE_PAKET_A`](docs/m3einreichung/CHECKLISTE_PAKET_A.md)); offene Lemmata `P1`–`P11` (ANSAETZE: `M3`).
 4. Theorie `M(R)`: Stand in [`docs/THEOREMS.md`](docs/THEOREMS.md) §0; offene Fragen in [`docs/FELD.md`](docs/FELD.md).
 
 ## Gates
