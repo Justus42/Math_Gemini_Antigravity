@@ -56,6 +56,18 @@ Erzeugung 9 s (+ Liste < 1 s). Prüfläufe: `ca_verify` 1117 s, `zaehler` 191 s,
 - `CA(1359872; 5, 18, 16)`: SHA-256 gleich Protokoll; `ca_verify` POS 0 / NEG 1; `verify_independent` POS 0 in zwei Teilen über alle Mengen (Teilung mit Brückentest belegt), NEG 1 auf einem Viertel; `zaehler.c` POS 0 / NEG 1. Nach `RULES.md` §3 „Große Arrays“ reicht `ca_verify` plus fremder Prüfer (`ca_count`, hier nicht gelaufen); die Prüfung hier ist eine andere Kombination (zwei eigene Prüfer, einer davon in Teilen), `ca_count` folgt bei ca-tools in der Nachprüfung auf `main`.
 - Ablage (Release `p8-pilot-2026-12`) und Wieder-Herunterladen ohne Anmeldung: erledigt, kanonischer SHA-256 gleich.
 
+## Nachtrag 01.12.2026, 18:47 MEZ: Checkliste abgeschlossen, Meldung freigegeben
+
+2a an `ca-tools @ 12d1ecc` (Fable: `1419855` unverändert; hier nachgerechnet, [`zellen_12d1ecc.csv`](zellen_12d1ecc.csv), kein Minimum geändert). 2b durch Justus. 2c mit Verweis auf `P8_REST_VORPRUEFUNG` und `LAGE`; offen: Bais zweite Arbeit und Colbourn–Lanus nicht im Volltext. Fork-Branch neu auf `12d1ecc`: `5ef6752be6c8b9fb1fd6368387b4b292466e464a`; `check_submission.py` ohne Fehler. Freigabe Justus für die Meldung. [Checkliste](CHECKLISTE_P8_PILOT.md).
+
+## Nachtrag 01.12.2026, abends: gemeldet als ca-tools #145
+
+Gemeldet von Justus: [`chrispbsmolen/ca-tools#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) (offen; Weg `external.csv`, Release `p8-pilot-2026-12`; wartet auf das Label `method-confirmed`). Angabe aus der Übergabe vom 01.12., 20:00; PR-Seite in dieser Sitzung nicht gelesen. Justus hat dort einen Kommentar zur kleineren Liste `m = 316` hinterlassen (Ersatz `CA(1294336; 5, 18, 16)`, eigener PR); bis zum Prüfbericht keine weitere Meldung dieser Bauart (`RULES.md`, „Meldung nach außen“ Nr. 7).
+
 ## Nachtrag 01.12.2026, 21:50 MEZ: `new` gestrichen
 
 In #145 will der Maintainer `new` aus `builds_on` gestrichen haben (gleiche Methode wie `jeserigk-ckrs-coset-2026-11`, dort ohne Neuheitsanspruch); Justus hat zugestimmt und den Ersatz `m = 316` angekündigt. Beide Fassungen liegen bereit, jeweils ohne `new` und lokal mit `check_submission.py` „No flags“: nur `builds_on` geändert ([`submission_prep/jeserigk-qplus2-t5-2026-12/`](submission_prep/jeserigk-qplus2-t5-2026-12/)) oder Ersatz ([`submission_prep/ersatz_lin316/…`](submission_prep/ersatz_lin316/jeserigk-qplus2-t5-2026-12/), [`P8_ERSATZ_LIN316`](P8_ERSATZ_LIN316.md)). Fork-Branch `claude/p8-pilot` unverändert, bis der Maintainer sagt, welche er will.
+
+## Nachtrag 01.12.2026, 22:45 MEZ: Ersatz in #145
+
+Maintainer: auf die kürzere Fassung warten, zusammen mit der `builds_on`-Änderung pushen. Erledigt: Fork-Branch `claude/p8-pilot` @ `f7cba32` (Ersatz `CA(1294336; 5, 18, 16)`, ohne `new`), Release `p8-pilot-lin316-2026-12` (Justus). Einzelheiten: [`P8_ERSATZ_LIN316`](P8_ERSATZ_LIN316.md) §5. Der Release `p8-pilot-2026-12` (`m = 332`) bleibt stehen.

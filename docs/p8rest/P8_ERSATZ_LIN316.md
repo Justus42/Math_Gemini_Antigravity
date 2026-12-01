@@ -1,6 +1,6 @@
 # P8-ERSATZ-LIN316: `CA(1294336; 5, 18, 16)` aus der linearen Liste (`docs/p8rest/P8_ERSATZ_LIN316.md`)
 
-- **Datum/Phase:** 01.12.2026, Phase-8-Rest, Ersatz für den Pilot (ca-tools #145, `m = 332`). Lauf-ID `P8-ERSATZ-LIN316`. Claude (Opus), Branch `claude/p8-ersatz-lin316` auf `claude/lin2d-register` (#105, darin #103). Nichts nach außen; **nicht einreichen vor Antwort des Maintainers auf Justus' Kommentar in #145**.
+- **Datum/Phase:** 01.12.2026, Phase-8-Rest, Ersatz für den Pilot (ca-tools #145, `m = 332`); **seit 22:45 MEZ in #145 (§5).** Lauf-ID `P8-ERSATZ-LIN316`. Claude (Opus), Branch `claude/p8-ersatz-lin316` auf `claude/lin2d-register` (#105, darin #103). Nichts nach außen; **nicht einreichen vor Antwort des Maintainers auf Justus' Kommentar in #145**.
 - **Zielzelle:** `CA(1294336; 5, 18, 16)`, Lift `L_5(R)` der Liste [`R_q16_lin_m316.txt`](../../data/phase8_linear2d/R_q16_lin_m316.txt) (`N = 316 · 16^3`), 55.345.152 B (**52,78 MiB**). Tabelle `1419855` (Bush `GF(17)`, `ca-tools @ 460daa0`), Abstand 8,84 %; Pilot war 4,22 %. Vorprüfung: [`LIN2D_VORPRUEFUNG`](LIN2D_VORPRUEFUNG.md).
 - **Modus:** keine Suche. Liste neu erzeugt, Lift, drei Prüfprogramme mit Negativkontrolle, Zip und Einreichungstexte vorbereitet.
 - **Hardware:** Intel Xeon @ 2,10 GHz, 2 vCPU, 7 GB RAM, Python 3.13.18. Seed: keiner.
@@ -41,3 +41,11 @@ Erzeugen < 10 s. Prüfungen 19:01–20:45 UTC (1 h 44 min Wandzeit, ≈ 14.900 s
 ## Belegart
 
 `ca_verify` POS 0 / NEG 1; `zaehler.c` POS 0 / NEG 1; `verify_independent` POS 0 in 6 Teilen über alle 8568 Mengen, NEG 1 auf einem Achtel. SHA-256 reproduziert.
+
+## 5. Meldung (Nachtrag 01.12.2026, 22:45 MEZ)
+
+- Maintainer in #145: auf die kürzere Fassung warten, zusammen mit der `builds_on`-Änderung pushen. Justus hatte den Ersatz angekündigt.
+- 2a erneut: `ca-tools @ 26d8de811e29504801aa681c966da59b19d35be5` (Merge #147): `(5, 18, 16)` weiter `1419855`, Abstand 8,84 %, unter jedem gelesenen Wert. Commit in `HOW.md` und `external.csv` eingetragen.
+- Release `p8-pilot-lin316-2026-12` (Justus, Ziel `main`, kein Entwurf), ein Anhang `CA_1294336_5_18_16.zip`, 13.877.339 B. [`check_release_lin316.sh`](../../scripts/p8pilot/check_release_lin316.sh) ohne Token mit `external_array.download` und `canonicalize_stream` von `ca-tools @ 26d8de8`: **N = 1294336, k = 18, SHA-256 `fdccb49f…3118` gleich, Exit 0 (27,4 s).**
+- `check_submission.py --credit-offline` am Ordner: „No flags“.
+- Fork-Branch `Justus42/ca-tools:claude/p8-pilot`: **`f7cba32`** (ersetzt `external.csv` und `HOW.md` im Ordner `jeserigk-qplus2-t5-2026-12`, ohne `new`), normaler Push auf `5ef6752`. #145 zeigt damit den Ersatz. Bis zum Prüfbericht keine weitere Meldung dieser Bauart.
