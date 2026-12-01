@@ -3,8 +3,6 @@ Email: j.jeserigk.dev@outlook.de
 Affiliation: Independent researcher
 ORCID: 
 
-<!-- Freigegeben von Justus am 01.12.2026; Checkliste 2a-2e abgeschlossen (docs/p8rest/CHECKLISTE_P8_PILOT.md). -->
-
 ### Summary
 
 This pull request names one covering array in `external.csv`, `CA(1359872; 5, 18, 16)`, smaller than the table of `chrispbsmolen/ca-tools` at commit `12d1ecc4bc0bb6deabc7dfe62bf8945f67c4caaf` (`table/ca_frame.csv`: `1419855` at `(5, 18, 16)`, difference `59983`).
@@ -16,5 +14,5 @@ The array is 58,195,968 bytes as text (55.50 MiB), above the 50 MiB limit per fi
 
 - Construction: the coset lift of our merged submission `jeserigk-phase8-pkg3-2026-11` (refinement of CKRS Lemma 3.3 over the Bush OA in `GF(16)`), with the deterministic trace-Baer hybrid representative list `m = 332` for `v = 16`, `t = 5`. No search.
 - `builds_on`: `oa-bush1952;fuse-ckrs2010;polychrome-bai2026;pgl-s2026;new <link>`. The `new` link points to the description of the method (sufficient condition on the representative table) at a fixed commit, not to a run log. `tools/method_review.py` run locally gave no hint of a known method; we understand that the claim waits for the label `method-confirmed`.
-- Checked exhaustively before submission with `ca_verify`, the separate Python verifier `verify_independent.py` and the C counter `zaehler.c`, each with a failing negative control (last row deleted).
+- Checked exhaustively before submission with `ca_verify`, the separate Python verifier `verify_independent.py` (run in two halves of the column sets because of its run time) and the C counter `zaehler.c`. Negative controls (last row deleted) fail for all three; for `verify_independent.py` on one quarter of the column sets.
 - AI tools were used (Gemini, Claude, Antigravity); `HOW.md` says so.
