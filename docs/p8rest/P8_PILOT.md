@@ -55,3 +55,7 @@ Erzeugung 9 s (+ Liste < 1 s). Prüfläufe: `ca_verify` 1117 s, `zaehler` 191 s,
 
 - `CA(1359872; 5, 18, 16)`: SHA-256 gleich Protokoll; `ca_verify` POS 0 / NEG 1; `verify_independent` POS 0 in zwei Teilen über alle Mengen (Teilung mit Brückentest belegt), NEG 1 auf einem Viertel; `zaehler.c` POS 0 / NEG 1. Nach `RULES.md` §3 „Große Arrays“ reicht `ca_verify` plus fremder Prüfer (`ca_count`, hier nicht gelaufen); die Prüfung hier ist eine andere Kombination (zwei eigene Prüfer, einer davon in Teilen), `ca_count` folgt bei ca-tools in der Nachprüfung auf `main`.
 - Ablage (Release `p8-pilot-2026-12`) und Wieder-Herunterladen ohne Anmeldung: erledigt, kanonischer SHA-256 gleich.
+
+## Nachtrag 01.12.2026, 21:50 MEZ: `new` gestrichen
+
+In #145 will der Maintainer `new` aus `builds_on` gestrichen haben (gleiche Methode wie `jeserigk-ckrs-coset-2026-11`, dort ohne Neuheitsanspruch); Justus hat zugestimmt und den Ersatz `m = 316` angekündigt. Beide Fassungen liegen bereit, jeweils ohne `new` und lokal mit `check_submission.py` „No flags“: nur `builds_on` geändert ([`submission_prep/jeserigk-qplus2-t5-2026-12/`](submission_prep/jeserigk-qplus2-t5-2026-12/)) oder Ersatz ([`submission_prep/ersatz_lin316/…`](submission_prep/ersatz_lin316/jeserigk-qplus2-t5-2026-12/), [`P8_ERSATZ_LIN316`](P8_ERSATZ_LIN316.md)). Fork-Branch `claude/p8-pilot` unverändert, bis der Maintainer sagt, welche er will.

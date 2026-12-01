@@ -15,6 +15,6 @@ The array is 58,195,968 bytes as text (55.50 MiB), above the 50 MiB limit per fi
 ### Notes
 
 - Construction: the coset lift of our merged submission `jeserigk-phase8-pkg3-2026-11` (refinement of CKRS Lemma 3.3 over the Bush OA in `GF(16)`), with the deterministic trace-Baer hybrid representative list `m = 332` for `v = 16`, `t = 5`. No search.
-- `builds_on`: `oa-bush1952;fuse-ckrs2010;polychrome-bai2026;pgl-s2026;new <link>`. The `new` link points to the description of the method (sufficient condition on the representative table) at a fixed commit, not to a run log. `tools/method_review.py` run locally gave no hint of a known method; we understand that the claim waits for the label `method-confirmed`.
+- `builds_on`: `oa-bush1952;fuse-ckrs2010;polychrome-bai2026;pgl-s2026` (changed on request of the maintainer: no `new` entry; the method is the one of `jeserigk-ckrs-coset-2026-11`, without a novelty claim).
 - Checked exhaustively before submission with `ca_verify`, the separate Python verifier `verify_independent.py` and the C counter `zaehler.c`, each with a failing negative control (last row deleted).
 - AI tools were used (Gemini, Claude, Antigravity); `HOW.md` says so.
