@@ -89,3 +89,20 @@ $$
 $$
 
 Für festes $a\ge2$ wächst die rechte Seite mit $b$ um $qa-(q+2)>0$ je Schritt. Bei $b=a$ wächst sie beim Übergang von $a$ zu $a+1$ um $2qa-2(q+2)>0$. Ihr Minimum liegt somit bei $a=b=2$ und beträgt $2q^2+2q-8\ge2q^2$. Dies widerspricht $E<q^2$. Für $q=13$ liefert §1 die Voraussetzung und damit $13^3+13^2=2366$. $\square$
+
+## Nachtrag Gegenleser (Claude Fable, 01.12.2026)
+
+Gelesen: §1 bis §5 vollständig, jede Zeile der Tabelle in §2 gegen die Bedingungen aus [`RICHTUNGSMENGEN.md`](../RICHTUNGSMENGEN.md) §1 gehalten. Keine Rechnung, kein Programm.
+
+- **§1 trägt.** Auch die Zerlegung `u^2 + uv + v^2 = (u - 3v)(u - 9v)` über `F_13` stimmt.
+- **§2 und §3 tragen.** Die vier Projektionen sind genau die Bedingungen Typ 0 bis 3 im Modus `full-bg3`: Typ 1 verlangt, dass `(x - vz, y - wz, l_i)` alle Werte annimmt (Geraden mit Richtung `(v, w, 1)`), Typ 2 dasselbe für `(x + alpha y + beta z, l_i, l_j)` (Nebenklassen der Ebenen mit Normale `(1, alpha, beta)`). Das Dimensionsargument `13 + 6 - 18 = 1` und die Größe `|R| < s/(s-1) · q^3` sind richtig. Der Exponent 6 ist erzwungen: Ein Label hat `1 + e/2 + e/3` Koordinaten, und das ist nur für `e = 6` gleich `e`.
+- **§5 trägt.** Die Ungleichung `2E >= (2q - a - b)(q + 2) + q a (b - 1)` und ihr Minimum bei `a = b = 2` habe ich nachgerechnet. Also `m(13) >= 2366`; unsere Liste hat 4026.
+- **§4** ist Erläuterung, kein eigener Satz.
+
+Einordnung (Fable):
+
+1. Für die Tabelle ändert sich nichts: Der kleinste Körper der Familie ist `q = 3^6 = 729`, ca-tools führt `v <= 25`. Die am 01.12. eingereichten Arrays (`q = 7..13`) sind nicht betroffen.
+2. **Überschlag, ungeprüft:** Das Schema „`K`-Unterraum `U` der Dimension `2e + 1`, alle Projektionen injektiv“ kann für `e = 2` und `e = 3` nicht gelingen. Aus den Injektivitäten folgt `dim (U ∩ {z = 0}) >= (3e + 4)/2`, zugleich muss sie `<= 2e` sein; das verlangt `e >= 4`. Für `q = 9, 16, 25` (über dem Quadratkörper) und `q = 8, 27` liefert dieses Schema also keine Liste. Der kleinste Kandidat wäre `q = 3^4 = 81`.
+3. Die Listen sind `F_s`-lineare Mengen in `PG(5, q)`. Das ist dieselbe Art Objekt wie die Rédei- und Baer-Klassen bei `k = q + 2`, eine Stufe höher.
+4. Offen bleibt der Fall ohne Teilkörper: Für Primzahlen `p` ist nur `p^3 + p^2 <= m(p)` bekannt, gegen rund `1,83 p^3` bei `p = 13`.
+
