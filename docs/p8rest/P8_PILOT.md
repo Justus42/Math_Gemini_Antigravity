@@ -55,3 +55,7 @@ Erzeugung 9 s (+ Liste < 1 s). Prüfläufe: `ca_verify` 1117 s, `zaehler` 191 s,
 
 - `CA(1359872; 5, 18, 16)`: SHA-256 gleich Protokoll; `ca_verify` POS 0 / NEG 1; `verify_independent` POS 0 in zwei Teilen über alle Mengen (Teilung mit Brückentest belegt), NEG 1 auf einem Viertel; `zaehler.c` POS 0 / NEG 1. Nach `RULES.md` §3 „Große Arrays“ reicht `ca_verify` plus fremder Prüfer (`ca_count`, hier nicht gelaufen); die Prüfung hier ist eine andere Kombination (zwei eigene Prüfer, einer davon in Teilen), `ca_count` folgt bei ca-tools in der Nachprüfung auf `main`.
 - Ablage (Release `p8-pilot-2026-12`) und Wieder-Herunterladen ohne Anmeldung: erledigt, kanonischer SHA-256 gleich.
+
+## Nachtrag 01.12.2026, 18:47 MEZ: Checkliste abgeschlossen, Meldung freigegeben
+
+2a an `ca-tools @ 12d1ecc` (Fable: `1419855` unverändert; hier nachgerechnet, [`zellen_12d1ecc.csv`](zellen_12d1ecc.csv), kein Minimum geändert). 2b durch Justus. 2c mit Verweis auf `P8_REST_VORPRUEFUNG` und `LAGE`; offen: Bais zweite Arbeit und Colbourn–Lanus nicht im Volltext. Fork-Branch neu auf `12d1ecc`: `5ef6752be6c8b9fb1fd6368387b4b292466e464a`; `check_submission.py` ohne Fehler. Freigabe Justus für die Meldung. [Checkliste](CHECKLISTE_P8_PILOT.md).

@@ -2,7 +2,7 @@ Construction: Refinement of a construction of Colbourn, Keri, Rivas Soriano, and
 
 The representative list `R` (`m = 332`) is the trace-Baer hybrid over `GF(16)` (`F = 4`), the `v = 16` member of the deterministic generator that also gave `CA(80640; 4, 18, 15)` in `jeserigk-phase8-pkg3-2026-11`: each symbol class of `a` and `b` is a blocking set of the `16` non-horizontal directions of `AG(2, 16)`, built from `GF(16)` trace blocking sets and Baer subplanes. No search was used for this list.
 
-This submission holds one array, `CA(1359872; 5, 18, 16)`, smaller than the table at commit `5b033514c40862e9c13f50920c1d2e1327c23df5` (2026-12-01, `ca_frame.csv`: `1419855`). The file is 58,195,968 bytes (55.50 MiB) as text, above the 50 MiB limit per file, so it is named in `external.csv` and kept as an attachment of a GitHub release of our repository. No claim of priority or improved asymptotics for `CAN(t, q + 2, q)` is made; the statement applies to this one cell.
+This submission holds one array, `CA(1359872; 5, 18, 16)`, smaller than the table at commit `12d1ecc4bc0bb6deabc7dfe62bf8945f67c4caaf` (2026-12-01, `ca_frame.csv`: `1419855`). The file is 58,195,968 bytes (55.50 MiB) as text, above the 50 MiB limit per file, so it is named in `external.csv` and kept as an attachment of a GitHub release of our repository. No claim of priority or improved asymptotics for `CAN(t, q + 2, q)` is made; the statement applies to this one cell.
 
 Built from: nothing as starting arrays or ingredients (built from scratch over `GF(16)`; no table arrays used). Published foundations:
 - Bush (1952, `oa-bush1952`): orthogonal arrays `OA(q^t; t, q + 1, q)` by polynomial evaluation over `GF(q)`.
