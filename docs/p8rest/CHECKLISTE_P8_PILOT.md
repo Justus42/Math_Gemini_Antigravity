@@ -10,8 +10,8 @@ Stand 01.12.2026 (Vorbereitung). Eine Zelle, `CA(1359872; 5, 18, 16)`, Weg `exte
 | 2d drittes Programm | **erledigt 01.12.:** `zaehler.c` POS `rc=0`, NEG `rc=1` | — |
 | 2e Neu-Erzeugen | **heute:** Liste und Array neu erzeugt, SHA-256 gleich; `ca_verify` POS/NEG, `verify_independent` POS in 2 Teilen, NEG auf einem Viertel ([`P8_PILOT`](P8_PILOT.md) §2) | wiederholen (Pflicht am Tag) |
 | §3 Große Arrays | Liste `R` mit `phase7_lift.py --check-m` 0 Lücken; volles Array mit `ca_verify`, `verify_independent` und `zaehler.c` (strenger als §3 Nr. 3, `ca_count` nicht gelaufen) | Vermerk: exakt in Teilläufen bei ca-tools (Schätzung `1 × 1,5 h`, 4 Threads) |
-| Ablage | **offen:** Release nicht angelegt (Sitzung darf keine Releases anlegen, HTTP 403); Upload durch Justus | — |
-| Schritt 4 Weiterleitung | **offen:** `scripts/p8pilot/check_release.sh` nach dem Upload; Ersatzprobe am fremden Release bestanden | — |
+| Ablage | **erledigt 01.12.:** Release `p8-pilot-2026-12` (Upload Justus, Tag auf `d6aeb4c`) | — |
+| Schritt 4 Weiterleitung | **erledigt 01.12.:** `check_release.sh` ohne Token, SHA-256 der kanonischen Form gleich | am Tag wiederholen |
 | Regel 3 Dominanz | keine eigene Datei mit `N <= 1359872` bei `k >= 18`, `v >= 16`, `t = 5` (Zellliste) | neu prüfen |
 | Regel 5 KI | `AI tools used: yes` in `HOW.md` | — |
 | Regel 7 | eigene Bauart „Lift `q + 2`“ wie Pakete 1–3 (Prüfberichte dort liegen vor, gemergt); Paket A ist eine andere Bauart (`q + 3`) | — |

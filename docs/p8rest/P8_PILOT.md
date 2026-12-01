@@ -28,15 +28,16 @@
 
 **Abweichung `verify_independent`:** Die Schätzung „≈ 38 min“ aus `P8_KORREKTUR` war zu niedrig; der Verifier braucht hier rund 1,2 s je Spaltenmenge, also gut 2,5 h CPU für alle 8568. Der ungeteilte Lauf wurde deshalb nach 2 h abgebrochen. Danach lief derselbe Verifier in Teilen: `vi_shard.py` importiert `verifiers/verify_independent.py` unverändert, prüft das Format mit dessen `parse_and_validate_array` und lässt dessen `verify_coverage` nur über die Spaltenmengen mit Index `i ≡ s (mod S)` laufen (ersetzt im Modul nur `itertools.combinations` und `math.comb`). Die Teile zerlegen alle Mengen; jeder Teil gibt Anzahl und SHA-256 seiner Indexliste aus (`S = 2`: `e26b78e4…ea03` und `7798a09f…9feb`). **Brückentest** an `results/phase8_korr/CA_17120_3_27_20.txt` (`S = 3`): POS 3 × Exit 0 wie der ungeteilte Verifier; NEG (letzte Zeile gestrichen) 301 + 308 + 302 = 911 fehlende Tupel, gleich dem ungeteilten Lauf (911/2925). Die NEG-Probe am großen Array lief nur als ein Viertel (Teil 0 von 4), weil die volle NEG weitere 2,5 h CPU gebraucht hätte.
 
-## 3. Ablage als GitHub-Release: nicht angelegt
+## 3. Ablage als GitHub-Release
 
 - Zip: `zip -X -9`, Mitglied `CA_1359872_5_18_16.txt` (Zeitstempel 2026-12-01 00:00 UTC), 14.603.695 B, SHA-256 `01ad0e25c4e4dab57624f0ffa1e4454b26f0a5a57f5ba56c16828893ef18a235`.
 - `POST /repos/Justus42/covering-arrays-theory/releases` → **HTTP 403** „Creating, editing, or deleting releases is not permitted for this session type.“ Lesen per REST geht (Admin-Rechte), Anlegen nicht. Zip an Justus übergeben; Upload macht Justus (Tag `p8-pilot-2026-12` auf `d6aeb4c`, Dateiname unverändert).
-- Damit stimmt die `location` in `external.csv` erst nach dem Upload.
+- **Nachtrag 01.12., 18:43 MEZ:** Justus hat den Release angelegt: https://github.com/Justus42/covering-arrays-theory/releases/tag/p8-pilot-2026-12 (Tag auf `d6aeb4c`, kein Entwurf), ein Anhang `CA_1359872_5_18_16.zip`, 14.603.695 B (gleich der übergebenen Zip).
 
-## 4. Wieder-Herunterladen: offen
+## 4. Wieder-Herunterladen
 
-- Erst nach dem Upload: `scripts/p8pilot/check_release.sh PFAD/ca-tools` (ruft `tools/external_array.py --fetch LOCATION SHA256 OUT` von ca-tools ohne Token). Heute vor dem Upload: Exit 1 („download incomplete: 0 of None bytes“), wie erwartet.
+- `scripts/p8pilot/check_release.sh PFAD/ca-tools` mit ca-tools `@ 5b03351`, ohne Token: `external_array.download(LOCATION)` und `canonicalize_stream(…, v = 16)`, dieselben Funktionen, die der Tabellen-Workflow nach dem Merge nutzt. **Ergebnis: N = 1359872, k = 18, SHA-256 `78a54efe…3837` gleich, Exit 0 (28,8 s).** Weiterleitung `github.com` → Asset-Host und Zip-Mitglied damit an unserem Anhang belegt.
+- `--fetch LOCATION SHA256 OUT` taugt dafür nicht: es liest `v` aus `table/EXTERNAL.csv` und bricht ohne Eintrag ab („no EXTERNAL.csv entry“), nachdem der Download schon lief. Vor dem Upload gab derselbe Befehl Exit 1 (404).
 - **Ersatzprobe am fremden Release** (`cli/cli` `v2.0.0`, `gh_2.0.0_windows_amd64.zip`) mit den Funktionen aus `external_array.py @ fa8aacc`: `github.com/…/releases/download/…` leitet per `302` auf **`release-assets.githubusercontent.com`** weiter (nicht in `ALLOWED_HOSTS`; die Liste prüft nur den Host der `location`, Zeile 146). Bereichsabfrage `bytes=0-0` gibt `206` mit `Content-Range`; `fetch_member_sparse` liest ein Zip-Mitglied (`True`). Belegart: Rechnung am fremden Asset, nicht an unserem.
 
 ## 5. Einreichungsordner
@@ -53,4 +54,4 @@ Erzeugung 9 s (+ Liste < 1 s). Prüfläufe: `ca_verify` 1117 s, `zaehler` 191 s,
 ## Belegart
 
 - `CA(1359872; 5, 18, 16)`: SHA-256 gleich Protokoll; `ca_verify` POS 0 / NEG 1; `verify_independent` POS 0 in zwei Teilen über alle Mengen (Teilung mit Brückentest belegt), NEG 1 auf einem Viertel; `zaehler.c` POS 0 / NEG 1. Nach `RULES.md` §3 „Große Arrays“ reicht `ca_verify` plus fremder Prüfer (`ca_count`, hier nicht gelaufen); die Prüfung hier ist eine andere Kombination (zwei eigene Prüfer, einer davon in Teilen), `ca_count` folgt bei ca-tools in der Nachprüfung auf `main`.
-- Ablage und Wieder-Herunterladen: **nicht erledigt** (Release fehlt).
+- Ablage (Release `p8-pilot-2026-12`) und Wieder-Herunterladen ohne Anmeldung: erledigt, kanonischer SHA-256 gleich.

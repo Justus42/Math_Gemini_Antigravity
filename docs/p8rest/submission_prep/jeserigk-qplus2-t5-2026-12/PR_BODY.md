@@ -10,7 +10,7 @@ ORCID:
 This pull request names one covering array in `external.csv`, `CA(1359872; 5, 18, 16)`, smaller than the table of `chrispbsmolen/ca-tools` at commit `5b033514c40862e9c13f50920c1d2e1327c23df5` (`table/ca_frame.csv`: `1419855` at `(5, 18, 16)`, difference `59983`).
 
 The array is 58,195,968 bytes as text (55.50 MiB), above the 50 MiB limit per file, so it is kept as the attachment of a GitHub release of our repository:
-`https://github.com/Justus42/covering-arrays-theory/releases/download/p8-pilot-2026-12/CA_1359872_5_18_16.zip::CA_1359872_5_18_16.txt`, SHA-256 of the canonical form `78a54efeca901232b8147c79d7ac0cac65e2ff7d1ed7d003e31d23443fd03837`. As far as we can see, this is the first `external.csv` submission with a GitHub release instead of Zenodo. <!-- OFFEN bis zum Upload (Schritt 4): Satz erst einsetzen, wenn --fetch den Hash bestaetigt hat: The attachment was fetched again without login with `python3 tools/external_array.py --fetch LOCATION SHA256 OUT` and gave the same hash. -->
+`https://github.com/Justus42/covering-arrays-theory/releases/download/p8-pilot-2026-12/CA_1359872_5_18_16.zip::CA_1359872_5_18_16.txt`, SHA-256 of the canonical form `78a54efeca901232b8147c79d7ac0cac65e2ff7d1ed7d003e31d23443fd03837`. As far as we can see, this is the first `external.csv` submission with a GitHub release instead of Zenodo. The attachment was fetched again without login with `download` and `canonicalize_stream` from `tools/external_array.py` (the path the table workflow takes after the merge) and gave the same hash.
 
 ### Notes
 
