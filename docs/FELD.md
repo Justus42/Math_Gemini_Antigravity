@@ -37,7 +37,7 @@ Spalte „Schwierigkeit / Nutzen“: Einschätzung von Fable (30.11.2026), keine
 
 ## 2. Brücken
 
-Nur „benutzt“ mit Fundstelle. „denkbar“ bleibt leer.
+„benutzt“ nur mit Fundstelle. „denkbar“ sind Vorschläge von GPT 6.2 Sol (30.11.2026, [`openrouter/FELD_RICHTUNG_REVIEW_gpt-6.2-sol.md`](openrouter/FELD_RICHTUNG_REVIEW_gpt-6.2-sol.md) §4): **Spekulation**, nichts davon geprüft.
 
 | Gebiet | Methode | wo im Repo benutzt | Status | Belegart |
 |---|---|---|---|---|
@@ -53,6 +53,10 @@ Nur „benutzt“ mit Fundstelle. „denkbar“ bleibt leer.
 | Logik / SAT | CP-SAT, DRAT, CaDiCaL, Glucose | Phase-7-Listen; Wert `q = 4` ([`phase8/q4_min22/NOTIZ.md`](phase8/q4_min22/NOTIZ.md)) | benutzt | sekundär (THEOREMS, RUN_LOG) |
 | Gruppen | Orbits unter `PGL(2, q)` | PR #88 ([`LITERATURE_CHECK_PGL_CCL.md`](LITERATURE_CHECK_PGL_CCL.md)) | benutzt | sekundär (Kopf) |
 | Perfekte Hashfamilien | CPHF, Hyperebenen-Büschel | Phase 9B ([`phase9/CPHF_T6_EINREICHUNG.md`](phase9/CPHF_T6_EINREICHUNG.md)) | benutzt | sekundär (Kopf) |
+| Algebraische Kombinatorik | Semidefinite Schranken aus dem Hamming-Assoziationsschema für beliebige Arrays nahe `q^t` (zielt auf `BL-CAN`) | — | denkbar | Spekulation (Sol) |
+| Designtheorie | Stärke-3-Schnitte als Laguerre-Ebenen behandeln (zielt auf `BL-OA`) | — | denkbar | Spekulation (Sol) |
+| Additive Kombinatorik | Inverse Sätze für kleine Differenzmengen auf die schweren Mengen in `P11` | — | denkbar | Spekulation (Sol) |
+| Probabilistische Hypergraphentheorie | Fast-Matching per Nibble für `P1`, `P2` | — | denkbar | Spekulation (Sol) |
 
 ## 3. Nutzen außerhalb
 
