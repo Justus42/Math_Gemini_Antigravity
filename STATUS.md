@@ -1,17 +1,17 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-11-30. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Ansätze mit Status und Grund: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-01. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Ansätze mit Status und Grund: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
-Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`). Keine eigenen PRs offen. Prüfweg für große Arrays steht: `external.csv` mit exakten Teilläufen (`ca-tools @ 4f06702`, `submissions/README.md` „Size limits“).
+Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`); am 01.12. [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) Paket A `k = q + 3` (`b735083`, gelesen; Tabelleneintrag steht aus). Keine eigenen PRs offen. Prüfweg für große Arrays steht: `external.csv` mit exakten Teilläufen (`ca-tools @ 4f06702`, `submissions/README.md` „Size limits“).
 
 ## Ziele
 
-1. Phase 8: 30 Zellen gemergt. Rest: 38 Zellen `t = 5, 6` unter jedem gelesenen Wert ([`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md)); davon 8 reine Fusionsableitungen (nicht einzureichen), 8 über dem Teillauf-Budget (zurückgestellt), 22 Kandidaten. **Pilot beschlossen (Justus, 30.11.):** die 5 Zellen unter 100 MiB über `external.csv`, Ablage als GitHub-Release in diesem Repo, Ausnahme für große Arrays in `RULES.md` §3. **Start 1.12., zuerst Lagebestimmung** bei ca-tools seit `4f06702` (Konkurrenz, neue Vorgaben des Maintainers, Erfahrungen mit dem Weg). Die Meldung selbst braucht weiter Freigabe und Checkliste 2a–2e. Duplikat-Korrektur wartet auf Freigabe.
+1. Phase 8: 30 Zellen gemergt. Rest: 38 Zellen `t = 5, 6` unter jedem gelesenen Wert ([`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md)); 8 reine Fusionsableitungen (nicht einzureichen), 8 über dem Teillauf-Budget (zurückgestellt), 22 Kandidaten. **Pilot mit einer Zelle in Arbeit (01.12.):** `CA(1359872; 5, 18, 16)` über `external.csv`, Ablage als GitHub-Release in diesem Repo (bei ca-tools ohne Präzedenzfall). Meldung nur mit Freigabe und Checkliste 2a–2e. Duplikat-Korrektur geparkt.
 2. Phase 9B (CPHF `t = 6`): **eingestellt** 30.11. wegen Bai2026d Tab. 3 (ANSAETZE: `CPHF-T6`).
-3. `M_3(R_3)`, `k = q + 3`: **Paket A eingereicht 01.12.** (13 Arrays inkl. `CA(7056; 4, 11, 8)`, Ordner `jeserigk-qplus3-2026-12`, Fork-Branch `bf71458`, gegen `ca-tools @ cdd9d91`; **ca-tools PR #142**, Prüflauf 13/13 bestanden, Merge offen). Bis zum Prüfbericht keine weitere Meldung dieser Bauart; Paket B später; offene Lemmata `P1`–`P11` (ANSAETZE: `M3`).
-4. Theorie `M(R)`: Stand in [`docs/THEOREMS.md`](docs/THEOREMS.md) §0; offene Fragen in [`docs/FELD.md`](docs/FELD.md).
+3. `M_3(R_3)`, `k = q + 3`: **Paket A bei ca-tools gemergt (01.12., PR #142, Prüflauf 13/13):** 12 `M_3`-Zellen und `CA(7056; 4, 11, 8)`. Offen: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; Lemmata `P1`–`P11`.
+4. Theorie: [`docs/THEOREMS.md`](docs/THEOREMS.md) §0, [`docs/RICHTUNGSMENGEN.md`](docs/RICHTUNGSMENGEN.md), offene Fragen in [`docs/FELD.md`](docs/FELD.md). In Arbeit bei Codex (noch kein PR): Untergrenze `(7/4) q^3` für `M_3` (`SOL-3`); Zwischenstand „Gegenbeispiel“ ungeprüft.
 
 ## Gates
 
@@ -29,8 +29,11 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Sitjar-Zeile für Paket 1 beim Maintainer nachtragen (fehlt in der gemergten `HOW.md`)?
-- Untere Schranke für `CAN(4, 6, 4)` als Ziel im Mehrfachprojekt?
+- Nach dem Pilot: Paket B und die übrigen 21 Kandidaten einreichen, über welche Ablage?
+- Geltungsbereich des Liftsatzes: `README.md` nennt `t <= q + 2`, `docs/RICHTUNGSMENGEN.md` setzt `t <= q` voraus.
+- `main` auf „nur über Pull Requests“ stellen (seit 01.12. arbeitet auch Codex am Repo)?
+- Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
+- Sitjar-Zeile für Paket 1 beim Maintainer nachtragen?
 
 ## Verweise
 
