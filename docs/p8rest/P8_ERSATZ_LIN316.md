@@ -49,3 +49,7 @@ Erzeugen < 10 s. Prüfungen 19:01–20:45 UTC (1 h 44 min Wandzeit, ≈ 14.900 s
 - Release `p8-pilot-lin316-2026-12` (Justus, Ziel `main`, kein Entwurf), ein Anhang `CA_1294336_5_18_16.zip`, 13.877.339 B. [`check_release_lin316.sh`](../../scripts/p8pilot/check_release_lin316.sh) ohne Token mit `external_array.download` und `canonicalize_stream` von `ca-tools @ 26d8de8`: **N = 1294336, k = 18, SHA-256 `fdccb49f…3118` gleich, Exit 0 (27,4 s).**
 - `check_submission.py --credit-offline` am Ordner: „No flags“.
 - Fork-Branch `Justus42/ca-tools:claude/p8-pilot`: **`f7cba32`** (ersetzt `external.csv` und `HOW.md` im Ordner `jeserigk-qplus2-t5-2026-12`, ohne `new`), normaler Push auf `5ef6752`. #145 zeigt damit den Ersatz. Bis zum Prüfbericht keine weitere Meldung dieser Bauart.
+
+## 6. Merge (Nachtrag 02.12.2026)
+
+ca-tools #145 gemergt (`e90bdbe`, 01.12. 18:49 −06:00); Ordner gleich Fork `f7cba32`. PR-Beschreibung von Justus auf den Ersatz umgeschrieben (Text: [`PR_BODY.md`](submission_prep/ersatz_lin316/jeserigk-qplus2-t5-2026-12/PR_BODY.md)). Stand `ca-tools @ d7b41dc`: noch kein Tabelleneintrag; nach `submissions/README.md` prüft `certificate-check.yml` das Array nach dem Merge in Teilen, dann trägt der Tabellenlauf es als VERIFIED ein.
