@@ -4,7 +4,7 @@ Stand 2026-12-01 abends. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht
 
 ## Außen
 
-Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`); am 01.12. [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) Paket A `k = q + 3` (`b735083`, gelesen; Sitjar fehlt dort, Kommentar Justus). **Offen: [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) Pilot, seit 01.12. 22:45 MEZ als Ersatz `CA(1294336; 5, 18, 16)`** (Liste 316, ohne `new`, auf Wunsch des Maintainers; Fork `f7cba32`, Release `p8-pilot-lin316-2026-12`, SHA nach Download gleich). Bis zum Prüfbericht keine weitere Meldung dieser Bauart.
+Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`); am 01.12. [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) Paket A `k = q + 3` (`b735083`, gelesen; Sitjar fehlt dort, Kommentar Justus). [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) **gemergt** (02.12., 01:49 MEZ, `e90bdbe`): `CA(1294336; 5, 18, 16)` (Liste 316, ohne `new`, Release `p8-pilot-lin316-2026-12`). Tabelleneintrag steht aus (Sharded-Prüfung `certificate-check.yml`; @ `d7b41dc` noch `1419855`, nicht in `EXTERNAL.csv`).
 
 ## Ziele
 
@@ -29,7 +29,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Nach dem Prüfbericht zu #145: LIN-2D-Zellen (7 Datei, 2 extern ohne Pilot), Paket B und übrige `P8-REST`-Kandidaten `v < q`, über welche Ablage?
+- #145 gemergt: weitere Meldungen (Freigabe Justus)? LIN-2D-Zellen (7 Datei, 2 extern ohne Pilot), Paket B und übrige `P8-REST`-Kandidaten `v < q`, über welche Ablage?
 - `main` auf „nur über Pull Requests“ stellen (seit 01.12. arbeitet auch Codex am Repo)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
 
