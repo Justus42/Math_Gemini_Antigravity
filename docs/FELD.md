@@ -63,4 +63,8 @@ Spalte „Schwierigkeit / Nutzen“: Einschätzung von Fable (30.11.2026), keine
 | Gebiet | möglicher Nutzen | Fundstelle | Belegart |
 |---|---|---|---|
 
-noch nicht recherchiert
+| Endliche Geometrie (Blocking Sets, lineare Mengen, polychromatische Färbungen) | Kern von `M(R)` ohne CA-Sprache: zwei Färbungen einer Punkt-Multimenge von `AG(2, q)` mit je `q` Farben, jede Farbklasse trifft jede nichtwaagerechte Gerade, alle Farbpaare kommen vor. Für `q = s^2` ist der Kegel über einer Baer-Unterebene optimal (LIN-2D; Untergrenze Astra für `s >= 32`, ungeprüft). Nähe zu Bai (linienpolychromatische Färbungen) und Szőnyi/Blokhuis/Ball/Polverino (kleine Blocking Sets, lineare Mengen). Offen, ob bekannt oder für Geometer interessant | [LIN2D_BEWEIS_codex](extern/LIN2D_BEWEIS_codex.md), [ASTRA_C2_LESEVERMERK](extern/ASTRA_C2_LESEVERMERK.md) | Einschätzung (Claude Opus, 02.12.), nicht recherchiert |
+| Verwandte Nebenklassen-Konstruktionen (CPHF, Überdeckungscodes, Özbudak–Potapov) | Methode übertragbar: Projektionskerne über Teilkörpern plus Blocking-Set-Schranken; LIN-2D/LIN-3D zeigen, wann Teilkörper-Linearität hilft (2D) und wann nicht (3D, Typ 3) | [LIN3D_codex](extern/LIN3D_codex.md) | Einschätzung |
+| Praxis (Software-Tests) | keiner: `q >= 9`, `t >= 3`, wenige Prozent weniger Zeilen | — | Einschätzung |
+
+**Einordnung `k = q + 2` bei Quadraten (02.12.2026, mit Justus):** Ergebnis im Modell sauber und klein, kein Durchbruch; über `CAN(t, q + 2, q)` sagt es nichts. Einreichungen in dieser Spalte gelten als abgeschlossen (bessere Werte nur über andere Bauarten). Restfälle `3 <= s < 32` nur mit geringer Priorität; größere Reichweite hätten Primzahlen (führende Konstante offen: `91/68` gegen `17/12`) und Bauarten außerhalb des Modells.
