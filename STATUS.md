@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-01 abends. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Ansätze mit Status und Grund: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-02. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Ansätze mit Status und Grund: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
@@ -11,7 +11,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 1. Phase 8: 30 Zellen gemergt. Rest: [`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md); Pilot in #145 ([`P8_PILOT`](docs/p8rest/P8_PILOT.md), [`P8_ERSATZ_LIN316`](docs/p8rest/P8_ERSATZ_LIN316.md)). Bauart `k = q + 2`: `builds_on` ohne `new` (RULES). **Neu `LIN-2D` (#103):** lineare Listen `q^2 + q s - s` (105, 316, 745); 11 Zellen `v = q` unter jedem Wert an `ca-tools @ 460daa0` (7 Datei, 3 extern, 1 SCREENED), [`LIN2D_VORPRUEFUNG`](docs/p8rest/LIN2D_VORPRUEFUNG.md). Alte Listen 332, 791, 762 nicht mehr einreichen. Duplikat-Korrektur geparkt.
 2. Phase 9B (CPHF `t = 6`): **eingestellt** 30.11. wegen Bai2026d Tab. 3 (ANSAETZE: `CPHF-T6`).
 3. `M_3(R_3)`, `k = q + 3`: Paket A gemergt (#142, 13/13). Offen: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; `P1`–`P11`.
-4. Theorie: [`docs/THEOREMS.md`](docs/THEOREMS.md) §0, offene Fragen in [`docs/FELD.md`](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (`BL-QUAD`, hängt an Satz C.2). `M_3`: Codex #101 gemergt (keine einheitliche `c q^3`-Schranke mit `c > 1`; `m(13) >= 2366`). Astra (Chat): `m_3(p) >= p · m_2(p)`, also `>= 2964` bei `p = 13` (hängt an Satz C.1, `L_C.1(13) = 228` nachgerechnet); PR von Codex steht aus. Sonntag (Fable): Gegenlesen, Liftsatz für Lean, Literaturantworten.
+4. Theorie: [THEOREMS](docs/THEOREMS.md) §0 und [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (hängt an Satz C.2). **`LIN2D-Q9-BRUEN`:** `q = 4` Minimum 22 bestätigt, `q = 9` bis 104 nach 45 min `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3` (Codex #101): keine einheitliche Schranke `c q^3` mit `c > 1`; `m(13) >= 2366`, über Astras Ebenenschnitt mit Satz C.1 `>= 2964`. Gegenlesen, Lean-Liftsatz und Literaturantworten offen.
 
 ## Gates
 
