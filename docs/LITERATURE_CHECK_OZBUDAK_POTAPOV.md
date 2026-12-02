@@ -145,3 +145,11 @@ für `CAN(6, 17, 6)`, `CAN(6, 19, 6)` und `CAN(3, k, 6)`, `k < 10816`, durch Spa
 Verallgemeinerung von (a); das spräche für (1). Es fehlen: (i) der Text des Manuskripts, v. a. Satz 1.1, die
 allgemeine Bedingung an die Syndrome und Abschnitt 9 (Form (b) mit Etiketten), mit Literaturverzeichnis; (ii) Datum und
 Inhalt des SETA-Vortrags. Bestätigt keiner von beiden einen allgemeinen Satz, der Aussage A enthält, gilt (1).
+
+## Nachtrag 02.12.2026: SETA-Vortrag (Lücke (ii) teilweise geschlossen)
+
+Quelle: Tagungsheft *SETA 2026, The 13th International Conference on Sequences and Their Applications, Conference Program* (Hubei University; PDF von Justus, Hinweis von ChatGPT bei der Suche nach Konkurrenz), Abschnitt 4.4. **Keynote Ferruh Özbudak, Dienstag 22.09.2026, 09:00–10:00**, „Bounds and Constructions for Orthogonal and Covering Arrays“. Der letzte Teil des Abstracts betrifft die gemeinsame Arbeit mit V. Potapov: Covering Arrays aus Abbildungssystemen über endlichen abelschen Gruppen; die Überdeckung jeder ausgewählten Projektion wird als Surjektivitätsbedingung in einem passenden Quotienten ausgedrückt; einige explizite Beispiele, Vergleich mit Tabellenwerten (Wiedergabe sinngemäß).
+
+- **Datum:** Der allgemeine Rahmen (Vereinigung von Nebenklassen, Überdeckung = Surjektivität im Quotienten) war damit spätestens am 22.09.2026 öffentlich, vor unseren Einreichungen zum Coset-Lift (November 2026).
+- **Inhalt:** Das Abstract nennt keinen Satz, der Aussage A (Stärke-2-Bedingung an `M(R)` reicht für Stärke `t` des Lifts über Bush) enthält; es beschreibt das Grundprinzip, das auch Sitjar Lemma 1 und unsere Beweise (LIN-2D, LIN-3D: Kerne und Surjektivität je Projektion) tragen.
+- **Urteil bleibt (3)**, Lücke (i) (Manuskript) offen. Folge für uns: kein `new` für den Coset-Lift (so seit ca-tools #145), und in jeder eigenen Methodenbeschreibung Özbudak–Potapov (Vortrag 22.09.2026, Manuskript) als Vorarbeit für den Rahmen nennen.
