@@ -29,7 +29,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- LIN-2D-Paket (7 Datei-Zellen) fertig geprüft ([`LIN2D_PAKET`](docs/p8rest/LIN2D_PAKET.md)): melden? Danach LIN-2D-Zellen (7 Datei, 2 extern ohne Pilot), Paket B und übrige `P8-REST`-Kandidaten `v < q`, über welche Ablage?
+- LIN-2D-Paket gemeldet: [ca-tools #150](https://github.com/chrispbsmolen/ca-tools/pull/150) ([`LIN2D_PAKET`](docs/p8rest/LIN2D_PAKET.md)). Danach LIN-2D-Zellen (7 Datei, 2 extern ohne Pilot), Paket B und übrige `P8-REST`-Kandidaten `v < q`, über welche Ablage?
 - `main` auf „nur über Pull Requests“ stellen (seit 01.12. arbeitet auch Codex am Repo)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
 
