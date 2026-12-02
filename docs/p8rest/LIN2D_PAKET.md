@@ -11,3 +11,7 @@
 ## Belegart
 
 Drei Prüfprogramme POS/NEG; Vergleich gerechnet; Konstruktion allgemein bewiesen (LIN-2D, #111).
+
+## Merge (Nachtrag 02.12.2026)
+
+ca-tools #150 gemergt (`6746b24`, 02.12. 09:17 −06:00). Stand `@ 6746b24`: Tabelle noch alt (`(3, 11, 9)` 972), Eintrag folgt mit dem nächsten Tabellenlauf.
