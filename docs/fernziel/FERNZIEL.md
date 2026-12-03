@@ -24,11 +24,12 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | | Aussage | Beleg | Quelle |
 |---|---|---|---|
 | Untergrenze, bekannt | `Δ ≥ c(q)`, konstant (12 für `q ≥ 11`; 11 für `q = 7, 9`) | B (Literatur) | CKRS 2010 Thm. 8.1; ca-tools R15 |
-| Untergrenze, Kandidat | `Δ ≥ ⌈3q² / (2(q+1))⌉ = Ω(q)` | **C** (ChatGPT 03.12., Geometrieteil von Claude nachgerechnet, Übertragung in Zeilen ungeprüft) | folgt |
+| Untergrenze, neu | `Δ ≥ D(q) = min{2q, ⌈q²(q−1)L / (C(q+1,3) − L)⌉}`, `L = ⌈q/4⌉`, also `Δ ≥ (3q−1)/2 = Ω(q)`; z. B. 17 (q=9), 23 (13), 41 (25) | **B** (ChatGPT, Gegenlese Claude 03.12.; Füredi 1989 als Literatur); Neuheit offen | [`R1_CKRS_UNGERADE_SEKANTEN.md`](R1_CKRS_UNGERADE_SEKANTEN.md), [`R1_GEGENLESE_CLAUDE.md`](R1_GEGENLESE_CLAUDE.md) |
+| Untergrenze, Zusatz | ohne projektive Ebene der Ordnung `q`: `Δ ≥ 2q` (z. B. `q = 21, 33` nach Bruck–Ryser) | C (Claude, Prüfung ChatGPT) | [`R1_GEGENLESE_CLAUDE.md`](R1_GEGENLESE_CLAUDE.md) |
 | Obergrenze, Tabelle | `Δ`: 127 (q=7), 216 (9), 897 (13), 3445 (23), 3000 (25), also etwa `5q²` bis `7q²` | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{5/2} − q^{3/2}` (LIN-2D, Lift `t = 3`) | B | [`LIN2D_BEWEIS_codex.md`](../extern/LIN2D_BEWEIS_codex.md) |
 
-**Lücke:** Konstante (bzw. `Ω(q)`) gegen `Θ(q²)` bis `q^{5/2}`.
+**Lücke:** `Θ(q)` (bewiesen, falls B bestätigt bleibt) gegen `Θ(q²)` bis `q^{5/2}`.
 
 ### R2: `t = q − 1`, `k = q + 2`, `q` ungerade (erweiterte perfekte Codes)
 
@@ -58,7 +59,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 ## 3. Offene Teilfragen (rückwärts vom Fernziel)
 
-1. **R1:** Trägt die `Ω(q)`-Schranke? Kritischer Schritt: Liefert ein Symbolschnitt unter der Annahme `N < q³ + c·q` noch eine projektive Ebene (bei CKRS reicht `N < q³ + 12`), und wie werden kollineare Tripel zu Zusatzzeilen?
+1. **R1:** `Ω(q)` gegengelesen (03.12.). Offen: Neuheit; Zusatz ohne Ebene (C).
 2. **R1:** Superlinear durch Kopplung mehrerer Symbolschnitte? Bezug: Ball–Csajbók (2019), Mengen mit wenigen ungeraden Sekanten (nur desarguessch).
 3. **R2/R3:** Gemeinsames Prinzip hinter B2 und B3; geht der Wurzel-Exponent in B3 nach oben?
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
