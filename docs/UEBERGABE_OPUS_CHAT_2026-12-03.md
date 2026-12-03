@@ -48,7 +48,12 @@ Für das nächste Claude-Fenster (Opus bis Sonntag 06.12., dann Fable). Zuerst l
 
 ## 4. Sonntag (Fable)
 
-1. Gegenlese A–E aus der Übergabe vom 01.12. (soweit nicht erledigt).
+1. Gegenlese A–E. Die Übergabe vom 01.12. war eine Chatnachricht von Justus und liegt nicht im Repo. Die Aufgaben und ihr Stand:
+   - **A** Register nachziehen (ANSAETZE LIN-2D, P8-REST, THEOREMS, FELD BL-QUAD, STATUS): erledigt (Claude Opus); gegenlesen, ob die Belegarten stimmen.
+   - **B** Ersatz-Pilot `CA(1294336; 5, 18, 16)` aus `R_q16_lin_m316`, drei Prüfer, Release: erledigt, ca-tools #145 gemergt ([P8_ERSATZ_LIN316](p8rest/P8_ERSATZ_LIN316.md)).
+   - **C** Vorprüfung der Zellen `k = q + 2` für `q = 9, 16, 25` und `t = 3..6` samt `v < q`, Literatur, builds_on/HOW: erledigt ([LIN2D_VORPRUEFUNG](p8rest/LIN2D_VORPRUEFUNG.md)); 7 Datei-Zellen über ca-tools #150 in der Tabelle.
+   - **D** Prüft full-bg3 die Normalen `(0, *, *)`? Nein: `directions_and_normals` liefert in full-bg3 nur `(1, α, β)`, also `q²` Normalen, nicht `(0, 1, β)` und `(0, 0, 1)` (`scripts/phase9_m3_lift.py`, Zeile 115 ff.). Die gelifteten Arrays sind davon unberührt, denn sie sind unabhängig voll geprüft. Offen ist nur, ob die Modellbedingung zum Liftsatz für M₃ passt (analog zu Aussage A); das gehört zu Punkt 4.
+   - **E** Codex' Astra-PR und `L_C.1(13) = 228`: gelesen, Wert gerechnet ([ANSAETZE](ANSAETZE.md) SOL-3, [M3_UNTERGRENZE_codex](extern/M3_UNTERGRENZE_codex.md) §6).
 2. Astra C.2 §§2–5 und Dots' Ergänzung (Kernlemma, (6), (7), (10), Tests 2 und 3 bei q = 9). Ball–Blokhuis für 3 ≤ s < 16 prüfen.
 3. `M3_EXAKT_KLEIN` §2 und §6.2 (H1, Typ-S-Schranken, `S_3`-Lex, §2.5(3) bei M = 42), Stichprobe in `enum_cubes_q3.cpp`.
 4. Liftsatz für Lean formulieren.
