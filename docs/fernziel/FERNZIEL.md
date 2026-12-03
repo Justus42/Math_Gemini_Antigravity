@@ -24,17 +24,19 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | | Aussage | Beleg | Quelle |
 |---|---|---|---|
 | Untergrenze, bekannt | `Δ ≥ c(q)`, konstant (12 für `q ≥ 11`; 11 für `q = 7, 9`) | B (Literatur) | CKRS 2010 Thm. 8.1; ca-tools R15 |
-| Untergrenze, Kandidat | `Δ ≥ ⌈3q² / (2(q+1))⌉ = Ω(q)` | **C** (ChatGPT 03.12., Geometrieteil von Claude nachgerechnet, Übertragung in Zeilen ungeprüft) | folgt |
+| Untergrenze, neu | `Δ ≥ D(q) = min{2q, ⌈q²(q−1)L / (C(q+1,3) − L)⌉}`, `L = ⌈q/4⌉`, also `Δ ≥ (3q−1)/2 = Ω(q)`; z. B. 17 (q=9), 23 (13), 41 (25) | **B** (ChatGPT, Gegenlese Claude 03.12.; Füredi 1989 als Literatur); Neuheit offen | [`R1_CKRS_UNGERADE_SEKANTEN.md`](R1_CKRS_UNGERADE_SEKANTEN.md), [`R1_GEGENLESE_CLAUDE.md`](R1_GEGENLESE_CLAUDE.md) |
+| Untergrenze, Zusatz | ohne projektive Ebene der Ordnung `q`: `Δ ≥ 2q` (z. B. `q = 21, 33` nach Bruck–Ryser) | B (Claude, Gegenlese ChatGPT 03.12.) | [`R1_GEGENLESE_CLAUDE.md`](R1_GEGENLESE_CLAUDE.md), [`R1_KOPPLUNG_SUPERLINEAR.md`](R1_KOPPLUNG_SUPERLINEAR.md) §1 |
+| Untergrenze, superlinear (Kandidaten) | K1: `Δ ≥ (0,966 − o(1)) q^{6/5}`; K2: `q^{9/7}`; K3: `Δ ≥ ((9/4)^{1/5} − o(1)) q^{7/5}`; ohne projektive Ebene, ohne Füredi | **C** (ChatGPT 03.12.); Vorprüfung Claude: robustes Paritätslemma (P), Kopplung (4.1) und K1 nachgerechnet, kein Fehler; K2/K3 offen | [`R1_KOPPLUNG_SUPERLINEAR.md`](R1_KOPPLUNG_SUPERLINEAR.md) |
 | Obergrenze, Tabelle | `Δ`: 127 (q=7), 216 (9), 897 (13), 3445 (23), 3000 (25), also etwa `5q²` bis `7q²` | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{5/2} − q^{3/2}` (LIN-2D, Lift `t = 3`) | B | [`LIN2D_BEWEIS_codex.md`](../extern/LIN2D_BEWEIS_codex.md) |
 
-**Lücke:** Konstante (bzw. `Ω(q)`) gegen `Θ(q²)` bis `q^{5/2}`.
+**Lücke:** `Ω(q)` (B), Kandidat `Ω(q^{7/5})` (C), gegen `O(q²)` (unendlich viele `q`) bis `O(q^{2,525})` nach oben.
 
 ### R2: `t = q − 1`, `k = q + 2`, `q` ungerade (erweiterte perfekte Codes)
 
 | | Aussage | Beleg | Quelle |
 |---|---|---|---|
-| Nichtexistenz OA | `Δ ≥ 1` (auch nichtlinear) | B (Literatur, Lesestand prüfen) | Bespalov 2022 |
+| Nichtexistenz OA | `Δ ≥ 1` (auch nichtlinear); vorher q = 5 (Kounias–Petros 1975), q = 5, 7 (Kokkala–Krotov–Östergård 2015) | B (Literatur) | Bespalov 2022 |
 | Untergrenze B3 | `Δ ≳ q^{t/2} / √3` (Faktor 0,58–0,60 für q = 5…49); 15 (q=5), 203 (q=7) | **A** (Lean) | `open-conjecture-targets/ziele/can-464/lean/Can464/B3*.lean` |
 | Obergrenze, Tabelle | 200 (q=5), 45619 (q=7) | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{t − 1/2}` (LIN-2D-Lift) | B | wie oben |
@@ -45,6 +47,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 | | Aussage | Beleg | Quelle |
 |---|---|---|---|
+| Untergrenze, Literatur | `Δ ≥ q^{t−q}` (Bush + Symbolschnitt); q = 2 exakt `⌊2^t/3⌋`; q = 3: `Δ ≥ (2/9)·3^t` | B (Literatur) | Literaturkarte |
 | Untergrenze B2 | allgemeine Ungleichung; bei `t = q`: `Δ ≥ (2 − o(1)) q^{q−2}` | **A** (Lean; Asymptotik: Rechnung Claude, bestätigt ChatGPT) | `lean/Can464/Challenge.lean`, `Solution.lean` |
 | Obergrenze, Tabelle | 84 (`(4,6,4)`), 1125 (`(5,7,5)`) | A (Tabelle) | `ca_frame.csv` |
 
@@ -52,14 +55,14 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 | | Aussage | Beleg | Quelle |
 |---|---|---|---|
-| Untergrenze | für `t ≥ 4` keine Schranke `q^t + c` mit `c > 1` in der gelesenen Literatur | B (Literatur, Stand 29.11.) | [`LITERATURE_CHECK_CAN_QPLUS2.md`](../LITERATURE_CHECK_CAN_QPLUS2.md) |
+| Untergrenze | für `t ≥ 4` keine Schranke `q^t + c` mit `c > 1`; für `q ≥ 9` ungerade und `4 ≤ t ≤ q − 2` nicht einmal `Δ ≥ 1` (nichtlineare MDS-Vermutung offen) | B (Literatur) | [`LITERATURE_CHECK_CAN_QPLUS2.md`](../LITERATURE_CHECK_CAN_QPLUS2.md), Literaturkarte |
 | Obergrenze, Quadrate | `Δ ≤ q^{t−1/2}` | B | LIN-2D |
 | Obergrenze, Primzahlen | Lift: `Δ ≈ (m₂(p)/p² − 1) q^t`, `m₂(p)/p² ≤ 17/12` explizit | B | `THEOREMS.md` §1 |
 
 ## 3. Offene Teilfragen (rückwärts vom Fernziel)
 
-1. **R1:** Trägt die `Ω(q)`-Schranke? Kritischer Schritt: Liefert ein Symbolschnitt unter der Annahme `N < q³ + c·q` noch eine projektive Ebene (bei CKRS reicht `N < q³ + 12`), und wie werden kollineare Tripel zu Zusatzzeilen?
-2. **R1:** Superlinear durch Kopplung mehrerer Symbolschnitte? Bezug: Ball–Csajbók (2019), Mengen mit wenigen ungeraden Sekanten (nur desarguessch).
+1. **R1:** `Ω(q)` gegengelesen (03.12.), laut Literaturkarte neu. Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
+2. **R1:** Superlinear durch Kopplung aller Schnitte einer Spalte: Kandidaten K1–K3 (C). Gegenlese K2/K3 offen; danach Exponent weiter treiben (Ziel `q^{3/2}` oder `q²`?).
 3. **R2/R3:** Gemeinsames Prinzip hinter B2 und B3; geht der Wurzel-Exponent in B3 nach oben?
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
 5. **Obergrenzen:** Ist `Θ(q²)` bei `t = 3` (Primzahlen) bzw. `q^{t−1/2}` (Quadrate) der wahre Exponent oder ein Artefakt der Lift-Bauart?
@@ -81,6 +84,18 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 - Werte in der Tafel nur mit Belegart; „C“ wird erst nach Gegenlese „B“.
 - Neuheit erst nach Literaturkarte behaupten.
 
-## 6. Literatur zur Abgrenzung (wird mit der Literaturkarte gefüllt)
+## 6. Literatur zur Abgrenzung
+
+Literaturkarte: [`LITERATURKARTE_GEMINI_2026-12-03.pdf`](LITERATURKARTE_GEMINI_2026-12-03.pdf) (Gemini Deep Research, 03.12.; Lesestände dort je Quelle). Kernbefunde, noch nicht von uns im Original geprüft:
+
+- R1: seit CKRS 2010 keine mit `q` wachsende Untergrenze (Tabelle: 12). Bedingt (Ebene desarguessch) folgt aus Ball–Csajbók 2019/20 `Δ ≥ 2q`; die Füredi-Schwelle kappt jede Schranke dieses Rahmens bei `2q`.
+- R2: nur `Δ ≥ 1` bekannt; keine quantitative Fassung von Bespalov/Vorob'ev.
+- R3: nur `Δ ≥ q^{t−q}` für `q ≥ 4`; kein exakter Wert für `CAN(4, 6, 4)`.
+- Fehler der Karte: Sie hält `o(S) = ω(1)` für nicht-desarguessche Ebenen für unbekannt; die Paritätszählung (R1, §3.1) gibt `o(S) ≥ q` elementar in jeder Ebene.
+- Unsicher: Vorob'ev Thm. 1 (Klammerung), Marosi 2026, IRSI-Einträge, Bai 2026 (unbegutachtet).
+
+Danach wären R1b, B2 und B3 in ihren Bereichen jeweils die ersten über eine Konstante hinausgehenden Untergrenzen. Neuheit vor einer Veröffentlichung im Original prüfen (CKRS, Füredi, Martin 1967, Bespalov, Kounias–Petros).
+
+Weitere Quellen: Bush 1952; Ball 2012; Ball–Csajbók 2019; Gijswijt–Polak 2025/26.
 
 CKRS 2010 (Thm. 8.1); Bush 1952; Kounias–Petros 1975; Bespalov 2020/2022; Ball 2012 (MDS-Vermutung, Primzahlen); Ball–Csajbók 2019; Gijswijt–Polak 2025/26 (SDP, Covering Codes).
