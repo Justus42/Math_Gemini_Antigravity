@@ -11,3 +11,7 @@ Antwort: [`openrouter/ASTRA_C2_2026-12-02.md`](openrouter/ASTRA_C2_2026-12-02.md
 - §5 gerechnet: [`scripts/p8lin/astra_q9_parameter.py`](../../scripts/p8lin/astra_q9_parameter.py) liefert bei `e <= 21` keine Parameter (Annahme widerlegt), bei `e = 26` Parameter (Test nicht trivial leer). **Beobachtung:** auch bei `e = 22` leer, erst `e = 23` gibt 65 Tupel; trügen die drei Tests, folgte `N(9) >= 104`. Die Gültigkeit der Tests (v. a. 2 und 3) ist ungeprüft.
 
 **Belegart bis zum Gegenlesen:** Argument (Astra), teilweise gelesen. Keine THEOREMS-Zeile vor Fables Durchsicht.
+
+## Nachtrag 03.12.2026
+
+ChatGPT Dots hat die beiden hier offenen Zählschritte für q = 9 begründet und die Schwelle auf s ≥ 16 gesenkt: [DOTS_LIN2D_GEGENLESE_2026-12-03](DOTS_LIN2D_GEGENLESE_2026-12-03.md). Behauptet: 104 ≤ N(9) ≤ 105 und Gleichheit für alle Primzahlpotenzen s ≥ 16, nur im Modell. Skript reproduziert; Herleitungen nicht gegengelesen.
