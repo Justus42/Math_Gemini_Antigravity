@@ -46,6 +46,7 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`THIRD_PARTY_VERIFICATION_T4_NEARBUSH.md`](THIRD_PARTY_VERIFICATION_T4_NEARBUSH.md) | abgeschlossen |
 | [`UEBERGABE_PHASE8_CHAT_2026-11-27.md`](UEBERGABE_PHASE8_CHAT_2026-11-27.md) | überholt durch `STATUS.md`, `ANSAETZE.md` |
 | [`UEBERGABE_PRUEFER_CHAT_2026-11-27.md`](UEBERGABE_PRUEFER_CHAT_2026-11-27.md) | überholt durch `STATUS.md`, `ANSAETZE.md` |
+| [`UEBERGABE_OPUS_CHAT_2026-12-03.md`](UEBERGABE_OPUS_CHAT_2026-12-03.md) | aktuell: Übergabe Prüfer-/Orchestrator-Chat (Regeln, offene Fäden, Sonntagsliste) |
 | [`phase1_dzoba_audit.md`](phase1_dzoba_audit.md) | abgeschlossen |
 
 ## `docs/phase8/`
