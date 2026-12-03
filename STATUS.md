@@ -1,17 +1,17 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-02. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Ansätze mit Status und Grund: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-03. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Ansätze mit Status und Grund: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
-Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (29.11., `1ca212f`); am 30.11. gegen 01:12 MEZ (Angabe Justus, Merge-Commits gelesen) [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`); am 01.12. [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) Paket A `k = q + 3` (`b735083`, gelesen; Sitjar fehlt dort, Kommentar Justus). [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) **gemergt** (02.12., 01:49 MEZ, `e90bdbe`): `CA(1294336; 5, 18, 16)` (Liste 316, ohne `new`, Release `p8-pilot-lin316-2026-12`). **In der Tabelle** (`@ b6af221`: `1294336`).
+Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (`1ca212f`), [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`), [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) Paket A `k = q + 3` (`b735083`; Sitjar fehlt dort), [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) `CA(1294336; 5, 18, 16)` (Liste 316, `e90bdbe`, in Tabelle `@ b6af221`), `#150` LIN-2D-Paket (`6746b24`).
 
 ## Ziele
 
 1. Phase 8: 30 Zellen gemergt. Rest: [`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md); Pilot in #145 ([`P8_PILOT`](docs/p8rest/P8_PILOT.md), [`P8_ERSATZ_LIN316`](docs/p8rest/P8_ERSATZ_LIN316.md)). Bauart `k = q + 2`: `builds_on` ohne `new` (RULES). **Neu `LIN-2D` (#103):** lineare Listen `q^2 + q s - s` (105, 316, 745); 11 Zellen `v = q` unter jedem Wert an `ca-tools @ 460daa0` (7 Datei, 3 extern, 1 SCREENED), [`LIN2D_VORPRUEFUNG`](docs/p8rest/LIN2D_VORPRUEFUNG.md). Alte Listen 332, 791, 762 nicht mehr einreichen. Duplikat-Korrektur geparkt.
 2. Phase 9B (CPHF `t = 6`): **eingestellt** 30.11. wegen Bai2026d Tab. 3 (ANSAETZE: `CPHF-T6`).
 3. `M_3(R_3)`, `k = q + 3`: Paket A gemergt (#142, 13/13). Offen: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; `P1`–`P11`.
-4. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (C.2). `LIN2D-Q9-BRUEN`: `q = 4` Min 22, `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`M3-EXAKT-KLEIN` (`full-bg3`):** `42 <= m_3(3) <= 43` (DRAT `M <= 41`, `M = 42` offen, [Bericht](docs/phase9/M3_EXAKT_KLEIN.md)). Gegenlesen, Lean-Lift, Lit. offen.
+4. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (C.2). `LIN2D-Q9-BRUEN`: `q = 4` Min 22, `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`M3-EXAKT-Q3-M42` (`full-bg3`):** `42 <= m_3(3) <= 43` (DRAT `M <= 41` + `1397/1404` bei `M = 42`: `1377/1377` Teil A, `7` Teil-B-Bahnen / `49` Teilfälle offen, 4-h-Budget; [Bericht](docs/phase9/M3_EXAKT_KLEIN.md)). Gegenlesen, Lean-Lift, Lit. offen.
 
 ## Gates
 

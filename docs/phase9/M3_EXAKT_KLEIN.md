@@ -165,3 +165,85 @@ python3 scripts/p9exakt/prove_cubes_q3.py --cubes-file /tmp/cubes_40.txt --worke
 python3 scripts/p9exakt/prove_cubes_q3.py --cubes-file /tmp/cubes_41.txt --workers 2 --sub-timeout 45
 ```
 
+---
+
+## 6. Lauf `M3-EXAKT-Q3-M42` ($M = 42$, 4-h-Budget, 03.12.2026)
+
+- **Datum/Phase:** 03.12.2026, Phase 9 (`M_3(R_3)`, $k = q + 3$). Lauf-ID `M3-EXAKT-Q3-M42`. Branch `gemini/m3-exakt-q3-m42` (Basis `main @ a5ff3d4`).
+- **Ziel:** Entscheidung von $M = 42$ im Modell $M_3(R_3)$, Modus `full-bg3`, $q = 3$ (entspricht Lift `CA(42; 3, 6, 3)`). `q = 4` gemäß Auftrag nicht begonnen.
+- **Algorithmus, Parameter & Hardware:** [`scripts/p9exakt/prove_cubes_q3_m42.py`](../../scripts/p9exakt/prove_cubes_q3_m42.py) (SHA-256 `c8dda32a5b6a983f717403f4529d6f961e03c4d7e26d0173e2916b0c811cef1f`) mit **CaDiCaL 3.1.0** (`--seed=1`) + **`drat-trim`**, Linux x86-64, Intel Xeon @ 2,30 GHz, 2 vCPU (`--workers 2`), `--direct-timeout 1.5`, `--sub-timeout 45..240`. Durchsatz `moves/sec` entfällt bei SAT.
+- **Zeitbudget & Laufzeit:** Wall-Clock-Budget **4 h (`14.400 s`)**. Tatsächliche Wall-Clock des Erstlaufs (27 fortgesetzte Teilblöcke via `--resume` inkl. Teil-A-Nachlauf und kurzer Symmetrietests): **`~14.241 s` (`3 h 57 min 21 s`)**; Vorab-Stichprobe (20 zufällige Bahnen, Seed 42): `97,04 s` (20/20 `UNSAT`, `DRAT_VERIFIED`); Reproduktion separat: `0 s` (Erstlauf = Gesamtzeit). Reine CPU-Summe der `22.098` verifizierten Einzelschritte in der CSV: `11.382,2 s` CaDiCaL + `9.993,5 s` `drat-trim` = `21.375,7 s`.
+
+### 6.1 Vollständigkeitsprüfung der Würfelaufzählung und explizite Grenze
+
+1. **Abgleich `enum_cubes_q3.cpp` gegen `enum_cubes_q3.py`:**
+   - **$M = 39$:** C++ = `9` Bahnen (`0,012 s`), Python = `9` Bahnen (`0,21 s`) → **exakte Mengengleichheit** (`EXACT_MATCH=True`).
+   - **$M = 40$:** C++ = `43` Bahnen (`0,030 s`), Python = `43` Bahnen (`10,13 s`) → **exakte Mengengleichheit** (`EXACT_MATCH=True`).
+   - **$M = 41$:** C++ = `262` Bahnen (`raw = 1.386`, `35` mit Doppelschicht, `227` ohne); alle `262` Würfel wurden unabhängig in Python gegen `canon3`, `PLANES_2D` und `SAT_13` geprüft (`0` Fehler, `262` eindeutig). `enum_cubes_q3.py` lief für $M = 41$ im reinen Python-DFS (`max_spread = 2`) in das 10-Minuten-Limit (`timeout 580 s`).
+   - **$M = 42$:** C++ = `1.404` Bahnen (`raw = 11.076` in Teil A; `145` mit Doppelschicht, `1.259` ohne; davon `1.377` in Teil A mit mindestens einer 13er-Ebene und `27` in Teil B mit allen 27 Ebenen genau `14`). Alle `1.404` Würfel wurden unabhängig in Python gegen `canon3`, `PLANES_2D` und `SAT_13` geprüft (`0` Fehler, `1.404` eindeutig); Teil B stimmte exakt mit `enum_cubes_q3.py` (`get_2d_orbits(14)`) überein (**27/27** identisch).
+2. **Offen benannte Grenze:** Die **Vollständigkeit** der Würfelaufzählung für $M = 41$ und $M = 42$ hängt damit **allein an `enum_cubes_q3.cpp`** (eine vollständige Python-Gegenaufzählung liegt nur bis $M = 40$ sowie für Teil B bei $M = 42$ vor; für $M = 41$ und Teil A von $M = 42$ wurden in Python nur Kanonizität und Ebenenbedingungen geprüft). Da das 4-h-Budget im Volllauf ausgeschöpft wurde (`3 h 57 min`), wurde kein weiterer unbegrenzter `enum_cubes_q3.py`-Lauf für $M = 41$ gestartet.
+
+### 6.2 Nachprüfung von §2.5(3) für $M = 42$ und Begründung der Ergänzung (`Typ H1`, `Typ S`, $S_3$-Lex)
+
+[`scripts/p9exakt/prove_cubes_q3.py`](../../scripts/p9exakt/prove_cubes_q3.py) deckt im Split den Zweig $h_u = 1$ **nicht** ab (nur der Direktversuch ist frei; der Split setzt $h_u \ge 2$ für alle drei Spalten voraus). Ein Einzelklassentest mit CaDiCaL bestätigt, dass sowohl eine Einzelklasse $|R_{u,0}| = 12$ mit voller Horizontalschicht $H_0$ als auch eine nicht-horizontale Einzelklasse (Typ 1 + 2 + 3) mit $|R_{u,s}| = 15$ für sich `SAT` sind; der Zweig $h_u = 1$ muss daher explizit in die Zerlegung aufgenommen werden.
+
+**Nachprüfung der in §2.5(3) ursprünglich für $M \le 41$ formulierten Herleitungen für $M = 42$:**
+1. **$h_u = 0$ bleibt unmöglich:** Nach Lemma B (DRAT, hier erneut mit CaDiCaL + `drat-trim` bestätigt: `0,050 s`, `s VERIFIED`) gilt $|A_{u,s}| \ge 15$ für jede nicht-horizontale Klasse. Drei nicht-horizontale Klassen in derselben Spalte $u$ erzwingen $|R_3| \ge 15 + 15 + 15 = 45 > 42$.
+2. **Drei horizontale Symbole derselben Spalte auf einer Schicht bleiben unmöglich:** Da $m(p) \ge 1$ für alle $p \in \mathbb{F}_3^3$ (Typ 0), hat jede Horizontalschicht $H_z$ Summe $S_z = \sum_{p \in H_z} m(p) \ge 9$. Drei volle Symbole derselben Spalte auf $H_z$ erfordern $S_z \ge 27$, also $|R_3| \ge 27 + 9 + 9 = 45 > 42$.
+3. **Zwei Doppelschichten bleiben unmöglich:** Zwei Schichten mit Multiplizität $\ge 2$ an allen 9 Punkten erfordern $|R_3| \ge 18 + 18 + 9 = 45 > 42$. Somit existiert pro Würfel höchstens eine Doppelschicht (`can_double[z]`), und im Typ S `(z, z)` bleibt das dritte Symbol $s = 2$ strikt nicht-horizontal (enthält kein volles $H_0, H_1, H_2$) mit $|A_{u,2}| \ge 15$ (Lemma B).
+4. **Zusatzschranken für Typ S `(z, z)` bei $M = 42$:** Nach Lemma A ($n_u(0) \ge 12, n_u(1) \ge 12$, DRAT hier erneut in `31,0 s`, `s VERIFIED` bestätigt) und Lemma B ($n_u(2) \ge |A_{u,2}| \ge 15$) folgt aus $n_u(0) + n_u(1) + n_u(2) \le 42$ unmittelbar:
+   $$n_u(0) \le 42 - 12 - 15 = 15, \qquad n_u(1) \le 15, \qquad |A_{u,2}| \le n_u(2) \le 42 - 12 - 12 = 18.$$
+   Da $H_z \subseteq A_{u,s}$ für $s \in \{0, 1\}$ bereits mindestens $9$ Vertreter auf $H_z$ bindet, liegen außerhalb von $H_z$ höchstens $15 - 9 = 6$ Vertreter je Symbol $s \in \{0, 1\}$ (ab Block 16 in `prove_cubes_q3_m42.py` aktiviert; Positivkontrolle auf `R3_q3_fullbg3_m43.txt` bestanden).
+5. **Neu für $M = 42$ (in §2.5(3) nur wegen $12 + 15 + 15 = 42 > 41$ ausgeschlossen) — Spaltentyp `H1` `(-1, z)` ($h_u = 1$):**
+   Hat Spalte $u \in \{a, b, c\}$ genau ein Symbol mit voller Horizontalschicht (nach $S_3$-Symbolumbenennung in Spalte $u$ o. B. d. A. $s = 0$ mit $H_z \subseteq A_{u,0}$ für ein $z \in \{0, 1, 2\}$, während $A_{u,1}$ und $A_{u,2}$ kein volles $H_0, H_1, H_2$ enthalten), so erzwingen Lemma A ($n_u(0) \ge 12$) und Lemma B ($n_u(s) \ge |A_{u,s}| \ge 15$ für $s \in \{1, 2\}$) zusammen mit $n_u(0) + n_u(1) + n_u(2) = |R_3| \le 42$ überall Gleichheit:
+   $$n_u(0) = 12, \qquad n_u(1) = |A_{u,1}| = 15, \qquad n_u(2) = |A_{u,2}| = 15.$$
+   Daraus folgt direkt:
+   - Für $s \in \{1, 2\}$ tritt an jedem Punkt $p \in \mathbb{F}_3^3$ höchstens ein Vertreter auf ($n_{u,s}(p) = y_1[u,s,p] \in \{0, 1\}$; paarweise `<= 1`-Klauseln an allen Punkten mit $m(p) \ge 2$).
+   - Das algebraische 3D-Schichtlemma (§2.5(1)) liefert für $s \in \{1, 2\}$ und jede Schicht $h \in \{0, 1, 2\}$ sofort $|A_{u,s} \cap H_h| \le |A_{u,s}| - 9 = 6$ und damit wegen $\sum_{h=0}^{2} |A_{u,s} \cap H_h| = 15$ auch
+     $$3 \le |A_{u,s} \cap H_h| \le 6 \qquad \forall s \in \{1, 2\},\; h \in \{0, 1, 2\}.$$
+   - **Notwendige Würfelbedingungen für Zulässigkeit von `(-1, z)`:** Auf $H_z$ trägt $s = 0$ mindestens $9$ und höchstens $12$ Vertreter, jedes $s \in \{1, 2\}$ zwischen $3$ und $6$, also $15 = 9 + 3 + 3 \le S_z \le 12 + 6 + 6 = 24$. Auf jeder anderen Schicht $h \ne z$ trägt $s = 0$ höchstens $n_u(0) - 9 = 3$ Vertreter, also $S_h \le 3 + 6 + 6 = 15$. Schließlich erfordert $n_{u,1}(p), n_{u,2}(p) \le 1$ zusammen mit $n_{u,0}(p) \ge 1$ auf $H_z$ die Punktexzess-Schranke
+     $$\sum_{p \in H_z} \max(0, m(p) - 3) + \sum_{p \notin H_z} \max(0, m(p) - 2) \le n_u(0) - 9 = 3.$$
+   - Verteilung aller `1.404` Würfel nach `(n_dbl, n_h1)`: `(0,0): 183` (10 Tripel), `(0,1): 997` (20 Tripel), `(0,2): 79` (35 Tripel), `(1,1): 145` (35 Tripel).
+6. **Symmetriebrechung (ohne Konflikt):**
+   - Die $S_3$-Spaltenpermutation (Satz 1(2)) ordnet das Tripel $(\tau(a), \tau(b), \tau(c))$ der kanonischen Spaltentypen (`Typ D`, `Typ S`, `Typ H1`) lexikographisch.
+   - Innerhalb jeder Spalte vom Typ S sind die Symbole $0 \leftrightarrow 1$ vertauschbar (o. B. d. A. $y_1[u, 1, (0,0,0)] \Rightarrow y_1[u, 0, (0,0,0)]$), innerhalb jeder Spalte vom Typ H1 die Symbole $1 \leftrightarrow 2$ (o. B. d. A. $y_1[u, 2, (0,0,0)] \Rightarrow y_1[u, 1, (0,0,0)]$). Alle H1- und Typ-S-Klauseln auf negiertem $y_1$ nutzen volle Äquivalenz $y_1 \Leftrightarrow \bigvee x$.
+   - Bei benachbarten Spalten gleichen kanonischen Typs (Typ D oder Typ S) lässt deren Vertauschung alle Klauseln (einschließlich der identischen $0 \leftrightarrow 1$-Regel im Typ S) invariant und fixiert das Symbol $s = 2$; o. B. d. A. gilt daher für die Trägervektoren $V_u = (y_1[u, 2, p])_{p \in \mathbb{F}_3^3}$ die lexikographische Ordnung $V_{u_i} \ge_{\mathrm{lex}} V_{u_{i+1}}$ (ab `cube 1318 sub=34` bzw. Block 25 aktiviert).
+   - **Positivkontrollen:** (a) Einzelklasse `15` mit allen H1-Klauseln (`<= 1` je Punkt, `3..6` je Schicht, global `= 15`, kein volles $H_h$): `SAT` (`rc=10`); (b) Würfel von `R3_q3_fullbg3_m43.txt` mit seinem kanonischen Tripel `((0,2),(1,2),(2,2))` inkl. Typ-S-Obergrenzen: `SAT` (`len=43`, `check_m3(full-bg3) = 0`).
+
+### 6.3 Ergebnis (Teilstand bei 4-h-Abbruch) und Nachweis-CSV
+
+- **Gesamtstatus:** **$42 \le m_3(3) \le 43$ bleibt bestehen** (Zeitbudget 4 h erreicht; `0 SAT` gefunden, `7` Bahnen teiloffen).
+- **Erledigte Bahnen:** **`1.397 / 1.404` (`99,50 %`) vollständig DRAT-verifiziert `UNSAT`** (`452` per `UNSAT_DIRECT`, `945` per `UNSAT_SPLIT`):
+  - **Teil A** (mindestens eine 13er-Ebene): **`1.377 / 1.377` (`100,0 %`) vollständig DRAT-verifiziert `UNSAT`**.
+  - **Teil B** (alle 27 Ebenen genau 14, jede $x$-Gerade konstant): **`20 / 27` vollständig DRAT-verifiziert `UNSAT`**, **`7 / 27` teilverifiziert**.
+  - **Alle `H1`-Teilfälle ($h_u = 1$):** auf **allen `1.404` Bahnen** (einschließlich sämtlicher 7 offenen Teil-B-Bahnen) zu **`100 %` DRAT-verifiziert `UNSAT`** (`0` offene `H1`-Teilfälle).
+- **DRAT-Nachweis-CSV:** [`data/phase9_m3/q3_m42_drat.csv`](../../data/phase9_m3/q3_m42_drat.csv) (SHA-256 `33d556a3516f54b2b1e302530092e54c90a18e2c4668cd5af9b3f09eb5e49339`, `2,8 MiB`, `22.147` Datenzeilen nach Bereinigung wiederholter `UNKNOWN`-Versuche):
+  - **`22.098`** verifizierte Einzelbeweise (`cadical_rc = 20`, `drat_trim_rc = 0`, `drat_trim_line = s VERIFIED`, 64-stellige SHA-256 je Beweisdatei; Gesamtumfang der geprüften DRAT-Beweise: `22,973 GB`; `0 DRAT_FAIL`).
+  - **`49`** offene Teilfälle (`cadical_rc = 0`, Timeout `45 s` bzw. `120 s`), ausschließlich in folgenden **7 Teil-B-Bahnen** (`all14 = True`):
+
+| Bahn (`cube_idx`) | Schichtsummen $(S_0, S_1, S_2)$ | DRAT-verifiziert | Offen | Offene Teilfälle (alle Typ D/S; `0` H1) |
+|---:|---|---:|---:|---|
+| `1256` | `(12, 15, 15)` | `25 / 35` | `10` | `01_01_01`, `01_01_02`, `01_01_12`, `01_02_02`, `01_02_12`, `01_12_12`, `02_02_02`, `02_02_12`, `02_12_12`, `12_12_12` |
+| `1322` | `(9, 9, 24)` | `28 / 35` | `7` | `02_02_02`, `02_02_22`, `02_12_22`, `02_22_22`, `12_12_12`, `12_12_22`, `12_22_22` |
+| `1398` | `(9, 12, 21)` | `27 / 35` | `8` | `01_12_12`, `02_02_02`, `02_02_12`, `02_12_12`, `02_12_22`, `12_12_12`, `12_12_22`, `12_22_22` |
+| `1400` | `(12, 12, 18)` | `32 / 35` | `3` | `01_02_12`, `02_02_12`, `02_12_12` |
+| `1401` | `(9, 9, 24)` | `25 / 35` | `10` | `01_22_22`, `02_02_02`, `02_02_22`, `02_12_12`, `02_12_22`, `02_22_22`, `12_12_12`, `12_12_22`, `12_22_22`, `22_22_22` |
+| `1402` | `(12, 15, 15)` | `30 / 35` | `5` | `01_01_12`, `01_02_12`, `01_12_12`, `02_02_12`, `02_12_12` |
+| `1403` | `(9, 15, 18)` | `29 / 35` | `6` | `01_01_12`, `01_02_12`, `01_12_12`, `02_02_12`, `02_12_12`, `12_12_12` |
+
+### 6.4 Getrennte Belegart und Fortsetzungsbefehl
+
+- **Rechnung mit DRAT-Zertifikat:** Alle `22.098` `UNSAT`-Einzelbeweise in [`data/phase9_m3/q3_m42_drat.csv`](../../data/phase9_m3/q3_m42_drat.csv) (`CaDiCaL 3.1.0` Exit 20 + `drat-trim` Exit 0 `s VERIFIED`, mit SHA-256 jedes Beweises). Sie schließen `1.397/1.404` Bahnen vollständig (darunter **alle `1.377/1.377` Teil-A-Bahnen** und alle `H1`-Teilfälle) sowie `186/235` Teilfälle der 7 übrigen Teil-B-Bahnen aus.
+- **Argument (noch nicht gegengelesen):** Alle Reduktionen in §2 sowie die `M = 42`-Ergänzung in §6.2 (Nachprüfung von §2.5(3), Typ H1, Typ-S-Obergrenzen, $S_3$-Lex-Symmetriebrechung) und die Vollständigkeit von `enum_cubes_q3.cpp` für $M = 41, 42$ (§6.1).
+- **Offener Teilstand (Zeitbudget erreicht):** `7` Teil-B-Bahnen (`49` Teilfälle) nicht abgeschlossen (`UNKNOWN`); eine Entscheidung zwischen $m_3(3) = 42$ und $m_3(3) = 43$ liegt daher noch nicht vor.
+- **Fortsetzung ab dem gesicherten Teilstand:**
+  ```sh
+  g++ -O3 -std=c++17 -o /tmp/enum_cubes_q3 scripts/p9exakt/enum_cubes_q3.cpp
+  /tmp/enum_cubes_q3 42 /tmp/cubes_42.txt
+  python3 scripts/p9exakt/prove_cubes_q3_m42.py \
+    --cubes-file /tmp/cubes_42.txt \
+    --csv data/phase9_m3/q3_m42_drat.csv \
+    --resume --subcase-mode --workers 2 --sub-timeout 300 --wall-budget 3600
+  ```
+
+
