@@ -246,4 +246,58 @@ python3 scripts/p9exakt/prove_cubes_q3.py --cubes-file /tmp/cubes_41.txt --worke
     --resume --subcase-mode --workers 2 --sub-timeout 300 --wall-budget 3600
   ```
 
+### 6.5 Nachtrag `M3-Q3-M42-REST` (Restlauf + Teil-B-Symmetrien + `M = 41` Python-Abgleich, 03.12.2026)
+
+- **Datum/Phase:** 03.12.2026, Phase 9 (`M_3(R_3)`, `full-bg3`, $q = 3$, $M = 42$). Lauf-ID `M3-Q3-M42-REST`. Branch `gemini/m3-q3-m42-rest` (Basis `main @ a6d0df9` nach Merge von PR `#123`).
+- **Budget & Laufzeit:** Zwei 2-h-Schritte (gesamt **4 h Wall-Clock**, Erstlauf = Gesamtzeit `~14.400 s`, Repro separat `0 s`; `moves/sec` entfällt bei SAT):
+  - **Schritt 1 (2 h Wall-Clock, `10:55–12:55 UTC`):** `--resume` auf den `49` offenen Teilfällen (`--sub-timeout 1200`), parallel auf Kern 2 `enum_cubes_q3.py 41` ohne Zeitlimit.
+  - **Schritt 2 (2 h Wall-Clock, `13:08–15:08 UTC`):** Nach schriftlicher und maschineller Prüfung der Teil-B-Symmetrien ([`verify_partb_sym.py`](../../scripts/p9exakt/verify_partb_sym.py)) Lauf von [`prove_partb_rest.py`](../../scripts/p9exakt/prove_partb_rest.py) auf den `10` nicht-äquivalenten Restfällen (`--sub-timeout 1200`, `Stab324`), parallel auf Kern 2 `enum_cubes_q3.py 42` ohne Zeitlimit.
+
+#### 6.5.1 Python-Gegenaufzählung `M = 41` (abgeschlossen) und `M = 42` (Teilstand)
+- **`M = 41`:** [`enum_cubes_q3.py`](../../scripts/p9exakt/enum_cubes_q3.py) (`enumerate_all_cubes(41)`) lief ohne Zeitlimit in **`997,35 s`** (`16 min 37 s`) vollständig durch und lieferte exakt **`262` $G$-Bahnen** in **exakter Mengengleichheit** zu `enum_cubes_q3.cpp` (`EXACT_MATCH=True`). Damit sind nun **`M = 39` (`9`), `M = 40` (`43`) und `M = 41` (`262`) vollständig gegen Python abgeglichen**; insbesondere hängt die Untergrenze $m_3(3) \ge 42$ nicht mehr allein an `enum_cubes_q3.cpp`.
+- **`M = 42`:** `enum_cubes_q3.py` (`enumerate_all_cubes(42)`) lief im Schritt 2 parallel `117 min 49 s` CPU ohne Abschluss im reinen Python-DFS (mit dem 2-h-Budget gestoppt). Die Vollständigkeitsgrenze von `enum_cubes_q3.cpp` betrifft daher nur noch **Teil A von $M = 42$** (Teil B von $M = 42$ ist bereits `27/27` exakt gegen Python abgeglichen).
+
+#### 6.5.2 Schichtvertauschungen (`g_1401`, `g_1402`): Kanonische Paarwahlregel, Lösungsabbildung & maschineller Basisklausel-Abgleich
+- **Kanonische Paarwahlregel (vollständig für $M = 42$):** Für eine gültige Liste $R_3$ der Größe $42$ und jede Spalte $u \in \{a, b, c\}$ sei $H(u, s) = \{z \in \mathbb{F}_3 : H_z \subseteq A_{u,s}\}$.
+  1. Gibt es zwei verschiedene Symbole $s_0 \ne s_1$ und Schichten $z_0 < z_1$ mit $z_0 \in H(u, s_0)$ und $z_1 \in H(u, s_1)$ (einschließlich des Falls, dass Spalte $u$ alle **3** horizontalen Schichten $H_0, H_1, H_2$ trägt), so weist die Basis-CNF von **Typ D `(z_0, z_1)`** ausschließlich $H_{z_0} \subseteq A_{u, 0}$ und $H_{z_1} \subseteq A_{u, 1}$ zu und lässt das dritte Symbol $s = 2$ (und eventuelle zusätzliche volle Schichten von $s = 0, 1, 2$) **unbeschränkt**.
+  2. Andernfalls, falls $h_u = 2$, liegen alle horizontalen Symbole auf genau einer Schicht $H_z$ (**Typ S `(z, z)`**: $H_z \subseteq A_{u, 0}, A_{u, 1}$, $s = 2$ strikt nicht-horizontal mit $|A_{u,2}| \in [15, 18]$, $\le 6$ Vertreter je $s \in \{0, 1\}$ außerhalb $H_z$).
+  3. Andernfalls gilt $h_u = 1$ (**Typ H1 `(-1, z)`**; alle H1-Teilfälle bereits 100 % DRAT-widerlegt).
+  Die drei Spalten werden o. B. d. A. per $S_3$ nach ihrem kanonischen Typ lexikographisch sortiert; Symmetriebrechung (`0 <-> 1` in Typ S, `S3_lex`) ist rein o. B. d. A. und gilt auf der Lösungsmenge der jeweiligen Basis-CNF.
+- **Lösungsabbildung unter $g_{1402}$ und $g_{1401}$ (inkl. Spalten mit 3 horizontalen Ebenen):**
+  Da die Basis-CNF von Typ D `(z_0, z_1)` keinerlei Ausschluss für eine dritte horizontale Schicht enthält, genügt es zu zeigen, dass $g \in \mathrm{Stab}_G(m)$ zusammen mit einer festen Symbolumbenennung $\pi = (\pi_a, \pi_b, \pi_c) \in S_3^3$ **jede** Lösung der Quell-Basis-CNF (unabhängig davon, ob einzelne Spalten 2 oder 3 horizontale Ebenen tragen) bijektiv auf eine Lösung der Ziel-Basis-CNF abbildet — und da eine Lösung der Ziel-Basis-CNF per o. B. d. A.-Symmetriebrechung auch eine Lösung der DRAT-widerlegten Ziel-CNF mit Symmetriebrechung liefern würde, folgt die Unerfüllbarkeit des Quell-Teilfalls:
+  1. **Bahn `1402`, `sub=33 (02_12_12)` $\to$ `sub=30 (01_12_12)`:** $g_{1402}(x, y, z) = (x, y + z, 2z) \in G$ ($\lambda_0 = \lambda_1 = 1, \lambda_2 = 2, u_{12} = 1$) fixiert $H_0$, vertauscht $H_1 \leftrightarrow H_2$ und erhält `cube 1402` punktweise. Mit $\pi = (\mathrm{id}, (0\,1), (0\,1))$ gehen die Etiketten $(H_0, H_2)$ von Spalte $a$ auf $(H_0, H_1)$ über und $(H_1, H_2)$ von $b, c$ zunächst auf $(H_2, H_1)$ und durch $(0\,1)$ zurück auf $(H_1, H_2)$ (auch wenn $s = 2$ eine dritte volle Schicht trug, bleibt $s = 2$ in der Ziel-Basis-CNF unbeschränkt).
+  2. **Bahn `1401`, `sub=31 (12_12_12)` $\to$ `sub=25 (02_02_02)`, `sub=32 (12_12_22)` $\to$ `sub=27 (02_02_22)`, `sub=33 (12_22_22)` $\to$ `sub=30 (02_22_22)`:** $g_{1401}(x, y, z) = (x, y, 2z + 1) \in G$ ($\lambda_0 = \lambda_1 = 1, \lambda_2 = 2, t_2 = 1$) vertauscht $H_0 \leftrightarrow H_1$, fixiert $H_2$ und erhält `cube 1401` punktweise. Mit $\pi = (\mathrm{id}, \mathrm{id}, \mathrm{id})$ gehen $(H_1, H_2)$ exakt auf $(H_0, H_2)$ und Typ S `(2, 2)` (inkl. $|A_{u,2}| \in [15, 18]$, kein volles $H_h$, und $\le 6$ Vertreter je $s \in \{0, 1\}$ außerhalb $H_2$) exakt auf Typ S `(2, 2)` über.
+- **Maschineller Basisklausel-Abgleich ([`scripts/p9exakt/verify_partb_sym.py`](../../scripts/p9exakt/verify_partb_sym.py), SHA-256 `3952def6435b71293d5d4e5cf0e28e06ebf44e53a339892cdbdcce48f62bff9c`):**
+  Ohne Symmetriebrechung wurde die gesamte symbolische Basisklauselmenge (Typ 0–3, $y_1$/$y_2$-Definitionen, Typ-D/S-Schichtklauseln, Typ-S-Non-Horiz) sowie die Menge aller Kardinalitätsbedingungen (27 Punkt-Schranken + Typ-S-Kardinalitäten) unter $(g, \pi)$ abgebildet und auf **exakte Mengengleichheit** mit dem Ziel-Teilfall geprüft:
+  - `cube 1402` `02_12_12 -> 01_12_12`: `cube_inv=True`, `clauses_eq=True (2.538)`, `cards_eq=True (27)`.
+  - `cube 1401` `12_12_12 -> 02_02_02`: `cube_inv=True`, `clauses_eq=True (2.538)`, `cards_eq=True (27)`.
+  - `cube 1401` `12_12_22 -> 02_02_22`: `cube_inv=True`, `clauses_eq=True (2.784)`, `cards_eq=True (31)`.
+  - `cube 1401` `12_22_22 -> 02_22_22`: `cube_inv=True`, `clauses_eq=True (3.030)`, `cards_eq=True (35)`.
+
+#### 6.5.3 Schicht-erhaltender Stabilisator `Stab_0(1401)` und `Stab_0(1403)` (Ordnung `324`)
+- **Maschinelle Generatorprüfung (`verify_partb_sym.py`):** Für alle 6 Generatoren `T_x: (x+1,y,z)`, `T_y: (x,y+z+1,z)` (für `1401`) bzw. `(x,y+z+2,z)` (für `1403`), `L_1: (x,2y,z)`, `U_01: (x+y,y,z)`, `L_0: (2x,y,z)`, `U_02: (x+z,y,z)` wurde maschinell geprüft: `cube_inv=True`, `base_clauses_inv=True` und `cards_inv=True` für alle `4/4` Restfälle auf `1401` und alle `6/6` Restfälle auf `1403`; erzeugte Gruppenordnung je exakt `324`.
+- **Symmetriebrechung auf Spalte `u = 5` ([`scripts/p9exakt/prove_partb_rest.py`](../../scripts/p9exakt/prove_partb_rest.py), SHA-256 `2c6cd882c48a43e677ecb7b220337a31b534e7454c02fe8bd1eb4ea625db05e1`):**
+  - `1401` (Nr. 1–4 wie vorgeschlagen auf $A_{5,2}$; `S3_lex` nur auf `(3, 4)` bei `02_02_22`, bei `02_22_22`/`22_22_22` deaktiviert).
+  - `1403` (Nr. 1–3 auf $c(p) \in \{0, 1, 2\}$ über $H_0$; **eindeutig festgelegte Nr. 4** via $U_{02}$ auf $(*, 0, 2)$: `y1[5, 2, (0, 0, 2)] >= y1[5, 2, (1, 0, 2)] >= y1[5, 2, (2, 0, 2)]`, da $U_{02}$ ganz $H_0$ fixiert und auf $z = 2$ die $x$-Gerade um $2 u_{02} \pmod 3$ zyklisch verschiebt; `S3_lex` nur auf `(3, 4)` bei `01_01_12`/`02_02_12`, sonst deaktiviert).
+  - **Erschöpfende Korrektheitsprüfung (`verify_stab_clauses_exhaustively`):** Bestanden auf allen `510` echten nichtleeren $H_0$-Teilmengen und `511` nichtleeren $H_1$-Teilmengen für `1401` sowie allen $3^9 = 19.683$ $H_0$-Färbungen und $2^3 = 8$ $H_2$-Bitstrings für `1403`.
+
+#### 6.5.4 Aktualisierter Teilstand & getrennte Belegart (`data/phase9_m3/q3_m42_drat.csv`)
+
+- **Neue CSV-SHA-256:** `f3f7dc40f99f74ccdacb8ee9501d9abafd8ca014d61e7f16a900b839cf7c2ae2` (`22.147` Datenzeilen: **`22.136` DRAT-verifiziert**, **`3` `EQUIV_VERIFIED`**, **`8` `UNKNOWN`**; `0 SAT`, `0 DRAT_FAIL`).
+- **Gesamtstatus:** **$42 \le m_3(3) \le 43$ bleibt bestehen** — **`1.402 / 1.404` (`99,86 %`) Bahnen abgeschlossen**, nur noch **`2` Teil-B-Bahnen** (`1401`, `1403`) mit **`7` nicht-äquivalenten offenen Teilfällen** (+ `1` äquivalenter Teilfall `1401 sub=33`):
+  - In Schritt 1 (2 h) DRAT-verifiziert (`35` Teilfälle): Bahnen **`1256`, `1322`, `1398`, `1400`** vollständig abgeschlossen (`35/35`), dazu `1401` (`sub=24, 25, 28`) und `1402` (`sub=27, 29, 30, 32`).
+  - In Schritt 2 (2 h) mit `Stab324` neu DRAT-verifiziert (`3` Teilfälle): `1401 sub=27 (02_02_22+Stab324)` (`997,4 s + 1401,0 s`, `791,4 MB`), `1403 sub=17 (01_01_12+Stab324)` (`37,9 s + 29,6 s`), `1403 sub=20 (01_02_12+Stab324)` (`173,7 s + 155,4 s`).
+
+| Bahn (`cube_idx`) | DRAT-verifiziert | Per Äquivalenz | Offen (nicht-äquiv. / gesamt) | Offene Teilfälle |
+|---:|---:|---:|---:|---|
+| `1401` | `29 / 35` | `2 / 35` (`31->25`, `32->27`) | `3 / 4` | `29 (02_12_22)`, `30 (02_22_22)`, `34 (22_22_22)` [je `1200 s` `UNKNOWN` mit `Stab324`]; sowie `33 (12_22_22)` $\equiv$ `30` |
+| `1403` | `31 / 35` | `0 / 35` | `4 / 4` | `22 (01_12_12)` [bei `10:46` am 2-h-Budget gestoppt], `26 (02_02_12)`, `28 (02_12_12)`, `31 (12_12_12)` [noch nicht mit `Stab324` gerechnet] |
+
+- **Getrennte Belegart:**
+  1. **Rechnung mit DRAT-Zertifikat:** `22.136` `s VERIFIED`-Einzelbeweise (`29,947 GB`, SHA-256 je Beweis in `data/phase9_m3/q3_m42_drat.csv`; reine CPU-Summe `17.552,5 s` CaDiCaL + `17.150,9 s` `drat-trim` = `34.703,5 s`). Schließt **`1.401 / 1.404` Bahnen** rein per DRAT (darunter alle `1.377/1.377` Teil A und `24/27` Teil B) sowie `29/35` auf `1401` und `31/35` auf `1403`.
+  2. **Per Äquivalenz (Argument + maschineller Basisklausel-Abgleich `verify_partb_sym.py`, noch nicht gegengelesen):** `3` Teilfälle (`1402 sub=33 -> sub=30`, `1401 sub=31 -> sub=25`, `1401 sub=32 -> sub=27`); schließt Bahn `1402` vollständig (`1.402 / 1.404`).
+  3. **Argument (noch nicht gegengelesen):** Reduktionen §2, §6.2, `Stab_0`-Symmetriebrechung §6.5.3 sowie Vollständigkeit von `enum_cubes_q3.cpp` nur noch für Teil A von $M = 42$ (`M = 39, 40, 41` und Teil B von $M = 42$ sind vollständig in Python abgeglichen).
+  4. **Offen:** `2` Bahnen (`1401`: `3` nicht-äquivalente Teilfälle + `1` äquivalent; `1403`: `4` Teilfälle).
+
+
 
