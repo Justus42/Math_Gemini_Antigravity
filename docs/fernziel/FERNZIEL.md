@@ -35,7 +35,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 | | Aussage | Beleg | Quelle |
 |---|---|---|---|
-| Nichtexistenz OA | `Δ ≥ 1` (auch nichtlinear) | B (Literatur, Lesestand prüfen) | Bespalov 2022 |
+| Nichtexistenz OA | `Δ ≥ 1` (auch nichtlinear); vorher q = 5 (Kounias–Petros 1975), q = 5, 7 (Kokkala–Krotov–Östergård 2015) | B (Literatur) | Bespalov 2022 |
 | Untergrenze B3 | `Δ ≳ q^{t/2} / √3` (Faktor 0,58–0,60 für q = 5…49); 15 (q=5), 203 (q=7) | **A** (Lean) | `open-conjecture-targets/ziele/can-464/lean/Can464/B3*.lean` |
 | Obergrenze, Tabelle | 200 (q=5), 45619 (q=7) | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{t − 1/2}` (LIN-2D-Lift) | B | wie oben |
@@ -46,6 +46,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 | | Aussage | Beleg | Quelle |
 |---|---|---|---|
+| Untergrenze, Literatur | `Δ ≥ q^{t−q}` (Bush + Symbolschnitt); q = 2 exakt `⌊2^t/3⌋`; q = 3: `Δ ≥ (2/9)·3^t` | B (Literatur) | Literaturkarte |
 | Untergrenze B2 | allgemeine Ungleichung; bei `t = q`: `Δ ≥ (2 − o(1)) q^{q−2}` | **A** (Lean; Asymptotik: Rechnung Claude, bestätigt ChatGPT) | `lean/Can464/Challenge.lean`, `Solution.lean` |
 | Obergrenze, Tabelle | 84 (`(4,6,4)`), 1125 (`(5,7,5)`) | A (Tabelle) | `ca_frame.csv` |
 
@@ -53,13 +54,13 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 | | Aussage | Beleg | Quelle |
 |---|---|---|---|
-| Untergrenze | für `t ≥ 4` keine Schranke `q^t + c` mit `c > 1` in der gelesenen Literatur | B (Literatur, Stand 29.11.) | [`LITERATURE_CHECK_CAN_QPLUS2.md`](../LITERATURE_CHECK_CAN_QPLUS2.md) |
+| Untergrenze | für `t ≥ 4` keine Schranke `q^t + c` mit `c > 1`; für `q ≥ 9` ungerade und `4 ≤ t ≤ q − 2` nicht einmal `Δ ≥ 1` (nichtlineare MDS-Vermutung offen) | B (Literatur) | [`LITERATURE_CHECK_CAN_QPLUS2.md`](../LITERATURE_CHECK_CAN_QPLUS2.md), Literaturkarte |
 | Obergrenze, Quadrate | `Δ ≤ q^{t−1/2}` | B | LIN-2D |
 | Obergrenze, Primzahlen | Lift: `Δ ≈ (m₂(p)/p² − 1) q^t`, `m₂(p)/p² ≤ 17/12` explizit | B | `THEOREMS.md` §1 |
 
 ## 3. Offene Teilfragen (rückwärts vom Fernziel)
 
-1. **R1:** `Ω(q)` gegengelesen (03.12.). Offen: Neuheit; Zusatz ohne Ebene (C).
+1. **R1:** `Ω(q)` gegengelesen (03.12.), laut Literaturkarte neu. Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
 2. **R1:** Superlinear durch Kopplung mehrerer Symbolschnitte? Bezug: Ball–Csajbók (2019), Mengen mit wenigen ungeraden Sekanten (nur desarguessch).
 3. **R2/R3:** Gemeinsames Prinzip hinter B2 und B3; geht der Wurzel-Exponent in B3 nach oben?
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
@@ -82,6 +83,18 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 - Werte in der Tafel nur mit Belegart; „C“ wird erst nach Gegenlese „B“.
 - Neuheit erst nach Literaturkarte behaupten.
 
-## 6. Literatur zur Abgrenzung (wird mit der Literaturkarte gefüllt)
+## 6. Literatur zur Abgrenzung
+
+Literaturkarte: [`LITERATURKARTE_GEMINI_2026-12-03.pdf`](LITERATURKARTE_GEMINI_2026-12-03.pdf) (Gemini Deep Research, 03.12.; Lesestände dort je Quelle). Kernbefunde, noch nicht von uns im Original geprüft:
+
+- R1: seit CKRS 2010 keine mit `q` wachsende Untergrenze (Tabelle: 12). Bedingt (Ebene desarguessch) folgt aus Ball–Csajbók 2019/20 `Δ ≥ 2q`; die Füredi-Schwelle kappt jede Schranke dieses Rahmens bei `2q`.
+- R2: nur `Δ ≥ 1` bekannt; keine quantitative Fassung von Bespalov/Vorob'ev.
+- R3: nur `Δ ≥ q^{t−q}` für `q ≥ 4`; kein exakter Wert für `CAN(4, 6, 4)`.
+- Fehler der Karte: Sie hält `o(S) = ω(1)` für nicht-desarguessche Ebenen für unbekannt; die Paritätszählung (R1, §3.1) gibt `o(S) ≥ q` elementar in jeder Ebene.
+- Unsicher: Vorob'ev Thm. 1 (Klammerung), Marosi 2026, IRSI-Einträge, Bai 2026 (unbegutachtet).
+
+Danach wären R1b, B2 und B3 in ihren Bereichen jeweils die ersten über eine Konstante hinausgehenden Untergrenzen. Neuheit vor einer Veröffentlichung im Original prüfen (CKRS, Füredi, Martin 1967, Bespalov, Kounias–Petros).
+
+Weitere Quellen: Bush 1952; Ball 2012; Ball–Csajbók 2019; Gijswijt–Polak 2025/26.
 
 CKRS 2010 (Thm. 8.1); Bush 1952; Kounias–Petros 1975; Bespalov 2020/2022; Ball 2012 (MDS-Vermutung, Primzahlen); Ball–Csajbók 2019; Gijswijt–Polak 2025/26 (SDP, Covering Codes).
