@@ -1,0 +1,86 @@
+# Fernziel: Überschuss jenseits der OA-Grenze (`docs/fernziel/FERNZIEL.md`)
+
+- **Stand:** 03.12.2026, Gerüst (Claude). Gemeinsame Anzeigetafel aller Agenten. Werte nur mit Quelle und Belegart.
+- **Ablage:** Theorie, Tafel und Aufträge hier in `docs/fernziel/`. Lean-Beweise bleiben in `Justus42/open-conjecture-targets` (`ziele/can-464/lean/`, CI dort); hier nur verlinkt.
+
+## 1. Die Frage
+
+Für `k` jenseits der Länge, bei der ein orthogonales Array mit Index 1 (gleichwertig: ein MDS-Code, auch nichtlinear) existieren kann, sei
+
+`Δ(t, k, q) := CAN(t, k, q) − q^t`.
+
+**Fernfrage:** Welche Größenordnung hat `Δ` unmittelbar jenseits dieser Grenze, vor allem bei `k = q + 2`, und welche Strukturen erzwingen den Überschuss?
+
+Bezug nach außen: MDS-Vermutung und nichtlineare MDS-Codes (Codierungstheorie), Bögen, Hyperovale und Sekanten in projektiven Ebenen (endliche Geometrie), allgemeine Untergrenzen für Covering Arrays (CKRS 2010 und Nachfolger).
+
+Ergebnisse in unseren eingeschränkten Modellen (`M(R)`, `M_3`) zählen hier nur, wenn sie eine Schranke für **beliebige** Arrays liefern oder eine Obergrenze konstruieren.
+
+## 2. Anzeigetafel
+
+Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengelesen, **C** behauptet / ungelesen, **D** Einschätzung. Tabellenwerte: `ca-tools @ ddf07b6` (02.12.2026).
+
+### R1: `t = 3`, `k = q + 2`, `q` ungerade (endliche Geometrie)
+
+| | Aussage | Beleg | Quelle |
+|---|---|---|---|
+| Untergrenze, bekannt | `Δ ≥ c(q)`, konstant (12 für `q ≥ 11`; 11 für `q = 7, 9`) | B (Literatur) | CKRS 2010 Thm. 8.1; ca-tools R15 |
+| Untergrenze, Kandidat | `Δ ≥ ⌈3q² / (2(q+1))⌉ = Ω(q)` | **C** (ChatGPT 03.12., Geometrieteil von Claude nachgerechnet, Übertragung in Zeilen ungeprüft) | folgt |
+| Obergrenze, Tabelle | `Δ`: 127 (q=7), 216 (9), 897 (13), 3445 (23), 3000 (25), also etwa `5q²` bis `7q²` | A (Tabelle) | `ca_frame.csv` |
+| Obergrenze, Quadrate | `Δ ≤ q^{5/2} − q^{3/2}` (LIN-2D, Lift `t = 3`) | B | [`LIN2D_BEWEIS_codex.md`](../extern/LIN2D_BEWEIS_codex.md) |
+
+**Lücke:** Konstante (bzw. `Ω(q)`) gegen `Θ(q²)` bis `q^{5/2}`.
+
+### R2: `t = q − 1`, `k = q + 2`, `q` ungerade (erweiterte perfekte Codes)
+
+| | Aussage | Beleg | Quelle |
+|---|---|---|---|
+| Nichtexistenz OA | `Δ ≥ 1` (auch nichtlinear) | B (Literatur, Lesestand prüfen) | Bespalov 2022 |
+| Untergrenze B3 | `Δ ≳ q^{t/2} / √3` (Faktor 0,58–0,60 für q = 5…49); 15 (q=5), 203 (q=7) | **A** (Lean) | `open-conjecture-targets/ziele/can-464/lean/Can464/B3*.lean` |
+| Obergrenze, Tabelle | 200 (q=5), 45619 (q=7) | A (Tabelle) | `ca_frame.csv` |
+| Obergrenze, Quadrate | `Δ ≤ q^{t − 1/2}` (LIN-2D-Lift) | B | wie oben |
+
+**Lücke:** Exponent `t/2` gegen `t − 1/2`.
+
+### R3: `t ≥ q`, `k = t + 2` (jenseits der Bush-Schranke)
+
+| | Aussage | Beleg | Quelle |
+|---|---|---|---|
+| Untergrenze B2 | allgemeine Ungleichung; bei `t = q`: `Δ ≥ (2 − o(1)) q^{q−2}` | **A** (Lean; Asymptotik: Rechnung Claude, bestätigt ChatGPT) | `lean/Can464/Challenge.lean`, `Solution.lean` |
+| Obergrenze, Tabelle | 84 (`(4,6,4)`), 1125 (`(5,7,5)`) | A (Tabelle) | `ca_frame.csv` |
+
+### R4: `3 ≤ t ≤ q`, `k = q + 2`, allgemein
+
+| | Aussage | Beleg | Quelle |
+|---|---|---|---|
+| Untergrenze | für `t ≥ 4` keine Schranke `q^t + c` mit `c > 1` in der gelesenen Literatur | B (Literatur, Stand 29.11.) | [`LITERATURE_CHECK_CAN_QPLUS2.md`](../LITERATURE_CHECK_CAN_QPLUS2.md) |
+| Obergrenze, Quadrate | `Δ ≤ q^{t−1/2}` | B | LIN-2D |
+| Obergrenze, Primzahlen | Lift: `Δ ≈ (m₂(p)/p² − 1) q^t`, `m₂(p)/p² ≤ 17/12` explizit | B | `THEOREMS.md` §1 |
+
+## 3. Offene Teilfragen (rückwärts vom Fernziel)
+
+1. **R1:** Trägt die `Ω(q)`-Schranke? Kritischer Schritt: Liefert ein Symbolschnitt unter der Annahme `N < q³ + c·q` noch eine projektive Ebene (bei CKRS reicht `N < q³ + 12`), und wie werden kollineare Tripel zu Zusatzzeilen?
+2. **R1:** Superlinear durch Kopplung mehrerer Symbolschnitte? Bezug: Ball–Csajbók (2019), Mengen mit wenigen ungeraden Sekanten (nur desarguessch).
+3. **R2/R3:** Gemeinsames Prinzip hinter B2 und B3; geht der Wurzel-Exponent in B3 nach oben?
+4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
+5. **Obergrenzen:** Ist `Θ(q²)` bei `t = 3` (Primzahlen) bzw. `q^{t−1/2}` (Quadrate) der wahre Exponent oder ein Artefakt der Lift-Bauart?
+
+## 4. Wer arbeitet woran
+
+| Linie | Agent | Abnahme durch |
+|---|---|---|
+| Literaturkarte zu `Δ` | Gemini Deep Research | Claude |
+| R1, geometrische Untergrenzen `t = 3` | ChatGPT | Claude (nicht der Entwickler) |
+| R2/R3, B2/B3, Neuheit | Claude | ChatGPT |
+| Formalisierung belastbarer Sätze | Codex (Lean) | CI in `open-conjecture-targets` |
+| Rechnen, Altaufträge | Antigravity | Claude |
+
+## 5. Regeln
+
+- Jeder Auftrag nennt die Zeile der Tafel, die er bewegen soll, und ein Abbruchkriterium. Tabellenrekorde allein sind kein Ziel; vorbereitete Altaufträge dürfen ohne Claude-Kapazität abgeschlossen werden.
+- Wer eine Aussage entwickelt, nimmt sie nicht ab.
+- Werte in der Tafel nur mit Belegart; „C“ wird erst nach Gegenlese „B“.
+- Neuheit erst nach Literaturkarte behaupten.
+
+## 6. Literatur zur Abgrenzung (wird mit der Literaturkarte gefüllt)
+
+CKRS 2010 (Thm. 8.1); Bush 1952; Kounias–Petros 1975; Bespalov 2020/2022; Ball 2012 (MDS-Vermutung, Primzahlen); Ball–Csajbók 2019; Gijswijt–Polak 2025/26 (SDP, Covering Codes).

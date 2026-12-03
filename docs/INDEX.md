@@ -10,6 +10,7 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`BAI2026D_TAB3_ABGLEICH.md`](BAI2026D_TAB3_ABGLEICH.md) | aktuell |
 | [`CA_TOOLS_WANTED_85_86.md`](CA_TOOLS_WANTED_85_86.md) | abgeschlossen (Stand 25.11., Phase-5-Erkundung) |
 | [`FELD.md`](FELD.md) | aktuell |
+| [`fernziel/FERNZIEL.md`](fernziel/FERNZIEL.md) | aktuell (Anzeigetafel Fernziel Δ, ab 03.12.) |
 | [`GENERAL_TQV_PROOF.md`](GENERAL_TQV_PROOF.md) | abgeschlossen (Formel durch Bauart §14 in `PHASE7_T2_REDUCTION.md` verbessert; Kopf mit Sperrvermerk veraltet) |
 | [`GENERAL_TQV_SCAN.md`](GENERAL_TQV_SCAN.md) | überholt durch `LANDKARTE.md` |
 | [`INDEX.md`](INDEX.md) | aktuell |
