@@ -8,7 +8,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Ziele
 
-1. Phase 8: 30 Zellen gemergt. Rest: [`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md); Pilot `#145` & Paket `#150` in Tabelle (`35de174`). **`LIN-2D` Extern:** `(6,18,16)` (`20709376`) & `(5,27,25)` (`11640625`) fertig ([`LIN2D_EXTERN`](docs/p8rest/LIN2D_EXTERN.md); `ca_count` POS/NEG voll, `zaehler.c` POS voll / NEG Slice, Zips, `check_submission` OK, Plan: exakt über `ca_count`). Duplikat-Korrektur: 14 mitkorr., 2 entf. (`#150`).
+1. Phase 8: 30 Zellen gemergt. Rest: [`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md); Pilot `#145` & Paket `#150` in Tabelle (`35de174`). **`LIN-2D` Extern:** `(6,18,16)` & `(5,27,25)` eingereicht als [`#162`](https://github.com/chrispbsmolen/ca-tools/pull/162) (04.12., Prüfungen grün; Release `lin2d-extern-2026-12`).
 2. `M_3(R_3)`, `k = q + 3`: Paket A gemergt (#142, 13/13). Offen: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; `P1`–`P11`.
 3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (C.2). `LIN2D-Q9-BRUEN`: `q = 4` Min 22, `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`M3-Q3-M42-REST` (`full-bg3`):** `42 <= m_3(3) <= 43` (`M <= 41` DRAT + Py-Abgleich exakt; `M = 42`: `1402/1404` zu — `1401` DRAT, `1402` Äquiv., `1401`/`1403` (7 Teilfälle) offen; [Bericht](docs/phase9/M3_EXAKT_KLEIN.md)). Gegenlesen, Lean-Lift, Lit. offen. R1: Bauplan `q = 7` erfolglos; `R1-C` geparkt, `R1-D`: `q = 5` unmöglich (DRAT, [Bericht](docs/fernziel/R1_D_Q5_EXAKT.md), [Tafel](docs/fernziel/FERNZIEL.md)).
 
@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- `LIN2D-EXTERN`: Release `lin2d-extern-2026-12`, `RULES`-Ausnahme `ca_verify` & Einreichung ([`LIN2D_EXTERN`](docs/p8rest/LIN2D_EXTERN.md)); 14 `P8_KORREKTUR`-Zellen mitkorrigieren (2 durch `#150` entfallen); `(6,27,25)`, Paket B und `v < q` über welche Ablage?
+- Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools nutzt seit `#155` Zenodo).
 - `main` auf „nur über Pull Requests“ stellen (seit 01.12. arbeitet auch Codex am Repo)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
 
