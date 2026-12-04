@@ -111,7 +111,7 @@ Literaturkarte: [`LITERATURKARTE_GEMINI_2026-12-03.pdf`](LITERATURKARTE_GEMINI_2
 - Fehler der Karte: Sie hält `o(S) = ω(1)` für nicht-desarguessche Ebenen für unbekannt; die Paritätszählung (R1, §3.1) gibt `o(S) ≥ q` elementar in jeder Ebene.
 - Unsicher: Vorob'ev Thm. 1 (Klammerung), Marosi 2026, IRSI-Einträge, Bai 2026 (unbegutachtet).
 
-Danach wären R1b, B2 und B3 in ihren Bereichen jeweils die ersten über eine Konstante hinausgehenden Untergrenzen. Neuheit vor einer Veröffentlichung im Original prüfen (CKRS, Füredi, Martin 1967, Bespalov, Kounias–Petros). Stand 04.12. (Gemini Deep Research, [Abnahme](NEUHEIT_ABNAHME_CLAUDE.md)): A2–A4 nicht gefunden; A1 ist Verschärfung von CKRS Thm. 8.1; A5 offen bis Li–Hao 2022; A6 (Rang-Konstruktion) noch nicht abgeglichen.
+Danach wären R1b, B2 und B3 in ihren Bereichen jeweils die ersten über eine Konstante hinausgehenden Untergrenzen. Neuheit vor einer Veröffentlichung im Original prüfen (CKRS, Füredi, Martin 1967, Bespalov, Kounias–Petros). Stand 04.12. (Gemini Deep Research, [Abnahme](NEUHEIT_ABNAHME_CLAUDE.md)): A2–A4 nicht gefunden; A1 ist Verschärfung von CKRS Thm. 8.1; A5: Grundlagen bekannt, quantitative Schranken nicht gefunden (Li–Hao 2022 im Original gelesen, keine Überschneidung); A6 (Rang-Konstruktion) noch nicht abgeglichen.
 
 Weitere Quellen: Bush 1952; Ball 2012; Ball–Csajbók 2019; Gijswijt–Polak 2025/26.
 
