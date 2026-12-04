@@ -75,7 +75,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 ## 3. Offene Teilfragen (rückwärts vom Fernziel)
 
-1. **R1:** `Ω(q)` gegengelesen (03.12.), laut Literaturkarte neu. Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
+1. **R1:** `Ω(q)` gegengelesen (03.12.); Verschärfung von CKRS Thm. 8.1 (Neuheitsabgleich 04.12.). Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
 2. **R1:** `Ω(q^{7/5})` gegengelesen. Lokale Parität allein reicht nicht (04.12.). Weiter nur mit gemeinsamer Realisierung der Vergleichszeilen (Projektionen auf ≥ 4 Spalten) oder Ganzzahligkeit. Zwischen `7/5` und `3/2` ist die Relaxation selbst nicht ausgereizt.
 3. **R1-OBEN (04.12., geparkt):** `o(q²)` nicht erreicht; RS-Kern-Bauten brauchen `≥ (1−o(1)) q²` (U5), lineare Quotienten `q^{5/2}` (U6). Neuer Ansatz nur ohne OA-Kern.
    **R3 große `t` (04.12.):** Auf `q = s + 1` gelöst bis auf die Konstante (`Θ(q^{t−1})`, B). Offen: Konstante, `O(1/q)` für übrige `q` (Zusatz Claude, C: `O(q^{−0,475})` über Primzahllücken), Ordnung bei `t = q`. Neuheitsabgleich: [`AUFTRAG_GEMINI_NEUHEIT.md`](AUFTRAG_GEMINI_NEUHEIT.md) (A6 ergänzt).
