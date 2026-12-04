@@ -33,6 +33,8 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Messung | Tabellen-Arrays `q = 3, 5, 7, 9`: 50 %, 75 %, 78,1 %, 86,4 % des Paarüberschusses außerhalb der besten Permutation je Spaltenpaar | B (gerechnet, nachgerechnet) | [`R1_C_STREUUNG.md`](R1_C_STREUUNG.md) §3 |
 | Obergrenze, Tabelle | `Δ`: 127 (q=7), 216 (9), 897 (13), 3445 (23), 3000 (25), also etwa `5q²` bis `7q²` | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{5/2} − q^{3/2}` (LIN-2D, Lift `t = 3`) | B | [`LIN2D_BEWEIS_codex.md`](../extern/LIN2D_BEWEIS_codex.md) |
+| Obergrenze, Fusion | `q = 2^h − 1`: `Δ ≤ 3q² + 3q` (Hyperoval-OA, Fusion); reine Fusion plus Streichen kommt nicht unter `(q+1)³ − 2` | B (Standardbauart; Grenze ChatGPT 04.12., Gegenlese Claude) | [`R1_OBEN.md`](R1_OBEN.md) U2a/U2b |
+| Konstruktionsgrenze | Vollständiger Reed–Solomon-Kern auf `q + 1` Spalten (`q` ungerade), beliebige Zusatzspalte und Korrekturzeilen: `Δ ≥ q(q−1)²/(q+1)`; Zusatzspalte über linearen 2D-Quotienten: `Δ ≥ (1+o(1)) q^{5/2}`. `Δ = o(q²)` braucht einen Bau ohne fast vollständigen RS-Kern | B (Klassensätze) | [`R1_OBEN.md`](R1_OBEN.md) U5/U6, [`R1_OBEN_GEGENLESE_CLAUDE.md`](R1_OBEN_GEGENLESE_CLAUDE.md) |
 
 **Lücke:** `Ω(q^{7/5})` (B; Methode reicht höchstens bis `q^{3/2}`), gegen `O(q²)` (unendlich viele `q`) bis `O(q^{2,525})` nach oben.
 
@@ -75,7 +77,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 1. **R1:** `Ω(q)` gegengelesen (03.12.), laut Literaturkarte neu. Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
 2. **R1:** `Ω(q^{7/5})` gegengelesen. Lokale Parität allein reicht nicht (04.12.). Weiter nur mit gemeinsamer Realisierung der Vergleichszeilen (Projektionen auf ≥ 4 Spalten) oder Ganzzahligkeit. Zwischen `7/5` und `3/2` ist die Relaxation selbst nicht ausgereizt.
-3. **R1-OBEN (04.12., Auftrag an ChatGPT):** Konstruktion mit `Δ = o(q²)` für `t = 3`, `k = q + 2`; [`AUFTRAG_R1_OBEN.md`](AUFTRAG_R1_OBEN.md).
+3. **R1-OBEN (04.12., geparkt):** `o(q²)` nicht erreicht; RS-Kern-Bauten brauchen `≥ (1−o(1)) q²` (U5), lineare Quotienten `q^{5/2}` (U6). Neuer Ansatz nur ohne OA-Kern.
    **R3 große `t` (04.12.):** Auf `q = s + 1` gelöst bis auf die Konstante (`Θ(q^{t−1})`, B). Offen: Konstante, `O(1/q)` für übrige `q` (Zusatz Claude, C: `O(q^{−0,475})` über Primzahllücken), Ordnung bei `t = q`. Neuheitsabgleich: [`AUFTRAG_GEMINI_NEUHEIT.md`](AUFTRAG_GEMINI_NEUHEIT.md) (A6 ergänzt).
    **K3D (04.12., geparkt):** Kopplung über 3D-Unterflächen gibt nur die Konstante `121/120`; Ordnungsgewinn bräuchte ein Strukturargument für nicht sättigende Stücke. Echte Arrays: `η ≈ 2`.
    **R3 (04.12., geparkt):** `(1 − o(1))/q ≤ γ(q) < 3` (B). Über `1/q` braucht es einen Satz, dass schwere Flächen über gemeinsame 3D-Unterflächen gekoppelt sind (`η = o(q)`); dieselbe Art Satz fehlt in R1 (schwere Zellen). Obere Seite: nur nicht permutationsinvariante Bauarten können `O(q^{t−1})` erreichen. Neuheit: Wang–Zhang–Feng 2012 (`q`-äre Unterwürfel-Treffermengen) gelesen, dort nur triviale Untergrenze `q^t`; weitere Literatur offen.
