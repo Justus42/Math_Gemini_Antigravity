@@ -39,10 +39,11 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 |---|---|---|---|
 | Nichtexistenz OA | `Δ ≥ 1` (auch nichtlinear); vorher q = 5 (Kounias–Petros 1975), q = 5, 7 (Kokkala–Krotov–Östergård 2015) | B (Literatur) | Bespalov 2022 |
 | Untergrenze B3 | `Δ ≳ q^{t/2} / √3` (Faktor 0,58–0,60 für q = 5…49); 15 (q=5), 203 (q=7) | **A** (Lean) | `open-conjecture-targets/ziele/can-464/lean/Can464/B3*.lean` |
+| Untergrenze R2-K | `(V + kq⁴)x − kq²(q+1)π_q(x) ≥ q^t(q³ − V)`, `V = q² + q − 1`; also `Δ ≥ (1 − o(1)) q^{t−2}`; 15 (q=5), **1565** (q=7) | **B** (ChatGPT 04.12., Gegenlese Claude) | [`R2_R3_KOPPLUNG.md`](R2_R3_KOPPLUNG.md), [`R2_GEGENLESE_CLAUDE.md`](R2_GEGENLESE_CLAUDE.md) |
 | Obergrenze, Tabelle | 200 (q=5), 45619 (q=7) | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{t − 1/2}` (LIN-2D-Lift) | B | wie oben |
 
-**Lücke:** Exponent `t/2` gegen `t − 1/2`.
+**Lücke:** Exponent `t − 2` (B) gegen `t − 1/2` (Quadrate) bzw. `t` (allgemein).
 
 ### R3: `t ≥ q`, `k = t + 2` (jenseits der Bush-Schranke)
 
@@ -51,6 +52,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Untergrenze, Literatur | `Δ ≥ q^{t−q}` (Bush + Symbolschnitt); q = 2 exakt `⌊2^t/3⌋`; q = 3: `Δ ≥ (2/9)·3^t` | B (Literatur) | Literaturkarte |
 | Untergrenze B2 | allgemeine Ungleichung; bei `t = q`: `Δ ≥ (2 − o(1)) q^{q−2}` | **A** (Lean; Asymptotik: Rechnung Claude, bestätigt ChatGPT) | `lean/Can464/Challenge.lean`, `Solution.lean` |
 | Obergrenze, Tabelle | 84 (`(4,6,4)`), 1125 (`(5,7,5)`) | A (Tabelle) | `ca_frame.csv` |
+| Befund | Summieren aller B2-Schnittungleichungen bringt nichts; die R2-Punktierungsparität greift in R3 nicht (Kugelbelegung im Mittel ≈ q statt 1) | C (ChatGPT, Einschätzung) | [`R2_R3_KOPPLUNG.md`](R2_R3_KOPPLUNG.md) §5 |
 
 ### R4: `3 ≤ t ≤ q`, `k = q + 2`, allgemein
 
@@ -64,7 +66,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 1. **R1:** `Ω(q)` gegengelesen (03.12.), laut Literaturkarte neu. Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
 2. **R1:** `Ω(q^{7/5})` gegengelesen. Lokale Parität allein reicht nicht (04.12.). Weiter nur mit gemeinsamer Realisierung der Vergleichszeilen (Projektionen auf ≥ 4 Spalten) oder Ganzzahligkeit. Zwischen `7/5` und `3/2` ist die Relaxation selbst nicht ausgereizt.
-3. **R2/R3:** Gemeinsames Prinzip hinter B2 und B3; geht der Wurzel-Exponent in B3 nach oben?
+3. **R2/R3:** R2 gelöst bis Exponent `t − 2` (Punktierungsparität + B2-Lochschranke). R3 offen: braucht eine andere Kopplung. Zusatzdiagonale `k = q + t − 1`: `Δ ≥ q^{t−3}·Δ(3, q+2, q)`, also Ordnung `q^{t−8/5}` (B).
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
 5. **Obergrenzen:** Ist `Θ(q²)` bei `t = 3` (Primzahlen) bzw. `q^{t−1/2}` (Quadrate) der wahre Exponent oder ein Artefakt der Lift-Bauart?
 
