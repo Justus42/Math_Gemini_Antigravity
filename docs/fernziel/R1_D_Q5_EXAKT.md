@@ -9,9 +9,9 @@
 
 **Für `q = 5`, `k = 7` gibt es keine solche Menge `F`.** Damit hat kein `CA(N; 3, 7, 5)`, gleich welches `N`, den ganzen Paarüberschuss auf einer gemeinsamen Permutation (`Ω = 0`; Reduktion: [`R1_C_STREUUNG.md`](R1_C_STREUUNG.md) §2.1).
 
-**Belegart:** Rechnung mit geprüftem DRAT-Zertifikat (25/25 Fälle `UNSAT`, je `drat-trim`: `s VERIFIED`) + Argument (Fallteilung nach Symmetrie, §2; Gleichwertigkeit der Kodierung, §3). Das Argument ist nicht gegengelesen.
+**Belegart:** Rechnung mit geprüftem DRAT-Zertifikat + Argument (Gleichwertigkeit der Kodierung, §3; nicht gegengelesen). Zweimal entschieden: (i) **monolithisch ohne jede Symmetriereduktion** (eine Formel, CaDiCaL `UNSAT` in 2 930 s, `drat-trim` `s VERIFIED` in 1 134 s); (ii) über 25 Symmetriefälle (§2), 25/25 `UNSAT`, 25/25 `s VERIFIED`; der schwerste Fall zusätzlich über 52 Unterfälle, 52/52 `s VERIFIED`. Weil (i) ohne Reduktion auskommt, hängt das Ergebnis nicht an §2.
 
-**Was nicht erreicht wurde:** Der zweite, unabhängige Weg (Exact Cover, Algorithmus X) hat `q = 5`, `k = 7` im Budget **nicht entschieden** (§4). Das Ergebnis stützt sich nach Auftrag §3 („oder das Zertifikat geprüft ist“) allein auf die geprüften Zertifikate; eine Übereinstimmung zweier Wege liegt für `q = 5`, `k = 7` nicht vor. Der monolithische SAT-Lauf ohne Symmetriereduktion: siehe §5.
+**Was nicht erreicht wurde:** Der zweite, unabhängige Weg (Exact Cover, Algorithmus X) hat `q = 5`, `k = 7` im Budget **nicht entschieden** (§4). Das Ergebnis stützt sich nach Auftrag §3 („oder das Zertifikat geprüft ist“) auf die geprüften Zertifikate; eine Übereinstimmung mit Exact Cover liegt für `q = 5`, `k = 7` nicht vor. Beide Wege stimmen in allen Kontrollen überein (§1).
 
 ## 1. Gate 0 (Positivkontrollen), beide bestanden
 
@@ -48,7 +48,7 @@ Je Fall wird das Wort `w` als Einheitsklausel gesetzt. Weitere Symmetriebrechung
 
 ## 4. Exact Cover (Algorithmus X), zweiter Weg
 
-[`r1d_dlx.c`](../../scripts/r1d/r1d_dlx.c): Dancing Links, Spalten = 4 200 Objekte, Zeilen = 78 120 Wörter, Wahl der kleinsten Spalte, keine Heuristik, keine Symmetriereduktion außer optionalem `--fix`. Unabhängig von der SAT-Kodierung geschrieben (eigene Objekt- und Wortnummerierung).
+[`r1d_dlx.c`](../../scripts/r1d/r1d_dlx.c): Dancing Links, Spalten = 4 200 Objekte, Zeilen = 78 120 Wörter, Wahl der kleinsten Spalte, keine Heuristik, keine Symmetriereduktion außer optionalem `--fix`. Unabhängig von der SAT-Kodierung geschrieben (eigene Objekt- und Wortnummerierung). Die Gate-0-Läufe nutzten den ersten Build, der die Zeitgrenze nur alle 65 536 Knoten prüfte; danach wurde nur diese Prüfung auf alle 256 Knoten geändert (Stand im Repo), die Suche ist gleich.
 
 | Lauf | Grenze (CPU) | Knoten | Ergebnis |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Durchsatz ≈ 450–620 Knoten/s (1 Kern). Ursache: kein Lernen, jede Wahl deckt
 
 - **Fälle:** 25/25 `UNSAT` (CaDiCaL Exit 20), 25/25 `drat-trim` `s VERIFIED`. Tabelle mit Zeiten, SHA-256 von CNF und DRAT-Datei: [`r1d_q5/cases_q5k7.csv`](r1d_q5/cases_q5k7.csv). Summe Lösen 1 768,5 s, Summe `drat-trim` 656,8 s, DRAT gesamt 222 MB (nach Prüfung gelöscht, reproduzierbar). Schwerster Fall `0010000`: 1 206,9 s + 471,4 s.
 - **Unterfälle von `0010000`** (zusätzlich, während `0010000` lief; zweites Objekt `O1 = ({0,1,3},(0,0,1))`, Gruppe: Tausch Spalten 0↔1, `S_3` auf Spalten 4–6, `S_3` auf Symbolen 2–4; [`r1d_subcases_0010000.py`](../../scripts/r1d/r1d_subcases_0010000.py), 52 Unterfälle): siehe §5a. Für das Ergebnis nicht nötig, weil `0010000` direkt geschlossen ist.
-- **Monolithisch ohne Symmetriereduktion:** siehe §5b.
+- **Monolithisch ohne Symmetriereduktion:** `UNSAT`, DRAT geprüft, siehe §5b.
 
 ### 5a. Unterfälle `0010000`
 
@@ -72,7 +72,7 @@ Durchsatz ≈ 450–620 Knoten/s (1 Kern). Ursache: kein Lernen, jede Wahl deckt
 
 ### 5b. Monolithischer Lauf
 
-MONO_PLATZHALTER
+Formel `h57.cnf` (hierarchische Kodierung, keine Fallklausel, keine Symmetriebrechung; SHA-256 `a4da5ab1cd65ef7e269076b2aa53b1d7a1386b5df7641a106a050c47a51ce830`), CaDiCaL `--seed=1` ohne Zeitgrenze, Start 09:35 UTC: Exit 20, `s UNSATISFIABLE`, 2 892,9 s Prozesszeit / 2 930,3 s Wand. DRAT 311 853 829 Byte, SHA-256 `f2d1d89ffa27099950a7da2a18b1ac4fa9ffaf2c8508431267578dfe3bbe32a6`. `drat-trim h57.cnf h57.drat -t 3300`: Exit 0, **`s VERIFIED`**, 1 133,6 s; Kern 598 582 von 5 072 480 Klauseln, 289 649 von 1 198 965 Lemmata, 0 RAT-Lemmata. DRAT-Datei nach der Prüfung gelöscht (reproduzierbar, §8).
 
 ## 6. Auftrag §4 („bei Lösung“)
 
@@ -86,14 +86,20 @@ Nebenbefund (Argument, nicht gerechnet für `k = 7`): `t(a)` ist für jede Lösu
 - **Parameter & Seed:** CaDiCaL `--seed=1`, Zeitgrenze je Fall `-t 1800` (Unterfälle `-t 1200`), `drat-trim -t 20000`. DLX `--limit` wie in §4.
 - **Werkzeuge:** CaDiCaL `github.com/arminbiere/cadical @ e4d9bd93af444c6575a908a24da2c4130cb2a1c7` (gebaut mit `./configure && make`); `drat-trim` `github.com/marijnheule/drat-trim @ 2e3b2dc0ecf938addbd779d42877b6ed69d9a985` (`gcc -O2`). Python 3, `gcc`.
 - **Hardware:** Intel Xeon @ 2,10 GHz, 4 vCPU, 15 GB RAM; höchstens 4 Prozesse gleichzeitig.
-- **Zeitbudget/Laufzeit:** Budget 2 h Wand (09:22–11:22 UTC). WANDZEIT_PLATZHALTER Reproduktion: 0 s (nicht wiederholt).
+- **Zeitbudget/Laufzeit:** Budget 2 h Wand (09:22–11:22 UTC). Erstlauf-Wandzeit gesamt 09:22–10:45 UTC ≈ 83 min (Bau der Löser, Kontrollen, Fälle, Unterfälle, Monolith und seine DRAT-Prüfung parallel auf 4 Kernen); CPU-Summe der zählenden Schritte: Fälle 1 768,5 + 656,8 s, Unterfälle 1 286,2 + 414,8 s, Monolith 2 892,9 + 1 133,6 s; DLX ≈ 33 min CPU. Reproduktion: 0 s (nicht wiederholt).
 - **Durchsatz:** `moves/sec` entfällt (SAT); DLX ≈ 450–620 Knoten/s.
 - **Bestwert:** entfällt (Entscheidungsfrage; Ergebnis „keine Lösung“).
-- **Belegart:** Rechnung mit geprüftem DRAT-Zertifikat (25/25) + Argument (§2, §3, ungelesen). Exact Cover: nicht entschieden.
+- **Belegart:** Rechnung mit geprüftem DRAT-Zertifikat (monolithisch 1/1, Fälle 25/25, Unterfälle 52/52) + Argument (§3, ungelesen). Exact Cover: nicht entschieden.
 
 ## 8. Reproduktion
 
-Vom Repo-Stamm, mit `CAD` = CaDiCaL-Binary, `DT` = `drat-trim`-Binary:
+Hauptergebnis (monolithisch), vom Repo-Stamm, mit `CAD` = CaDiCaL-Binary, `DT` = `drat-trim`-Binary:
+
+```bash
+python3 scripts/r1d/r1d_sat_encode_hier.py 5 7 h57.cnf && sha256sum h57.cnf && $CAD --seed=1 h57.cnf h57.drat; $DT h57.cnf h57.drat
+```
+
+Erwartung: SHA-256 `a4da5ab1…e51ce830`, `s UNSATISFIABLE`, `s VERIFIED` (≈ 50 + 20 min auf 1 Kern). Fallweise:
 
 ```bash
 for c in $(python3 scripts/r1d/r1d_cases.py); do python3 scripts/r1d/r1d_sat_encode_hier.py 5 7 case_$c.cnf --fix $c; $CAD -q --seed=1 case_$c.cnf case_$c.drat; $DT case_$c.cnf case_$c.drat; done
@@ -103,6 +109,6 @@ Erwartung: 25 × `s UNSATISFIABLE` und 25 × `s VERIFIED`; SHA-256 jeder CNF wie
 
 ## 9. Offene Punkte
 
-- Gegenlese von §2 und §3 (Fallteilung, Gleichwertigkeit der Kodierung).
+- Gegenlese von §3 (Gleichwertigkeit der Kodierung); §2 nur für die Fall-Läufe nötig.
 - Zweiter Weg (Exact Cover) für `q = 5`, `k = 7` nicht entschieden; ein schnellerer Exact-Cover-Löser oder eine zweite, getrennt geschriebene SAT-Kodierung mit Zertifikat wäre die Gegenprobe.
 - `q ≥ 7` nicht gerechnet (Auftrag: keine Suche bei `q = 7`).
