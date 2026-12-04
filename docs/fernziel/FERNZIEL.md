@@ -1,6 +1,6 @@
 # Fernziel: Überschuss jenseits der OA-Grenze (`docs/fernziel/FERNZIEL.md`)
 
-- **Stand:** 03.12.2026, Gerüst (Claude). Gemeinsame Anzeigetafel aller Agenten. Werte nur mit Quelle und Belegart.
+- **Stand:** 04.12.2026, Gerüst (Claude). Gemeinsame Anzeigetafel aller Agenten. Werte nur mit Quelle und Belegart.
 - **Ablage:** Theorie, Tafel und Aufträge hier in `docs/fernziel/`. Lean-Beweise bleiben in `Justus42/open-conjecture-targets` (`ziele/can-464/lean/`, CI dort); hier nur verlinkt.
 
 ## 1. Die Frage
@@ -69,7 +69,8 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 3. **R2/R3:** R2 gelöst bis Exponent `t − 2` (Punktierungsparität + B2-Lochschranke). R3 offen: braucht eine andere Kopplung. Zusatzdiagonale `k = q + t − 1`: `Δ ≥ q^{t−3}·Δ(3, q+2, q)`, also Ordnung `q^{t−8/5}` (B).
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
 5. **R1, Bauplan ganzzahlig (04.12.):** Fraktionale Gegenkonstruktion über RS-OA + Zusatzzeilen bei `q = 7` nicht angenähert: bestes Δ = 252 (Tabelle 127). Grund: Lücken auf `a ≠ b` lassen sich nicht bündeln (höchstens 3 je Zeile, exakt für einen Rahmen). Heuristische Suche erfolglos, [`R1_BAUPLAN_TEST.md`](R1_BAUPLAN_TEST.md).
-6. **Obergrenzen:** Ist `Θ(q²)` bei `t = 3` (Primzahlen) bzw. `q^{t−1/2}` (Quadrate) der wahre Exponent oder ein Artefakt der Lift-Bauart?
+6. **R1-(c), Streuung (04.12., Auftrag an ChatGPT, noch ohne Ergebnis):** Muss der Paarüberschuss echter Arrays außerhalb jeder Permutation liegen und breit gestreut sein? Vorüberlegung Claude (D, ungelesen): eine Permutation als Maß reicht wohl nicht (Mischung von `w` umbenannten Zeugen bleibt bei `d ≈ C·w·q^{3/2}`); Gleichmaß erzwingt in (4.1) `d ≥ (3/8)q²`. Gesucht: ganzzahliger Satz über die Streubreite `w`. [`AUFTRAG_R1C_PERMUTATION.md`](AUFTRAG_R1C_PERMUTATION.md).
+7. **Obergrenzen:** Ist `Θ(q²)` bei `t = 3` (Primzahlen) bzw. `q^{t−1/2}` (Quadrate) der wahre Exponent oder ein Artefakt der Lift-Bauart?
 
 ## 4. Wer arbeitet woran
 
