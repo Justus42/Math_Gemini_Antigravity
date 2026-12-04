@@ -49,6 +49,8 @@ Kandidaten, die nur einen Verifier bestehen oder ohne SHA-256-Hash und Verifikat
 4. Ablage: Array (gezippt) in einer öffentlichen Ablage, SHA-256 der kanonischen Form und Logs im Einreichungsvermerk; das Array selbst nicht unter `results/`.
 5. Der Vermerk nennt für jedes Array, ob es durch die Teilläufe von ca-tools exakt geprüft wird oder nur SCREENED eingeht.
 
+**Ausnahme `LIN2D-EXTERN` (04.12.2026, Entscheidung Justus zu PR `#127`).** Für `CA(20709376; 6, 18, 16)` und `CA(11640625; 5, 27, 25)` ersetzt eine zweite volle Zählung Punkt 2: `ca_verify` bricht nur am Arbeitsspeicher ab (171 bzw. 25 GiB). Statt dessen liefen `ca_count` (ca-tools, voll, Positiv- und Negativkontrolle) und `scripts/pruefer/zaehler.c` (voll über alle 18 564 bzw. 80 730 Spaltenmengen, 0 Fehler; Negativkontrolle als Ausschnitt). Belege: [`docs/p8rest/LIN2D_EXTERN.md`](docs/p8rest/LIN2D_EXTERN.md). Gilt nur für diese zwei Arrays.
+
 ## 4. Solver- & Branch-Workflow
 
 - **Feature-Branches:** Jegliche Solver-Entwicklung und alle Suchläufe müssen auf einem dedizierten Feature-Branch stattfinden (z. B. `feat/<solver>-<cell>` oder `exp/<cell>-<run>`). Direkte Such-Commits auf `main` sind unzulässig.
