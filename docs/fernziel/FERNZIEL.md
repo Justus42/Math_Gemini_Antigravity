@@ -34,7 +34,8 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Obergrenze, Tabelle | `Δ`: 127 (q=7), 216 (9), 897 (13), 3445 (23), 3000 (25), also etwa `5q²` bis `7q²` | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{5/2} − q^{3/2}` (LIN-2D, Lift `t = 3`) | B | [`LIN2D_BEWEIS_codex.md`](../extern/LIN2D_BEWEIS_codex.md) |
 | Obergrenze, Fusion | `q = 2^h − 1`: `Δ ≤ 3q² + 3q` (Hyperoval-OA, Fusion); reine Fusion plus Streichen kommt nicht unter `(q+1)³ − 2` | B (Standardbauart; Grenze ChatGPT 04.12., Gegenlese Claude) | [`R1_OBEN.md`](R1_OBEN.md) U2a/U2b |
-| Konstruktionsgrenze | Vollständiger Reed–Solomon-Kern auf `q + 1` Spalten (`q` ungerade), beliebige Zusatzspalte und Korrekturzeilen: `Δ ≥ q(q−1)²/(q+1)`; Zusatzspalte über linearen 2D-Quotienten: `Δ ≥ (1+o(1)) q^{5/2}`. `Δ = o(q²)` braucht einen Bau ohne fast vollständigen RS-Kern | B (Klassensätze) | [`R1_OBEN.md`](R1_OBEN.md) U5/U6, [`R1_OBEN_GEGENLESE_CLAUDE.md`](R1_OBEN_GEGENLESE_CLAUDE.md) |
+| Konstruktionsgrenze | Vollständiger OA-Kern auf `q + 1` Spalten, beliebig (Reed–Solomon oder nichtlinear, d. h. jede Laguerre-Ebene ungerader Ordnung; TB-KERN, B), beliebige Zusatzspalte und Korrekturzeilen: `Δ ≥ q(q−1)²/(q+1)`; Zusatzspalte über linearen 2D-Quotienten: `Δ ≥ (1+o(1)) q^{5/2}`. `Δ = o(q²)` braucht einen Bau ohne fast vollständigen RS-Kern | B (Klassensätze) | [`R1_OBEN.md`](R1_OBEN.md) U5/U6, [`R1_OBEN_GEGENLESE_CLAUDE.md`](R1_OBEN_GEGENLESE_CLAUDE.md) |
+| Messung, Kern | Größter Teil-Kern (Teil-OA auf `q + 1` Spalten) in Tabellen-Arrays: 181/343 (`q = 7`), ≤ 298/729 (`q = 9`); Stabilitätsweg „kleines `Δ` ⇒ fast voller Kern“ geparkt | C (ChatGPT 04.12.) | [`TB_KERN.md`](TB_KERN.md) TK6 |
 
 **Lücke:** `Ω(q^{7/5})` (B; Methode reicht höchstens bis `q^{3/2}`), gegen `O(q²)` (unendlich viele `q`) bis `O(q^{2,525})` nach oben.
 
@@ -45,6 +46,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Nichtexistenz OA | `Δ ≥ 1` (auch nichtlinear); vorher q = 5 (Kounias–Petros 1975), q = 5, 7 (Kokkala–Krotov–Östergård 2015) | B (Literatur) | Bespalov 2022 |
 | Untergrenze B3 | `Δ ≳ q^{t/2} / √3` (Faktor 0,58–0,60 für q = 5…49); 15 (q=5), 203 (q=7) | **A** (Lean) | `open-conjecture-targets/ziele/can-464/lean/Can464/B3*.lean` |
 | Untergrenze R2-K | `(V + kq⁴)x − kq²(q+1)π_q(x) ≥ q^t(q³ − V)`, `V = q² + q − 1`; also `Δ ≥ (1 − o(1)) q^{t−2}`; 15 (q=5), **1565** (q=7) | **B** (ChatGPT 04.12., Gegenlese Claude) | [`R2_R3_KOPPLUNG.md`](R2_R3_KOPPLUNG.md), [`R2_GEGENLESE_CLAUDE.md`](R2_GEGENLESE_CLAUDE.md) |
+| Methodengrenze, Parität | Bespalovs Paritätsschritt (`2m₂ = n`) quantitativ: `Δ ≥ (1 − 5/q + O(q⁻²)) q^{t−2}`, nicht besser als R2-K. `|U_i| = O(q²Δ)` für unüberdeckte Knoten der Punktierungen gäbe `Ω(q^{t−1})` (offen) | C (Gemini 04.12.) | [`TB_SPEKTRAL_GEMINI.md`](TB_SPEKTRAL_GEMINI.md), [`TB_GEGENLESE_CLAUDE.md`](TB_GEGENLESE_CLAUDE.md) §2 |
 | Obergrenze, Tabelle | 200 (q=5), 45619 (q=7) | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{t − 1/2}` (LIN-2D-Lift) | B | wie oben |
 
