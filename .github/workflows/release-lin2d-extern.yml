@@ -1,0 +1,54 @@
+name: release-lin2d-extern
+# Baut CA(20709376; 6,18,16) und CA(11640625; 5,27,25) deterministisch aus den Listen in data/,
+# prüft die SHA-256 der Arrays gegen external.csv und legt das Release lin2d-extern-2026-12 an.
+# Nur von Hand zu starten (Actions -> release-lin2d-extern -> Run workflow).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Arrays bauen
+        run: |
+          mkdir -p out
+          python3 scripts/phase7_lift.py --q 16 --reps data/phase8_linear2d/R_q16_lin_m316.txt --check-m --t 6 --out out/CA_20709376_6_18_16.txt
+          python3 scripts/phase7_lift.py --q 25 --reps data/phase8_linear2d/R_q25_lin_m745.txt --check-m --t 5 --out out/CA_11640625_5_27_25.txt
+      - name: SHA-256 der Arrays prüfen
+        run: |
+          cd out
+          echo "d3434f138db8aaf300de6fa2a026fdb2014c84c93d8fee3358c6b76d70972f93  CA_20709376_6_18_16.txt" >  expected.sha256
+          echo "5603a35e39af6e9da895b05c52d57d802a9621165a801d952f7fece167f14726  CA_11640625_5_27_25.txt" >> expected.sha256
+          sha256sum -c expected.sha256
+      - name: Deterministisch zippen
+        run: |
+          cd out
+          for f in CA_20709376_6_18_16 CA_11640625_5_27_25; do
+            touch -d "2026-12-03 00:00:00 UTC" $f.txt
+            TZ=UTC zip -q -j -X -9 $f.zip $f.txt
+            test "$(unzip -p $f.zip $f.txt | sha256sum | cut -c1-64)" = "$(grep $f.txt expected.sha256 | cut -c1-64)"
+          done
+          sha256sum *.zip | tee zips.sha256
+          stat -c '%n %s' *.zip | tee zips.size
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd out
+          {
+            echo "Release-Assets für die externe Einreichung jeserigk-lin2d-ext-2026-12 (LIN2D-EXTERN), gebaut von diesem Workflow aus data/phase8_linear2d/."
+            echo
+            echo "SHA-256 der Arrays (.txt im Zip):"
+            cat expected.sha256
+            echo
+            echo "SHA-256 und Größe der Zips:"
+            cat zips.sha256 zips.size
+            echo
+            echo "Belege: docs/p8rest/LIN2D_EXTERN.md"
+          } > notes.md
+          gh release create lin2d-extern-2026-12 CA_20709376_6_18_16.zip CA_11640625_5_27_25.zip \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "LIN2D-EXTERN: CA(20709376; 6,18,16), CA(11640625; 5,27,25)" --notes-file notes.md
