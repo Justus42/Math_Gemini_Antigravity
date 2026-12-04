@@ -24,7 +24,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | | Aussage | Beleg | Quelle |
 |---|---|---|---|
 | Untergrenze, bekannt | `Δ ≥ c(q)`, konstant (12 für `q ≥ 11`; 11 für `q = 7, 9`) | B (Literatur) | CKRS 2010 Thm. 8.1; ca-tools R15 |
-| Untergrenze, neu | `Δ ≥ D(q) = min{2q, ⌈q²(q−1)L / (C(q+1,3) − L)⌉}`, `L = ⌈q/4⌉`, also `Δ ≥ (3q−1)/2 = Ω(q)`; z. B. 17 (q=9), 23 (13), 41 (25) | **B** (ChatGPT, Gegenlese Claude 03.12.; Füredi 1989 als Literatur); Neuheit offen | [`R1_CKRS_UNGERADE_SEKANTEN.md`](R1_CKRS_UNGERADE_SEKANTEN.md), [`R1_GEGENLESE_CLAUDE.md`](R1_GEGENLESE_CLAUDE.md) |
+| Untergrenze, neu | `Δ ≥ D(q) = min{2q, ⌈q²(q−1)L / (C(q+1,3) − L)⌉}`, `L = ⌈q/4⌉`, also `Δ ≥ (3q−1)/2 = Ω(q)`; z. B. 17 (q=9), 23 (13), 41 (25) | **B** (ChatGPT, Gegenlese Claude 03.12.); **Verschärfung von CKRS Thm. 8.1** (gleiches Gerüst mit Füredi, dort `L ≤ 2`); Zusatz `Δ ≥ 2q` ohne Ebene folgt aus CKRS Gl. (17) ([Abnahme](NEUHEIT_ABNAHME_CLAUDE.md)) | [`R1_CKRS_UNGERADE_SEKANTEN.md`](R1_CKRS_UNGERADE_SEKANTEN.md), [`R1_GEGENLESE_CLAUDE.md`](R1_GEGENLESE_CLAUDE.md) |
 | Untergrenze, Zusatz | ohne projektive Ebene der Ordnung `q`: `Δ ≥ 2q` (z. B. `q = 21, 33` nach Bruck–Ryser) | B (Claude, Gegenlese ChatGPT 03.12.) | [`R1_GEGENLESE_CLAUDE.md`](R1_GEGENLESE_CLAUDE.md), [`R1_KOPPLUNG_SUPERLINEAR.md`](R1_KOPPLUNG_SUPERLINEAR.md) §1 |
 | Untergrenze, superlinear | K1: `Δ ≥ (0,966 − o(1)) q^{6/5}`; K2: `q^{9/7}`; K3: `Δ ≥ ((9/4)^{1/5} − o(1)) q^{7/5}`; ohne projektive Ebene, ohne Füredi | **B** (ChatGPT 03.12., Gegenlese Claude 03.12.) | [`R1_KOPPLUNG_SUPERLINEAR.md`](R1_KOPPLUNG_SUPERLINEAR.md), [`R1_GEGENLESE_K_CLAUDE.md`](R1_GEGENLESE_K_CLAUDE.md) |
 | Methodengrenze | (4.1) + alle Projektionen auf ≤ 3 Spalten lassen fraktional `d ≈ 4q^{3/2}` zu; auch mit allen lokalen Paritätsungleichungen (P/LP+) je Schnitt, solange Vergleichszeilen je Tripel getrennt modelliert werden: die Methode kommt nicht über Exponent `3/2` | B (ChatGPT, Gegenlese Claude, exakt nachgerechnet) | [`R1_GEGENLESE_K_CLAUDE.md`](R1_GEGENLESE_K_CLAUDE.md) §2, §4; [`R1_LOKALE_PARITAET_GRENZE.md`](R1_LOKALE_PARITAET_GRENZE.md) |
@@ -111,7 +111,7 @@ Literaturkarte: [`LITERATURKARTE_GEMINI_2026-12-03.pdf`](LITERATURKARTE_GEMINI_2
 - Fehler der Karte: Sie hält `o(S) = ω(1)` für nicht-desarguessche Ebenen für unbekannt; die Paritätszählung (R1, §3.1) gibt `o(S) ≥ q` elementar in jeder Ebene.
 - Unsicher: Vorob'ev Thm. 1 (Klammerung), Marosi 2026, IRSI-Einträge, Bai 2026 (unbegutachtet).
 
-Danach wären R1b, B2 und B3 in ihren Bereichen jeweils die ersten über eine Konstante hinausgehenden Untergrenzen. Neuheit vor einer Veröffentlichung im Original prüfen (CKRS, Füredi, Martin 1967, Bespalov, Kounias–Petros).
+Danach wären R1b, B2 und B3 in ihren Bereichen jeweils die ersten über eine Konstante hinausgehenden Untergrenzen. Neuheit vor einer Veröffentlichung im Original prüfen (CKRS, Füredi, Martin 1967, Bespalov, Kounias–Petros). Stand 04.12. (Gemini Deep Research, [Abnahme](NEUHEIT_ABNAHME_CLAUDE.md)): A2–A4 nicht gefunden; A1 ist Verschärfung von CKRS Thm. 8.1; A5 offen bis Li–Hao 2022; A6 (Rang-Konstruktion) noch nicht abgeglichen.
 
 Weitere Quellen: Bush 1952; Ball 2012; Ball–Csajbók 2019; Gijswijt–Polak 2025/26.
 
