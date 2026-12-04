@@ -31,4 +31,4 @@ Schritt für Schritt nachgerechnet:
 
 - Tafel R1 „Konstruktionsgrenze“: Reed–Solomon-Kern durch beliebigen OA-Kern ersetzt (B), Teil-Kern-Messung ergänzt.
 - Tafel R2: Zeile „Methodengrenze, Parität“ (C).
-- Register: TB-KERN erledigt, TB-SPEKTRAL erledigt (negativ). TB-SDP läuft.
+- Register: TB-KERN erledigt, TB-SPEKTRAL erledigt (negativ). TB-SDP (Claude Code, PR #155): negativ, SDP erreicht an `(4,6,4)` genau B2 (278), an `(5,7,5)` 3284 < 3295; numerisch, geparkt. Befund plausibel (q = 2 exakt bis t = 7), von mir nicht nachgerechnet.
