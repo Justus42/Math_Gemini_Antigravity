@@ -23,7 +23,7 @@
 
 - Referenz (a): [`scripts/pruefer/r1c_s0_exactcover.py`](../../scripts/pruefer/r1c_s0_exactcover.py) gibt ebenfalls keine Lösung (162 Knoten).
 - Jede gefundene Lösung wurde mit dem eigenen Prüfer [`r1d_check_cover.py`](../../scripts/r1d/r1d_check_cover.py) nachgezählt: jedes nicht konstante Objekt genau einmal; `t(a)` je Spaltentripel gleich (`q = 5`, `k = 6`: `(1,1,1,1,1)` bzw. `(1,1,1,1,0)`, `(0,1,1,1,1)`; `q = 3`, `k = 4`: `(2,2,0)`).
-- Dass beide SAT-Kodierungen bei `q = 3`, `k = 4` dieselbe Lösungszahl wie DLX haben (27), ist die Rechenprobe für §3.
+- Rechenprobe für §3: Lösungszahl (bei SAT durch Aufzählen mit Sperrklauseln über die Wortvariablen) für `(q, k) = (2, 4), (2, 5), (2, 6), (3, 4)`: DLX `2, 1, 1, 27`, direkt `2, 1, 1, 27`, hierarchisch `2, 1, 1, 27`; `(3, 5)`: alle drei `0`.
 
 ## 2. Symmetrie und Fallteilung (Argument)
 
@@ -44,7 +44,7 @@ Je Fall wird das Wort `w` als Einheitsklausel gesetzt. Weitere Symmetriebrechung
 
 274 680 Variablen, 5 072 480 Klauseln (ohne Fallklausel).
 
-**Gleichwertigkeit (Argument).** *Lösung ⇒ Belegung:* Setze `z(K, v)` = „ein Wort aus `F` hat `v` auf `K`“. (B), Richtung ↔: Ein Wort mit `v` auf `K` hat in `c` irgendein `s`; umgekehrt. (B), „höchstens eins“, und (A), „höchstens eins“: Zwei Wörter mit `v` auf `K` (bzw. `u` auf `J`), die sich in `c` unterscheiden, treffen beide das nicht konstante Tripelobjekt, das in `v` liegt (jedes nicht konstante `v` mit `|K| ≥ 3` enthält eines); Widerspruch zu „genau einmal“. (A), „mindestens eins“: das Wort, das `(J, u)` trifft, hat in `c` ein `s`. *Belegung ⇒ Lösung:* Sei `F` = Wörter mit wahrer Variable. Wiederholtes Anwenden von (B) nach oben (Spalten einzeln hinzufügen) zeigt: `z(K, v)` wahr ⇔ ein Wort aus `F` hat `v` auf `K`. Mindestens eins: nach (A) gibt es `s` mit `z(J ∪ {c}, (u, s))`, also ein Wort aus `F` mit `u` auf `J`. Höchstens eins: zwei verschiedene Wörter mit `u` auf `J` unterscheiden sich in einem `c ∉ J`, dann sind zwei der `z(J ∪ {c}, (u, ·))` wahr, Widerspruch zu (A). Konstante Wörter kommen als Variablen nicht vor. Rechenprobe: §1 (27 = 27 = 27).
+**Gleichwertigkeit (Argument).** *Lösung ⇒ Belegung:* Setze `z(K, v)` = „ein Wort aus `F` hat `v` auf `K`“. (B), Richtung ↔: Ein Wort mit `v` auf `K` hat in `c` irgendein `s`; umgekehrt. (B), „höchstens eins“, und (A), „höchstens eins“: Zwei Wörter mit `v` auf `K` (bzw. `u` auf `J`), die sich in `c` unterscheiden, treffen beide das nicht konstante Tripelobjekt, das in `v` liegt (jedes nicht konstante `v` mit `|K| ≥ 3` enthält eines); Widerspruch zu „genau einmal“. (A), „mindestens eins“: das Wort, das `(J, u)` trifft, hat in `c` ein `s`. *Belegung ⇒ Lösung:* Sei `F` = Wörter mit wahrer Variable. Wiederholtes Anwenden von (B) nach oben (Spalten einzeln hinzufügen) zeigt: `z(K, v)` wahr ⇔ ein Wort aus `F` hat `v` auf `K`. Mindestens eins: nach (A) gibt es `s` mit `z(J ∪ {c}, (u, s))`, also ein Wort aus `F` mit `u` auf `J`. Höchstens eins: zwei verschiedene Wörter mit `u` auf `J` unterscheiden sich in einem `c ∉ J`, dann sind zwei der `z(J ∪ {c}, (u, ·))` wahr, Widerspruch zu (A). Konstante Wörter kommen als Variablen nicht vor. Rechenprobe: §1 (gleiche Lösungszahlen in fünf kleinen Fällen).
 
 ## 4. Exact Cover (Algorithmus X), zweiter Weg
 
@@ -68,7 +68,7 @@ Durchsatz ≈ 450–620 Knoten/s (1 Kern). Ursache: kein Lernen, jede Wahl deckt
 
 ### 5a. Unterfälle `0010000`
 
-UNTERFAELLE_PLATZHALTER
+52/52 Unterfälle `UNSAT`, 52/52 `drat-trim` `s VERIFIED`; Summe Lösen 1 286,2 s, `drat-trim` 414,8 s (schwerster Unterfall `0010000+0001000`: 1 105,6 s). Tabelle: [`r1d_q5/subcases_0010000.csv`](r1d_q5/subcases_0010000.csv). Damit ist Fall `0010000` zweimal geschlossen: direkt und über eine zweite Fallteilung (eigene Begründung im Kopf von `r1d_subcases_0010000.py`; Unterfälle, deren zweites Wort mit `0010000` ein Objekt teilt, sind trivial unlösbar und mitgezählt).
 
 ### 5b. Monolithischer Lauf
 
