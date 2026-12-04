@@ -66,7 +66,8 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 2. **R1:** `Ω(q^{7/5})` gegengelesen. Lokale Parität allein reicht nicht (04.12.). Weiter nur mit gemeinsamer Realisierung der Vergleichszeilen (Projektionen auf ≥ 4 Spalten) oder Ganzzahligkeit. Zwischen `7/5` und `3/2` ist die Relaxation selbst nicht ausgereizt.
 3. **R2/R3:** Gemeinsames Prinzip hinter B2 und B3; geht der Wurzel-Exponent in B3 nach oben?
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
-5. **Obergrenzen:** Ist `Θ(q²)` bei `t = 3` (Primzahlen) bzw. `q^{t−1/2}` (Quadrate) der wahre Exponent oder ein Artefakt der Lift-Bauart?
+5. **R1, Bauplan ganzzahlig (04.12.):** Fraktionale Gegenkonstruktion über RS-OA + Zusatzzeilen bei `q = 7` nicht angenähert: bestes Δ = 252 (Tabelle 127). Grund: Lücken auf `a ≠ b` lassen sich nicht bündeln (höchstens 3 je Zeile, exakt für einen Rahmen). Heuristische Suche erfolglos, [`R1_BAUPLAN_TEST.md`](R1_BAUPLAN_TEST.md).
+6. **Obergrenzen:** Ist `Θ(q²)` bei `t = 3` (Primzahlen) bzw. `q^{t−1/2}` (Quadrate) der wahre Exponent oder ein Artefakt der Lift-Bauart?
 
 ## 4. Wer arbeitet woran
 
