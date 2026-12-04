@@ -64,6 +64,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Methodengrenze | Kreuzungsrechnung allein: lokales Profil mit `δ = 2/q` erfüllt alle 2-Flächen- und Richtungsstatistiken; exakt sättigende Mischungen (diagonal plus lateinisch) sind in großer Dimension quantitativ ausgeschlossen (K3D); offen bleiben nicht sättigende Profile mit Effizienz `cq`, `c < 1` | B | [`R3_DIAGONALE.md`](R3_DIAGONALE.md) D12–D13, [`K3D_KOPPLUNG.md`](K3D_KOPPLUNG.md) §5.1 |
 | Obergrenze, Tabelle | 84 (`(4,6,4)`), 1125 (`(5,7,5)`) | A (Tabelle) | `ca_frame.csv` |
 | Befund | Summieren aller B2-Schnittungleichungen bringt nichts; die R2-Punktierungsparität greift in R3 nicht (Kugelbelegung im Mittel ≈ q statt 1) | C (ChatGPT, Einschätzung) | [`R2_R3_KOPPLUNG.md`](R2_R3_KOPPLUNG.md) §5 |
+| Methodengrenze SDP | 3-Punkt-SDP nach Gijswijt–Polak, auf 2-Flächen übertragen (Momente bis Tripel, Flächen-Lokalisierung, Kugel-Hüllschnitte): `(4,6,4)` 278 (= B2), `(5,7,5)` 3284 (< 3295); `q = 2` exakt bis `t = 7`; `(3,5,3)` 31, `(4,6,3)` 96 (unter Literatur) | C, numerisch (TB-SDP, Negativbefund) | [`TB_SDP.md`](TB_SDP.md) |
 
 ### R4: `3 ≤ t ≤ q`, `k = q + 2`, allgemein
 
