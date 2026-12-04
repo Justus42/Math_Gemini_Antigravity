@@ -73,7 +73,8 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 1. **R1:** `Ω(q)` gegengelesen (03.12.), laut Literaturkarte neu. Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
 2. **R1:** `Ω(q^{7/5})` gegengelesen. Lokale Parität allein reicht nicht (04.12.). Weiter nur mit gemeinsamer Realisierung der Vergleichszeilen (Projektionen auf ≥ 4 Spalten) oder Ganzzahligkeit. Zwischen `7/5` und `3/2` ist die Relaxation selbst nicht ausgereizt.
-3. **K3D (04.12., geparkt):** Kopplung über 3D-Unterflächen gibt nur die Konstante `121/120`; Ordnungsgewinn bräuchte ein Strukturargument für nicht sättigende Stücke. Echte Arrays: `η ≈ 2`.
+3. **R3-OBEN (04.12., Auftrag an ChatGPT, nicht gestartet):** Konstruktion mit `Δ = O(q^{t−1})` oder Hinweis auf `γ(q) = Θ(1)`; [`AUFTRAG_R3_OBEN.md`](AUFTRAG_R3_OBEN.md). Neuheitsabgleich A1–A5: [`AUFTRAG_GEMINI_NEUHEIT.md`](AUFTRAG_GEMINI_NEUHEIT.md).
+   **K3D (04.12., geparkt):** Kopplung über 3D-Unterflächen gibt nur die Konstante `121/120`; Ordnungsgewinn bräuchte ein Strukturargument für nicht sättigende Stücke. Echte Arrays: `η ≈ 2`.
    **R3 (04.12., geparkt):** `(1 − o(1))/q ≤ γ(q) < 3` (B). Über `1/q` braucht es einen Satz, dass schwere Flächen über gemeinsame 3D-Unterflächen gekoppelt sind (`η = o(q)`); dieselbe Art Satz fehlt in R1 (schwere Zellen). Obere Seite: nur nicht permutationsinvariante Bauarten können `O(q^{t−1})` erreichen. Neuheit: Wang–Zhang–Feng 2012 (`q`-äre Unterwürfel-Treffermengen) gelesen, dort nur triviale Untergrenze `q^t`; weitere Literatur offen.
    **R2/R3:** R2 gelöst bis Exponent `t − 2` (Punktierungsparität + B2-Lochschranke). R3 offen: braucht eine andere Kopplung. Zusatzdiagonale `k = q + t − 1`: `Δ ≥ q^{t−3}·Δ(3, q+2, q)`, also Ordnung `q^{t−8/5}` (B).
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
