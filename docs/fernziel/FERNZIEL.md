@@ -54,7 +54,9 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 |---|---|---|---|
 | Untergrenze, Literatur | `Δ ≥ q^{t−q}` (Bush + Symbolschnitt); q = 2 exakt `⌊2^t/3⌋`; q = 3: `Δ ≥ (2/9)·3^t` | B (Literatur) | Literaturkarte |
 | Untergrenze B2 | allgemeine Ungleichung; bei `t = q`: `Δ ≥ (2 − o(1)) q^{q−2}` | **A** (Lean; Asymptotik: Rechnung Claude, bestätigt ChatGPT) | `lean/Can464/Challenge.lean`, `Solution.lean` |
-| Untergrenze, große `t` | Symbolschnitt hält `Δ/q^t` auf der Diagonale monoton; B2 bei `t₀ ≈ 2q − 2` gibt `Δ ≥ (1/2 − o(1)) q^{t−1}` für `t ≥ 2q − 2` | C (Claude 04.12., ungelesen) | [`AUFTRAG_R3_DIAGONALE.md`](AUFTRAG_R3_DIAGONALE.md) §2 |
+| Untergrenze, große `t` | Symbolschnitt: `Δ/q^t` auf der Diagonale nicht fallend, Grenzwert `γ(q)`. B2 bei `t₀ ∈ {2q−2, 2q−1}`: `Δ ≥ q^t (q−1)/(2q²−q+1)` für `t ≥ 2q − 2`. Kreuzungen besetzter Geraden: `γ(q) ≥ g(q) = (1 − o(1))/q` (z. B. `q·g` = 0,63 bei q=5, 0,92 bei q=25) | B (Claude/ChatGPT, Gegenlese Claude 04.12.) | [`R3_DIAGONALE.md`](R3_DIAGONALE.md) D1–D3, D9–D10; [`R3_GEGENLESE_CLAUDE.md`](R3_GEGENLESE_CLAUDE.md) |
+| Obergrenze, alle `t` | `CAN(t, t+2, q) ≤ ⌊q^{t+2}/⌊(q+1)²/4⌋⌋`, also `γ(q) < 3` (Summenfasern über Achsenmenge, jedes `q`). Permutationsinvariante Mengen haben `γ ≥ (q−1)/(q+1)` | B | [`R3_DIAGONALE.md`](R3_DIAGONALE.md) D5, D8 |
+| Methodengrenze | Kreuzungsrechnung allein: lokales Profil mit `δ = 2/q` erfüllt alle 2-Flächen- und Richtungsstatistiken; die sättigenden Muster passen in 3D nicht zusammen (qualitativ) | B | [`R3_DIAGONALE.md`](R3_DIAGONALE.md) D12–D13 |
 | Obergrenze, Tabelle | 84 (`(4,6,4)`), 1125 (`(5,7,5)`) | A (Tabelle) | `ca_frame.csv` |
 | Befund | Summieren aller B2-Schnittungleichungen bringt nichts; die R2-Punktierungsparität greift in R3 nicht (Kugelbelegung im Mittel ≈ q statt 1) | C (ChatGPT, Einschätzung) | [`R2_R3_KOPPLUNG.md`](R2_R3_KOPPLUNG.md) §5 |
 
@@ -70,7 +72,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 1. **R1:** `Ω(q)` gegengelesen (03.12.), laut Literaturkarte neu. Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
 2. **R1:** `Ω(q^{7/5})` gegengelesen. Lokale Parität allein reicht nicht (04.12.). Weiter nur mit gemeinsamer Realisierung der Vergleichszeilen (Projektionen auf ≥ 4 Spalten) oder Ganzzahligkeit. Zwischen `7/5` und `3/2` ist die Relaxation selbst nicht ausgereizt.
-3. **R3, Auftrag 04.12. (ChatGPT, nicht gestartet):** Ordnung von `γ(q) = lim Δ/q^t` zwischen `1/(2q)` (C) und Tabellenwerten ≈ 1/3; [`AUFTRAG_R3_DIAGONALE.md`](AUFTRAG_R3_DIAGONALE.md).
+3. **R3 (04.12., geparkt):** `(1 − o(1))/q ≤ γ(q) < 3` (B). Über `1/q` braucht es einen Satz, dass schwere Flächen über gemeinsame 3D-Unterflächen gekoppelt sind (`η = o(q)`); dieselbe Art Satz fehlt in R1 (schwere Zellen). Obere Seite: nur nicht permutationsinvariante Bauarten können `O(q^{t−1})` erreichen. Neuheit offen (Feng–Zhang–Wang 2012 nicht gelesen).
    **R2/R3:** R2 gelöst bis Exponent `t − 2` (Punktierungsparität + B2-Lochschranke). R3 offen: braucht eine andere Kopplung. Zusatzdiagonale `k = q + t − 1`: `Δ ≥ q^{t−3}·Δ(3, q+2, q)`, also Ordnung `q^{t−8/5}` (B).
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
 5. **R1, Bauplan ganzzahlig (04.12.):** Fraktionale Gegenkonstruktion über RS-OA + Zusatzzeilen bei `q = 7` nicht angenähert: bestes Δ = 252 (Tabelle 127). Grund: Lücken auf `a ≠ b` lassen sich nicht bündeln (höchstens 3 je Zeile, exakt für einen Rahmen). Heuristische Suche erfolglos, [`R1_BAUPLAN_TEST.md`](R1_BAUPLAN_TEST.md).
