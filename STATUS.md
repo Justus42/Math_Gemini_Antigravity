@@ -4,11 +4,11 @@ Stand 2026-12-04. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledi
 
 ## Außen
 
-Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101) Paket 1 (`1ca212f`), [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111) Paket 2 (`09dbc40`), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) Paket 3 (`b4bfc95`), [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) Paket A `k = q + 3` (`b735083`; Sitjar fehlt dort), [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) `CA(1294336; 5, 18, 16)` (Liste 316, `e90bdbe`, in Tabelle `@ b6af221`), `#150` LIN-2D-Paket (`6746b24`).
+Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101), [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) (P8), [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) (`k = q + 3`, `b735083`), [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) `CA(1294336; 5, 18, 16)` (`e90bdbe`, `EXTERNAL.csv`), `#150` LIN-2D (`6746b24`, in Tabelle `@ 35de174`).
 
 ## Ziele
 
-1. Phase 8: 30 Zellen gemergt. Rest: [`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md); Pilot in #145 ([`P8_PILOT`](docs/p8rest/P8_PILOT.md), [`P8_ERSATZ_LIN316`](docs/p8rest/P8_ERSATZ_LIN316.md)). Bauart `k = q + 2`: `builds_on` ohne `new` (RULES). **Neu `LIN-2D` (#103):** lineare Listen `q^2 + q s - s` (105, 316, 745); 11 Zellen `v = q` unter jedem Wert an `ca-tools @ 460daa0` (7 Datei, 3 extern, 1 SCREENED), [`LIN2D_VORPRUEFUNG`](docs/p8rest/LIN2D_VORPRUEFUNG.md). Alte Listen 332, 791, 762 nicht mehr einreichen. Duplikat-Korrektur geparkt.
+1. Phase 8: 30 Zellen gemergt. Rest: [`P8_REST_VORPRUEFUNG`](docs/p8rest/P8_REST_VORPRUEFUNG.md); Pilot `#145` & Paket `#150` in Tabelle (`35de174`). **`LIN-2D` Extern:** `(6,18,16)` (`20709376`) & `(5,27,25)` (`11640625`) fertig ([`LIN2D_EXTERN`](docs/p8rest/LIN2D_EXTERN.md); `ca_count` POS/NEG voll, `zaehler.c` POS voll / NEG Slice, Zips, `check_submission` OK, Plan: exakt über `ca_count`). Duplikat-Korrektur: 14 mitkorr., 2 entf. (`#150`).
 2. `M_3(R_3)`, `k = q + 3`: Paket A gemergt (#142, 13/13). Offen: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; `P1`–`P11`.
 3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (C.2). `LIN2D-Q9-BRUEN`: `q = 4` Min 22, `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`M3-Q3-M42-REST` (`full-bg3`):** `42 <= m_3(3) <= 43` (`M <= 41` DRAT + Py-Abgleich exakt; `M = 42`: `1402/1404` zu — `1401` DRAT, `1402` Äquiv., `1401`/`1403` (7 Teilfälle) offen; [Bericht](docs/phase9/M3_EXAKT_KLEIN.md)). Gegenlesen, Lean-Lift, Lit. offen. R1: Bauplan `q = 7` erfolglos; `R1-C` geparkt, `R1-D`: `q = 5` unmöglich (DRAT, [Bericht](docs/fernziel/R1_D_Q5_EXAKT.md), [Tafel](docs/fernziel/FERNZIEL.md)).
 
@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- LIN-2D-Paket: ca-tools #150 gemergt (`6746b24`), Tabelleneintrag ausstehend ([`LIN2D_PAKET`](docs/p8rest/LIN2D_PAKET.md)). Danach LIN-2D-Zellen (7 Datei, 2 extern ohne Pilot), Paket B und übrige `P8-REST`-Kandidaten `v < q`, über welche Ablage?
+- `LIN2D-EXTERN`: Release `lin2d-extern-2026-12`, `RULES`-Ausnahme `ca_verify` & Einreichung ([`LIN2D_EXTERN`](docs/p8rest/LIN2D_EXTERN.md)); 14 `P8_KORREKTUR`-Zellen mitkorrigieren (2 durch `#150` entfallen); `(6,27,25)`, Paket B und `v < q` über welche Ablage?
 - `main` auf „nur über Pull Requests“ stellen (seit 01.12. arbeitet auch Codex am Repo)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
 
