@@ -54,6 +54,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 |---|---|---|---|
 | Untergrenze, Literatur | `Δ ≥ q^{t−q}` (Bush + Symbolschnitt); q = 2 exakt `⌊2^t/3⌋`; q = 3: `Δ ≥ (2/9)·3^t` | B (Literatur) | Literaturkarte |
 | Untergrenze B2 | allgemeine Ungleichung; bei `t = q`: `Δ ≥ (2 − o(1)) q^{q−2}` | **A** (Lean; Asymptotik: Rechnung Claude, bestätigt ChatGPT) | `lean/Can464/Challenge.lean`, `Solution.lean` |
+| Untergrenze, große `t` | Symbolschnitt hält `Δ/q^t` auf der Diagonale monoton; B2 bei `t₀ ≈ 2q − 2` gibt `Δ ≥ (1/2 − o(1)) q^{t−1}` für `t ≥ 2q − 2` | C (Claude 04.12., ungelesen) | [`AUFTRAG_R3_DIAGONALE.md`](AUFTRAG_R3_DIAGONALE.md) §2 |
 | Obergrenze, Tabelle | 84 (`(4,6,4)`), 1125 (`(5,7,5)`) | A (Tabelle) | `ca_frame.csv` |
 | Befund | Summieren aller B2-Schnittungleichungen bringt nichts; die R2-Punktierungsparität greift in R3 nicht (Kugelbelegung im Mittel ≈ q statt 1) | C (ChatGPT, Einschätzung) | [`R2_R3_KOPPLUNG.md`](R2_R3_KOPPLUNG.md) §5 |
 
@@ -69,7 +70,8 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 
 1. **R1:** `Ω(q)` gegengelesen (03.12.), laut Literaturkarte neu. Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
 2. **R1:** `Ω(q^{7/5})` gegengelesen. Lokale Parität allein reicht nicht (04.12.). Weiter nur mit gemeinsamer Realisierung der Vergleichszeilen (Projektionen auf ≥ 4 Spalten) oder Ganzzahligkeit. Zwischen `7/5` und `3/2` ist die Relaxation selbst nicht ausgereizt.
-3. **R2/R3:** R2 gelöst bis Exponent `t − 2` (Punktierungsparität + B2-Lochschranke). R3 offen: braucht eine andere Kopplung. Zusatzdiagonale `k = q + t − 1`: `Δ ≥ q^{t−3}·Δ(3, q+2, q)`, also Ordnung `q^{t−8/5}` (B).
+3. **R3, Auftrag 04.12. (ChatGPT, nicht gestartet):** Ordnung von `γ(q) = lim Δ/q^t` zwischen `1/(2q)` (C) und Tabellenwerten ≈ 1/3; [`AUFTRAG_R3_DIAGONALE.md`](AUFTRAG_R3_DIAGONALE.md).
+   **R2/R3:** R2 gelöst bis Exponent `t − 2` (Punktierungsparität + B2-Lochschranke). R3 offen: braucht eine andere Kopplung. Zusatzdiagonale `k = q + t − 1`: `Δ ≥ q^{t−3}·Δ(3, q+2, q)`, also Ordnung `q^{t−8/5}` (B).
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
 5. **R1, Bauplan ganzzahlig (04.12.):** Fraktionale Gegenkonstruktion über RS-OA + Zusatzzeilen bei `q = 7` nicht angenähert: bestes Δ = 252 (Tabelle 127). Grund: Lücken auf `a ≠ b` lassen sich nicht bündeln (höchstens 3 je Zeile, exakt für einen Rahmen). Heuristische Suche erfolglos, [`R1_BAUPLAN_TEST.md`](R1_BAUPLAN_TEST.md).
 6. **R1-(c), Streuung (04.12., geparkt):** Streubreite der Masse (`Ω`, `w`) bricht die Methodengrenze nicht (Gegenzeugen, B). Offen bleiben (a) der starre Grenzfall `𝒟(q, m)` für `q ≥ 5`, zweischneidig: Existenz mit kleinem `Σ m(a)` wäre eine Obergrenze, Nichtexistenz eine Strukturaussage; Auftrag [`AUFTRAG_R1D_Q5_EXAKT.md`](AUFTRAG_R1D_Q5_EXAKT.md), nicht gestartet; (b) ein ganzzahliger Satz über schwere Zellen (`M = o(d/q)` gäbe mehr als `3/2`).
