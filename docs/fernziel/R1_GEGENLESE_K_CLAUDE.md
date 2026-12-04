@@ -36,3 +36,13 @@ Geprüft:
 ## 3. Nicht geprüft
 
 Optimalität der Exponenten innerhalb der Relaxation (zwischen `7/5` und `3/2`); Neuheit; ChatGPTs Regressionstests (§8.2) nicht neu ausgeführt.
+
+## 4. Nachtrag 04.12.: lokale Parität an der Methodengrenze
+
+Gegenstand: [`R1_LOKALE_PARITAET_GRENZE.md`](R1_LOKALE_PARITAET_GRENZE.md) (ChatGPT, 03.12.). **Ergebnis: kein Fehler gefunden, Belegart B** (als Aussage über die Relaxation §5.1 dort).
+
+Geprüft: Gewichte `128/135, 1/20, 1/540` und `E X⁴ = 79/2`; `π_q = E[(L)₄] / ((k−3)·E[(L)₃]) ~ (79/8) q^{−1/2}`; `D = m·n_σ` und `E = m·C(n_σ,2)` (Paarüberschuss in `X` ist `m_{\{j,i,ℓ\}}(σ, r_i, r_ℓ)`); (LP+) aus `4T ≥ q − 1/q − 2D + (2 + 2/q)E`; jedes echte CA erfüllt die Relaxation (Zählmaß der anderen Zeilen); Maßzeuge mit Masse `m`; Grenzwerte `9/8` und `79/16`. Kontrollcode ausgeführt, Werte gleich §6 (bis `q = 1 000 001`).
+
+Wichtig ist §4.2: Die wörtliche fraktionale Zählung verletzt `Σ_σ T ≤ H(r)` um den Faktor `Θ(q)`. Ein fraktionales Array kann eine Zeile nicht als Vertreter ihrer eigenen Tripel abziehen. Darin steckt genau die Information, die ein ganzzahliges Array mehr hat.
+
+**Folgerung:** Auch die einzelnen Paritätsungleichungen (mit `E`-Term) überwinden die Grenze `3/2` nicht, solange die Vergleichszeilen je Tripel getrennt modelliert werden. Weiter kommt nur, wer die gemeinsame Realisierung der Vergleichszeilen über verschiedene Tripel (Projektionen auf ≥ 4 Spalten) oder die Ganzzahligkeit wirklich nutzt.

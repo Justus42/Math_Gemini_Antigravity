@@ -27,7 +27,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Untergrenze, neu | `Δ ≥ D(q) = min{2q, ⌈q²(q−1)L / (C(q+1,3) − L)⌉}`, `L = ⌈q/4⌉`, also `Δ ≥ (3q−1)/2 = Ω(q)`; z. B. 17 (q=9), 23 (13), 41 (25) | **B** (ChatGPT, Gegenlese Claude 03.12.; Füredi 1989 als Literatur); Neuheit offen | [`R1_CKRS_UNGERADE_SEKANTEN.md`](R1_CKRS_UNGERADE_SEKANTEN.md), [`R1_GEGENLESE_CLAUDE.md`](R1_GEGENLESE_CLAUDE.md) |
 | Untergrenze, Zusatz | ohne projektive Ebene der Ordnung `q`: `Δ ≥ 2q` (z. B. `q = 21, 33` nach Bruck–Ryser) | B (Claude, Gegenlese ChatGPT 03.12.) | [`R1_GEGENLESE_CLAUDE.md`](R1_GEGENLESE_CLAUDE.md), [`R1_KOPPLUNG_SUPERLINEAR.md`](R1_KOPPLUNG_SUPERLINEAR.md) §1 |
 | Untergrenze, superlinear | K1: `Δ ≥ (0,966 − o(1)) q^{6/5}`; K2: `q^{9/7}`; K3: `Δ ≥ ((9/4)^{1/5} − o(1)) q^{7/5}`; ohne projektive Ebene, ohne Füredi | **B** (ChatGPT 03.12., Gegenlese Claude 03.12.) | [`R1_KOPPLUNG_SUPERLINEAR.md`](R1_KOPPLUNG_SUPERLINEAR.md), [`R1_GEGENLESE_K_CLAUDE.md`](R1_GEGENLESE_K_CLAUDE.md) |
-| Methodengrenze | (4.1) + alle Projektionen auf ≤ 3 Spalten lassen fraktional `d ≈ 4q^{3/2}` zu: diese Methode kommt nicht über Exponent `3/2` | B (ChatGPT, Gegenlese Claude, exakt nachgerechnet) | [`R1_GEGENLESE_K_CLAUDE.md`](R1_GEGENLESE_K_CLAUDE.md) §2 |
+| Methodengrenze | (4.1) + alle Projektionen auf ≤ 3 Spalten lassen fraktional `d ≈ 4q^{3/2}` zu; auch mit allen lokalen Paritätsungleichungen (P/LP+) je Schnitt, solange Vergleichszeilen je Tripel getrennt modelliert werden: die Methode kommt nicht über Exponent `3/2` | B (ChatGPT, Gegenlese Claude, exakt nachgerechnet) | [`R1_GEGENLESE_K_CLAUDE.md`](R1_GEGENLESE_K_CLAUDE.md) §2, §4; [`R1_LOKALE_PARITAET_GRENZE.md`](R1_LOKALE_PARITAET_GRENZE.md) |
 | Obergrenze, Tabelle | `Δ`: 127 (q=7), 216 (9), 897 (13), 3445 (23), 3000 (25), also etwa `5q²` bis `7q²` | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{5/2} − q^{3/2}` (LIN-2D, Lift `t = 3`) | B | [`LIN2D_BEWEIS_codex.md`](../extern/LIN2D_BEWEIS_codex.md) |
 
@@ -63,7 +63,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 ## 3. Offene Teilfragen (rückwärts vom Fernziel)
 
 1. **R1:** `Ω(q)` gegengelesen (03.12.), laut Literaturkarte neu. Offen: Zusatz ohne Ebene (C); über `2q` hinaus braucht es eine Strukturaussage für 2-Überdeckungen mit `q² + q + 1 + d` Geraden (`d ≥ 2`).
-2. **R1:** `Ω(q^{7/5})` gegengelesen. Weiter nur mit Information, die (4.1) verliert: lokale Parität (P) je Schnitt, Ganzzahligkeit, Projektionen auf ≥ 4 Spalten. Zwischen `7/5` und `3/2` ist die Relaxation selbst nicht ausgereizt.
+2. **R1:** `Ω(q^{7/5})` gegengelesen. Lokale Parität allein reicht nicht (04.12.). Weiter nur mit gemeinsamer Realisierung der Vergleichszeilen (Projektionen auf ≥ 4 Spalten) oder Ganzzahligkeit. Zwischen `7/5` und `3/2` ist die Relaxation selbst nicht ausgereizt.
 3. **R2/R3:** Gemeinsames Prinzip hinter B2 und B3; geht der Wurzel-Exponent in B3 nach oben?
 4. **R4:** Überhaupt eine wachsende Untergrenze für `t ≥ 4`?
 5. **Obergrenzen:** Ist `Θ(q²)` bei `t = 3` (Primzahlen) bzw. `q^{t−1/2}` (Quadrate) der wahre Exponent oder ein Artefakt der Lift-Bauart?
