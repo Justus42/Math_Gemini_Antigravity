@@ -49,7 +49,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Methodengrenze, Parität | Bespalovs Paritätsschritt (`2m₂ = n`) quantitativ: `Δ ≥ (1 − 5/q + O(q⁻²)) q^{t−2}`, nicht besser als R2-K. Wären die unüberdeckten Knoten der Punktierungen nur `O(q²Δ)`, folgte `Ω(q^{t−1})` (offen) | C (Gemini 04.12.) | [`TB_SPEKTRAL_GEMINI.md`](TB_SPEKTRAL_GEMINI.md), [`TB_GEGENLESE_CLAUDE.md`](TB_GEGENLESE_CLAUDE.md) §2 |
 | Obergrenze, Tabelle | 200 (q=5), 45619 (q=7) | A (Tabelle) | `ca_frame.csv` |
 | Obergrenze, Quadrate | `Δ ≤ q^{t − 1/2}` (LIN-2D-Lift) | B | wie oben |
-| Obergrenze, Rang | `q = 2^h + 1`: `Δ ≤ (4 + O(1/q)) q^{q−2}` (Rang-Konstruktion `k = t + r`, `r = 3`); Tabellenwerte `q ≤ 9` nicht unterboten | B (ChatGPT 05.12., Gegenlese Claude); Neuheit offen | [`R3_RANG_ALLGEMEIN.md`](R3_RANG_ALLGEMEIN.md), [`R3_RANG_GEGENLESE_CLAUDE.md`](R3_RANG_GEGENLESE_CLAUDE.md) RA4 |
+| Obergrenze, Rang | `q = 2^h + 1`: `Δ ≤ (4 + O(1/q)) q^{q−2}` (Rang-Konstruktion `k = t + r`, `r = 3`); Tabellenwerte `q ≤ 9` nicht unterboten | B (ChatGPT 05.12., Gegenlese Claude); Neuheit: nicht gefunden (Gemini 05.12., 39 Quellen, Vorbehalte) | [`R3_RANG_ALLGEMEIN.md`](R3_RANG_ALLGEMEIN.md), [`R3_RANG_GEGENLESE_CLAUDE.md`](R3_RANG_GEGENLESE_CLAUDE.md) RA4 |
 
 **Lücke:** Exponent `t − 2` (B) gegen `t − 1` (`q = 2^h + 1`, Rang), `t − 1/2` (Quadrate) bzw. `t` (allgemein).
 
@@ -64,7 +64,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Obergrenze, alle `t` | `CAN(t, t+2, q) ≤ ⌊q^{t+2}/⌊(q+1)²/4⌋⌋`, also `γ(q) < 3` (Summenfasern über Achsenmenge, jedes `q`). Permutationsinvariante Mengen haben `γ ≥ (q−1)/(q+1)` | B | [`R3_DIAGONALE.md`](R3_DIAGONALE.md) D5, D8 |
 | Obergrenze, Rang-Konstruktion | `q = s + 1`, `s` Primzahlpotenz: `CAN(t, t+2, q) ≤ ⌊q^{t+2}(1 − ∏_{h=2}^{t+3}(1 − s^{−h}))⌋`, also `γ(q) ≤ (3s+1)/(s(s−1)) = (3 + o(1))/q`. Für alle `q`: `γ(q) → 0` | B (ChatGPT 04.12., Gegenlese Claude) | [`R3_OBEN.md`](R3_OBEN.md) O4–O6, [`R3_OBEN_GEGENLESE_CLAUDE.md`](R3_OBEN_GEGENLESE_CLAUDE.md) |
 | **Ordnung** | Auf `q = s + 1`: `γ(q) = Θ(1/q)`, Konstante zwischen `121/120` und `3`; also `Δ(t, t+2, q) = Θ(q^{t−1})` für große `t` | B | K3D + O4 |
-| Ordnung, `k = t + r` | `q = s + 1`, `r ≥ 2` fest, `t ≥ 2q − 2`: `q^t(q−1)/(2q²−q+1) ≤ Δ(t, t+r, q) ≤ (r+1+O_r(1/q)) q^{t−1}`, also `Θ(q^{t−1})` (Spaltenstreichen + D9 + RA3a) | C (Claude 05.12., Gegenlese ChatGPT offen) | [`R3_RANG_GEGENLESE_CLAUDE.md`](R3_RANG_GEGENLESE_CLAUDE.md) |
+| Ordnung, `k = t + r` | `q = s+1`, `s` Primzahlpotenz, `r ≥ 2` fest, `t ≥ 2q−2`: `q^t(q−1)/(2q²−q+1) ≤ Δ(t,t+r,q) ≤ (r+1+O_r(1/q))q^{t−1}`; also `Θ_r(q^{t−1})` für `q → ∞` auf dieser Alphabetfolge, gleichmäßig in `t ≥ 2q−2` (Schrankenlücke `2(r+1)+O_r(1/q)`) | B (Claude 05.12., Gegenlese ChatGPT) | [`R3_DIAGONALE.md`](R3_DIAGONALE.md) D1/D2; [`R3_RANG_ALLGEMEIN.md`](R3_RANG_ALLGEMEIN.md) RA3/RA3a; [`R3_RANG_GEGENLESE_CLAUDE.md`](R3_RANG_GEGENLESE_CLAUDE.md) Zusatz; [`GEGENLESE_RANG_ZUSATZ_CHATGPT.md`](GEGENLESE_RANG_ZUSATZ_CHATGPT.md) |
 | Methodengrenze | Kreuzungsrechnung allein: lokales Profil mit `δ = 2/q` erfüllt alle 2-Flächen- und Richtungsstatistiken; exakt sättigende Mischungen (diagonal plus lateinisch) sind in großer Dimension quantitativ ausgeschlossen (K3D); offen bleiben nicht sättigende Profile mit Effizienz `cq`, `c < 1` | B | [`R3_DIAGONALE.md`](R3_DIAGONALE.md) D12–D13, [`K3D_KOPPLUNG.md`](K3D_KOPPLUNG.md) §5.1 |
 | Obergrenze, Tabelle | 84 (`(4,6,4)`), 1125 (`(5,7,5)`) | A (Tabelle) | `ca_frame.csv` |
 | Befund | Summieren aller B2-Schnittungleichungen bringt nichts; die R2-Punktierungsparität greift in R3 nicht (Kugelbelegung im Mittel ≈ q statt 1) | C (ChatGPT, Einschätzung) | [`R2_R3_KOPPLUNG.md`](R2_R3_KOPPLUNG.md) §5 |
@@ -77,7 +77,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Untergrenze | für `t ≥ 4` keine Schranke `q^t + c` mit `c > 1`; für `q ≥ 9` ungerade und `4 ≤ t ≤ q − 2` nicht einmal `Δ ≥ 1` (nichtlineare MDS-Vermutung offen) | B (Literatur) | [`LITERATURE_CHECK_CAN_QPLUS2.md`](../LITERATURE_CHECK_CAN_QPLUS2.md), Literaturkarte |
 | Obergrenze, Quadrate | `Δ ≤ q^{t−1/2}` | B | LIN-2D |
 | Obergrenze, Primzahlen | Lift: `Δ ≈ (m₂(p)/p² − 1) q^t`, `m₂(p)/p² ≤ 17/12` explizit | B | `THEOREMS.md` §1 |
-| Obergrenze, Rang | `q = s + 1`: `CAN(t, t+r, q) ≤ ⌊q^{t+r}(1 − ∏_{h=r}^{t+2r−1}(1 − s^{−h}))⌋`; bei festem Abstand `j = q − t`: `Δ ≤ (j+3+O_j(1/q)) q^{t−1}`; `r ≍ q` nur `Θ(q^t)` | B (ChatGPT 05.12., Gegenlese Claude); Neuheit offen | [`R3_RANG_ALLGEMEIN.md`](R3_RANG_ALLGEMEIN.md), [`R3_RANG_GEGENLESE_CLAUDE.md`](R3_RANG_GEGENLESE_CLAUDE.md) RA2–RA5 |
+| Obergrenze, Rang | `q = s + 1`: `CAN(t, t+r, q) ≤ ⌊q^{t+r}(1 − ∏_{h=r}^{t+2r−1}(1 − s^{−h}))⌋`; bei festem Abstand `j = q − t`: `Δ ≤ (j+3+O_j(1/q)) q^{t−1}`; `r ≍ q` nur `Θ(q^t)` | B (ChatGPT 05.12., Gegenlese Claude); Neuheit: nicht gefunden (Gemini 05.12., 39 Quellen, Vorbehalte) | [`R3_RANG_ALLGEMEIN.md`](R3_RANG_ALLGEMEIN.md), [`R3_RANG_GEGENLESE_CLAUDE.md`](R3_RANG_GEGENLESE_CLAUDE.md) RA2–RA5 |
 
 ## 3. Offene Teilfragen (rückwärts vom Fernziel)
 

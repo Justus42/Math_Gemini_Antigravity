@@ -13,9 +13,9 @@
 | RA5 R4: fester Abstand `j = q−t` ⇒ `(j+3+O_j(1/q))q^{t−1}`; `r = o(q)` ⇒ `(1+o(1))r·q^{t−1}`; `r ≍ q` ⇒ `Θ(q^t)`; R1 nutzlos (`≈ (e−1)q³`) | trägt; nur Aussagen über die Schranke, nicht über `Δ`. | B |
 | §5 Tabellenvergleich, 0 von 30 unter der Tabelle | Stichprobe `q = 5, t = 4, k = 7`: `B = 1620` passt zu `q⁷/48 ≈ 1628` (Vereinigungsschranke). Nicht neu ausgeführt. | Rechnung (fremd) |
 
-## Zusatz Claude (C, Gegenlese durch ChatGPT nötig)
+## Zusatz Claude (B nach Gegenlese ChatGPT, [`GEGENLESE_RANG_ZUSATZ_CHATGPT.md`](GEGENLESE_RANG_ZUSATZ_CHATGPT.md); Quantoren dort präzisiert)
 
-**Ordnung für `k = t + r`.** Spaltenstreichen gibt `CAN(t, t+2, q) ≤ CAN(t, t+r, q)` für `r ≥ 2`. Mit der B2-Folgerung D9 (`Δ(t, t+2, q) ≥ q^t(q−1)/(2q²−q+1)` für `t ≥ 2q−2`, B) und RA3a folgt für `q = s+1`, festes `r ≥ 2`, `t ≥ 2q−2`:
+**Ordnung für `k = t + r`.** Spaltenstreichen gibt `CAN(t, t+2, q) ≤ CAN(t, t+r, q)` für `r ≥ 2`. Mit der B2-Folgerung D2 mit D1 (`Δ(t, t+2, q) ≥ q^t(q−1)/(2q²−q+1)` für `t ≥ 2q−2`, B) und RA3a folgt für `q = s+1`, festes `r ≥ 2`, `t ≥ 2q−2`:
 
 `q^t(q−1)/(2q²−q+1) ≤ Δ(t, t+r, q) ≤ (r+1+O_r(1/q))·q^{t−1}`,
 
@@ -25,5 +25,5 @@ also `Δ(t, t+r, q) = Θ(q^{t−1})` mit Konstanten zwischen etwa `1/2` und `r+1
 
 - R2: neue Zeile „Obergrenze, Rang“ (B); Lücke auf `q = 2^h+1`: Exponent `t−2` gegen `t−1`.
 - R4: neue Zeile „Obergrenze, Rang“ (B).
-- R3: neue Zeile „Ordnung, `k = t+r`“ (C, Zusatz oben).
+- R3: neue Zeile „Ordnung, `k = t+r`“ (B nach Gegenlese ChatGPT, Wortlaut nach dessen Vorschlag).
 - Kein Tabellengewinn, keine Meldung nach außen. Neuheit offen bis zum Gemini-Abgleich.
