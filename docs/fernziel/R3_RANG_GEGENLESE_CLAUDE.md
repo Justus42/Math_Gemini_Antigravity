@@ -15,7 +15,7 @@
 
 ## Zusatz Claude (C, Gegenlese durch ChatGPT nötig)
 
-**Ordnung für `k = t + r`.** Spaltenstreichen gibt `CAN(t, t+2, q) ≤ CAN(t, t+r, q)` für `r ≥ 2`. Mit der B2-Folgerung D9 (`Δ(t, t+2, q) ≥ q^t(q−1)/(2q²−q+1)` für `t ≥ 2q−2`, B) und RA3a folgt für `q = s+1`, festes `r ≥ 2`, `t ≥ 2q−2`:
+**Ordnung für `k = t + r`.** Spaltenstreichen gibt `CAN(t, t+2, q) ≤ CAN(t, t+r, q)` für `r ≥ 2`. Mit der B2-Folgerung D2 mit D1 (`Δ(t, t+2, q) ≥ q^t(q−1)/(2q²−q+1)` für `t ≥ 2q−2`, B) und RA3a folgt für `q = s+1`, festes `r ≥ 2`, `t ≥ 2q−2`:
 
 `q^t(q−1)/(2q²−q+1) ≤ Δ(t, t+r, q) ≤ (r+1+O_r(1/q))·q^{t−1}`,
 
