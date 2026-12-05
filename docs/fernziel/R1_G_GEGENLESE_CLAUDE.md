@@ -32,4 +32,4 @@
 - Untergrenze unverändert `q^{7/5}`.
 - Ansatzzeile R1-G neu, geparkt.
 
-**Nachtrag 05.12.:** Die „Gleichwertigkeit im Regime“ oben ist tautologisch (gilt für jedes hinreichende Lemma, s. [`R2_UNTEN_GEGENLESE_CLAUDE.md`](R2_UNTEN_GEGENLESE_CLAUDE.md)). Tragfähig ist: G4 auf echte Arrays mit `d = O(q²)` (Fusion, `q = 2^h−1`) widerlegt globales (G) für zeilenminimale Arrays unbedingt (C, Claude).
+**Nachtrag 05.12.:** Die „Gleichwertigkeit im Regime“ oben ist tautologisch (gilt für jedes hinreichende Lemma, s. [`R2_UNTEN_GEGENLESE_CLAUDE.md`](R2_UNTEN_GEGENLESE_CLAUDE.md)). Tragfähig ist: G4 auf echte Arrays mit `d = O(q²)` (Fusion, `q = 2^h−1`) widerlegt globales (G) für zeilenminimale Arrays unbedingt (B nach Gegenlese ChatGPT, [`GEGENLESE_R1G_GLOBAL_CHATGPT.md`](GEGENLESE_R1G_GLOBAL_CHATGPT.md)).

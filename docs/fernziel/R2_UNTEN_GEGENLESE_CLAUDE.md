@@ -17,7 +17,7 @@ Die Pflichtprobe „Ist das Zwischenlemma im Regime `x = o(Ziel)` gleichwertig z
 
 ## Was davon übrig bleibt
 
-- **R1-G, global (C, Claude):** G4 lässt sich auf echte Arrays mit `d = O(q²)` anwenden, etwa die Fusion-Arrays für `q = 2^h − 1` (`Δ ≤ 3q² + 3q`, B): `v ≍ q^{2/3} = o(q)`, `2d/N → 0`. Das ergibt unbedingt zeilenminimale Arrays mit `Σm'² ≥ (1/4 − o(1))T d'²`, während globales (G) `O(T d'²/q^θ)` verlangt. Globales (G) ist also für zeilenminimale Arrays **unbedingt falsch**; der Parkstatus von R1-G bleibt richtig, jetzt mit tragfähiger Begründung.
+- **R1-G, global (B nach Gegenlese ChatGPT, [`GEGENLESE_R1G_GLOBAL_CHATGPT.md`](GEGENLESE_R1G_GLOBAL_CHATGPT.md)):** G4 lässt sich auf echte Arrays mit `d = O(q²)` anwenden, etwa die Fusion-Arrays für `q = 2^h − 1` (`Δ ≤ 3q² + 3q`, B): `v ≍ q^{2/3} = o(q)`, `2d/N → 0`. Das ergibt unbedingt zeilenminimale Arrays mit `Σm'² ≥ (1/4 − o(1))T d'²`, während globales (G) `O(T d'²/q^θ)` verlangt. Globales (G) ist also für zeilenminimale Arrays **unbedingt falsch**; der Parkstatus von R1-G bleibt richtig, jetzt mit tragfähiger Begründung.
 - **R2, global (D):** (L-global) `H_i ≤ C q² x` für alle R2-Arrays ist nicht geprüft. Es ist stärker als (Z) und an echten Arrays testbar (`q = 3`: `CA(11; 2, 5, 3)`; `q = 5`: `CA(825; 4, 7, 5)`). Gleichwertig nach (P) ist die `x`-freie Form `H̄ ≤ (1/2 − ε)q^{t+1}`. Eine Aussage über eine einzelne Punktierung kann nicht genügen, weil es für Primzahlpotenzen `q` perfekte Hamming-Codes der Länge `q + 1` gibt; nötig ist die Kopplung der `k` Punktierungen über die Paritätsbedingung.
 
 ## Folgen für die Tafel
